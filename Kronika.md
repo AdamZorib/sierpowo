@@ -264,6 +264,8 @@ W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Brei
 
 Krótka notatka w rubryce o zmianach własności. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
 
+Jak wyglądał ten majątek pod zarządem Bösego? W książce adresowej z 1903 roku ma nadal 1116 hektarów, z czego 966 zajmowały pola i ogrody. W stajniach, oborach i owczarni naliczono 43 konie, 182 sztuki bydła, 138 świń i 926 owiec. Eggebrechtsmühle, z młynem wodnym i tartakiem, było osobnym dobrem o powierzchni 384 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks)
+
 W czerwcu 1907 roku majątek znów zmienił właściciela. „Thorner Zeitung” podała, że za 550 tysięcy marek kupił go Pauly ze Schildbergu. Powierzchnię oceniono na około 3500 mórg. Sprzedającego nie wymieniono. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599350/page/n1/mode/1up)
 
 ![Pauly kupuje Breitenfelde](assets/pauly07.jpg)
@@ -1095,6 +1097,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Amtsblatt der Königlichen Regierung zu Marienwerder, skorowidz za 1871 rok](https://archive.org/details/pbc.gda.pl.Register_76513/page/n9/mode/1up) · DE  
    Dekret parafialny z numeru 14, s. 150. Pełnego tekstu nie obejrzano. — Odczyt ze skanu · XII 2026
+
+96. [Westpreussisches Güter-Adressbuch, Paul Niekammer, Stettin 1903](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+   S. 140–141, Breitenfelde i Eggebrechtsmühle. W zbiorze plik „Westpreussisches Gueter-Adressbuch- 1903”, strony pliku 176–177. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
