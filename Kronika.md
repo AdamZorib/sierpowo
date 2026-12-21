@@ -6,6 +6,8 @@ Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `na
 
 Sierpowo ma wyjątkowo dobrze udokumentowany spór o rozmiary wsi. Zachowały się teksty dwóch przywilejów. Pierwszy wylicza należne włóki. W drugim komtur przyznaje gospodarzom rację po powtórnym pomiarze. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+> **W tej kronice**Co wydarzyło się w parku w 1915 rokuKtóre osady należały do gromadyIle kosztowały jabłka z SierpowaLosy sadu po 1992 roku
+
 ### Niedziela Palmowa w Człuchowie
 
 Według datowania Paula Panskego było to 21 marca 1350 roku. Komtur człuchowski Ludolf Hake nadał Jakubowi, zapisanemu jako Jacob Bernkows, i jego dziedzicom wieś Breitenfelde na prawie chełmińskim. Z 71 włók siedem przypadało sołtysowi, cztery przeznaczono na utrzymanie plebana. Sołtys otrzymał też trzecią część dochodów z sądów i udział w karczmie. Miał pełnić służbę wojskową na takich zasadach jak inni sołtysi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -128,6 +130,12 @@ W 1887 roku odnotowano obraz chrztu Chrystusa w Jordanie i parę starych dzwo
 
 W 1972 roku zmieniono pokrycie dachu. W 1992 roku odnowiono elewacje i konserwowano gont, rok później malowano wnętrze i wymieniono drzwi. We wrześniu 1993 roku autorka karty uznała remont drewnianej wieży za najpilniejszą potrzebę. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
+### Co mogły słyszeć dzieci ze szkoły Hinza
+
+Nauczyciel Hermann Hinz i dwa stare dzwony pojawiają się w publikacjach z tego samego roku, 1887. Wystarczy jednak porównać inwentarze, by stracić pewność, czy uczniowie i ich wnuki słuchali tych samych dzwonów. Starszy z dwóch wymienionych przez Fritza Mertinata nosił datę o trzy lata późniejszą od pierwszego opisu. Drugi odlano jeszcze ponad czterdzieści lat później. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
+Przy rodzinnych fotografiach wieży przydałby się nawet drobny dopisek o naprawie, zbiórce pieniędzy albo przyjeździe dzwonu. Osobną historię mają elementy budynku. Rok wymiany pokrycia dachu, rok remontu ścian i data umieszczona na dzwonie odpowiadają na trzy zupełnie różne pytania o wiek kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
 ### Przy kościele, na południe i na zachód
 
 Program ochrony zabytków oddziela cmentarz przy świątyni, dawny ewangelicki przekształcony w katolicki oraz nieczynny cmentarz na zachód od wsi. Niemiecki opis w atlasie podaje odległość około 380 metrów od kościoła do nekropolii po południowej stronie. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [23](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sierpowo-cmentarz-2.html) [24](https://poewangelicku.pl/przewodnik/dziedzictwo/de/sierpowo-cmentarz.html)
@@ -200,6 +208,12 @@ Nr 88. Przypis uwzględnia mniejsze skupiska zabudowy, w tym Marienfelder Remme
 
 15 domów mieszkalnych, 42 gospodarstwa domowe, 128 mężczyzn i 148 kobiet. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+### Ile osób mieszkało przy dworze
+
+Dwa wpisy z jednego dnia dają obraz, którego nie widać w dzisiejszym krajobrazie. W 1885 roku na terenie dóbr mieszkały o 32 osoby więcej niż w gminie wiejskiej. Na każdych stu mieszkańców obu jednostek przypadało zatem około 53 związanych adresem z obszarem dworskim. Nie wszyscy musieli pracować bezpośrednio u właściciela. W rubrykach ludności mieszczą się także dzieci i pozostali domownicy. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+Wydany dwa lata po spisie schematyzm wymienia jednego nauczyciela, stu uczniów i półdniową organizację zajęć. Jedna klasa w rubryce urzędowej nie oznacza zatem, że setka dzieci siedziała naraz przed jednym nauczycielem. Nie znamy podziału grup ani listy dzieci przychodzących z każdej części miejscowości. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+
 ### Szkoła Hermanna Hinza
 
 Początkowo szkoła mieściła się w starej chacie. Gmina datuje jej początki na okres przed 1772 rokiem, a nowy budynek na 1893. Z wykazu z 1887 roku znamy nauczyciela. Hermann Hinz urodził się 8 listopada 1860 roku. Przy jego nazwisku wskazano seminarium w Debrznie i rok 1880. Jeden nauczyciel, jedna klasa, stu uczniów i nauka w systemie półdniowym. [3](https://czarne.pl/solectwo-sierpowo.html) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
@@ -227,6 +241,34 @@ S. 56, nr 93. Na obszarze dworskim spisano 85 mężczyzn i 84 kobiety. [36](htt
 ![Ten sam urząd stanu cywilnego](assets/l67.jpg)
 
 S. 57. Także wpis dotyczący dworu prowadzi do Krzemieniewa. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+### Gdzie ubyło najwięcej mieszkańców
+
+W ciągu ćwierćwiecza suma z dwóch wierszy spadła z 520 do 395. Po stronie wiejskiej różnica wynosi 18 osób. Po stronie majątku aż 107. Gdyby porównać wyłącznie liczby ludności, najłatwiej byłoby napisać, że z Sierpowa wyjechało 125 ludzi. Tymczasem w drugiej parze wierszy zmieściło się o ponad sześćset hektarów mniej niż w pierwszej. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+*Wieś i dobra w dwóch spisach. Powierzchnie w hektarach*
+
+| Jednostka | 1885 | 1910 |
+|---|---|---|
+| Wieś | 666 | 472,8 |
+| Dobra | 1116 | 680,5 |
+| Razem | 1782 | 1153,3 |
+
+Różnica powierzchni to 628,7 ha. Przy badaniu losów jednej rodziny przydaje się teraz nazwa młyna, folwarku albo wybudowania. Dopiero po ustaleniu, w jakiej jednostce spisano to miejsce za każdym razem, można pytać, kto ze wsi wyjechał. To szczególnie ważne przy młynach, które w jednym wykazie można znaleźć w osobnym wierszu, w innym dopiero pod tabelą. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+
+### Niedziela w parku majątku, 17 października 1915 roku
+
+W czasie pierwszej wojny światowej w majątku Breitenfelde w powiecie człuchowskim przebywali rosyjscy jeńcy wojenni. Wiemy o tym dzięki relacji z sali sądowej w Chojnicach. Korespondencję z 8 grudnia wydrukowała trzy dni później bydgoska „Ostdeutsche Presse”. W nagłówku sprawy zapisano niemieckie określenie *fahrlässige Tötung*, czyli nieumyślne spowodowanie śmierci. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+
+Według gazety w niedzielę 17 października jeńcy śpiewali w parku. Miejscowy robotnik pełniący funkcję pomocniczego strażnika oddał strzał w powietrze. Przy drugim strzale jeden z mężczyzn został trafiony. Pozostali przenieśli rannego. Trafił do obozu w Hammerstein, dzisiejszym Czarnem. Mimo operacji zmarł następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+
+Gazeta podała, że sąd w Chojnicach skazał strażnika na rok więzienia. W relacji znamienne jest to, czyje dane zachowały się w druku. Wymieniono oskarżonego, zawód i miejsce zamieszkania. O zabitym napisano tylko, że był rosyjskim jeńcem. Jego nazwiska nadal brakuje. W ustaleniu tożsamości mogłaby pomóc księga zgonów obejmująca obóz w Czarnem z 18 października 1915 roku. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+
+![Sprawa z majątku Breitenfelde](assets/sad1915.jpg)
+
+„Ostdeutsche Presse”, 11 grudnia 1915 r. W relacji sądowej obok nazwy wsi podano Kreis Schlochau. To pozwala odróżnić ją od innych Breitenfelde. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+
+Wojskowy obóz z tej wiadomości działał podczas pierwszej wojny światowej. Użycie późniejszej nazwy Stalag II B przeniosłoby historię o całe pokolenie. Gazeta mówi o parku majątku. Z zachowanego opisu zieleni nie sposób wskazać konkretnej alei, przy której wydarzyła się tragedia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 ### Drugi młyn w przypisie
 
@@ -258,6 +300,12 @@ Kreis Schlochau, s. 49, nr 7. Powyżej wiersza zamieszczamy nagłówki kolumn. [
 
 24 listopada 2001 roku w niemieckiej księdze gości powiatu pojawiły się poszukiwania śladów rodzin Dummer, Dumke i Geffe w okolicy majątku, wsi i wybudowań Lędyczka. 21 sierpnia 2003 roku rodzina Gerdy Flehmer szukała osób, które mogłyby jej przesłać życzenia na osiemdziesiąte urodziny. Według wpisu urodziła się 20 października 1923 roku w Breitenfelde. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
+### Na której drodze szukać rodzinnego domu
+
+W niemieckich zapytaniach o rodziny z tej okolicy przewijają się wieś, majątek i wybudowania. Każde z tych określeń zawęża poszukiwania. Sam skrót *Kr.* przed Schlochau ustala powiat. Dopiero dalsza część zapisu może rozstrzygnąć, czy nadawca miał na myśli dom w zwartej zabudowie, mieszkanie przy folwarku, czy zabudowania przy młynie. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [65](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+Na arkuszu Hammerstein punktem odniesienia może być kościół. Od niego warto przejść na południowy wschód, ku zabudowaniom gospodarczym i parkowi. Gdy w rodzinnej korespondencji pojawia się młyn, trzeba uwzględnić obie nazwy z leksykonu. Wpisy z księgi gości nie przypisują żadnej z poszukiwanych rodzin do konkretnego numeru budynku. Do takiego porównania potrzebny jest jeszcze plan wymieniony w Ost-Dok 3. [65](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [43](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
 ### Dobrepole, potem Sierpowo
 
 Gminny zarys historii przytacza nazwę przejściową Dobrepole i datuje używanie nazwy Sierpowo od 1946 roku. Rozporządzenie z 1 lipca 1947 roku ogłoszono 22 sierpnia. W jego tabeli nazwa niemiecka stoi obok polskiej, formy dopełniacza i przymiotnika. Rok później Sierpowo znajdziemy w gminie Cierznie. [3](https://czarne.pl/solectwo-sierpowo.html) [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
@@ -273,6 +321,16 @@ S. 181. Wiersz poniżej Mokrzenicy podaje przedwojenną nazwę Breitenfelde. [46
 ### Data poświęcenia
 
 Diecezja wskazuje 21 września 1947 roku. Przemawia za tym również wiadomość z lipca 1948 roku od administratora parafii w Uniechowie, ks. Kriegera. Już wtedy wymieniał Sierpowo pośród poświęconych kościołów. Dlatego nie przyjmujemy roku 1954 podanego w gminnym zarysie. Dziś świątynia św. Judy Tadeusza Apostoła jest filią parafii w Krzemieniewie, erygowanej 4 sierpnia 1989 roku. [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
+
+### Jak odczytać kartę numer dwa
+
+W rozporządzeniu z 22 sierpnia 1953 roku Sierpowo występuje w jednym szeregu z Sokolem i Krzemieniewem. Przy każdej nazwie stoi liczba. Sierpowo ma numer 17, Sokole 53, Krzemieniewo 117. Są to numery obrębów. Dokument wymienia w tym miejscu tylko południowo-zachodnią część karty 2 tych obrębów, którą włączano do gminy Szczecinek. [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
+To ważne przy lekturze późniejszego opracowania o zmianach granic powiatu. W krótkim streszczeniu łatwo zgubić słowa o części karty. Gdyby przenieść całą wieś na drugą stronę granicy, trudno byłoby zrozumieć, dlaczego w kolejnym roku pojawia się jako siedziba rady w powiecie człuchowskim. [72](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3) [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2) [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+![Sierpowo nr 17 w punkcie czwartym](assets/granica53.jpg)
+
+Dziennik Ustaw z 1953 roku, s. 312. Słowa o części karty 2 poprzedzają nazwy trzech miejscowości. [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
 ### Do rady w Sierpowie
 
@@ -292,6 +350,24 @@ Paragraf 2 pkt 5 uchwały z 29 września łączy obszary Sierpowa i Wyczech w�
 
 Uchwała z 9 grudnia wymienia sołectwa nowej gminy. [60](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+### Dziewięć nazw po drugiej stronie granicy
+
+Przy ustalaniu, kto od 1954 roku miał załatwiać sprawy w Sierpowie, przydają się dwie uchwały z tego samego numeru dziennika urzędowego. Pierwsza, o numerze 43/54, wylicza cztery dawne gromady gminy Cierznie. Były to Sierpowo, Sokole, Domisław i Krzemieniewo. Dalej wymienia Lędyczek Leśny z wybudowaniami. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+Druga uchwała, nr 45/54, pokazuje tę samą zmianę od strony Lędyczka. W jednym akapicie odczytamy Śródborze, Sierpówko, Borówno, Brzozówkę, Smużek, Leśnicę, Rębno, Buszkowo i Ostrza. W pierwszej uchwale w wyliczeniu występują jeszcze Prądy. Przy konkretnej zagrodzie trzeba zachować numer dokumentu, z którego pochodzi zapis. Skrócenie obu list do jednej usunęłoby tę różnicę. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
+
+![Miejscowości wyłączone z Lędyczka](assets/ledyczek.jpg)
+
+Uchwała nr 45/54 z 5 października 1954 roku. Porównaj § 1 z punktem 20 uchwały nr 43/54 zamieszczonym wyżej. [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
+
+### Co przetrwało po radzie
+
+Przed radą stawały sprawy przekraczające granice jednej wsi. Opublikowany w prasie projekt organizacji zespołu rolnego przewidywał współpracę między innymi agronoma, zootechnika i specjalisty od melioracji. Dla rolnika pole, stan rowu i pasza dla zwierząt spotykały się w jednym gospodarstwie. W urzędzie wiedzę o tych sprawach mieli połączyć ludzie różnych zawodów. [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
+
+W słupskim oddziale Archiwum Państwowego w Koszalinie pozostał po tym urzędzie zespół o nazwie *Prezydium Gromadzkiej Rady Narodowej w Sierpowie*. Sygnatura 27/769/0 obejmuje 115 jednostek z lat 1955–1972. Daty w katalogu dotyczą materiałów zachowanych w zespole. O utworzeniu gromady rozstrzyga wcześniejsza uchwała. W 1971 roku podjęto następną, łączącą gromady Sierpowo i Wyczechy w gromadę Czarne. [71](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
+Jakich śladów szukać w aktach? Dla Domisławia i Sokola ważne byłyby wzmianki o drogach i budynkach szkolnych. Dla samego Sierpowa szczególnie cenne byłyby zapisy z 1966 roku, kiedy powstawał pomysł urządzenia sadu. Katalog zespołu pozwala podać adres poszukiwań. Nie zawiera cyfrowych kopii protokołów ani dowodu, że rada omawiała założenie sadu na konkretnym posiedzeniu. [71](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
+
 ## 1966–2026 · Jabłka z Sierpowa
 
 W 1966 roku Jan Micyk i Mieczysław Wojtaszek zamierzali urządzić tu duży sad. Przez pierwsze lata obok drzewek były zboża, okopowe, warzywa i bydło. Około 300 hektarów, o których pisała później reporterka, to rozmiar gospodarstwa na pewnym etapie jego rozwoju. Nie znamy z tej liczby powierzchni samych nasadzeń. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
@@ -300,15 +376,55 @@ W 1966 roku Jan Micyk i Mieczysław Wojtaszek zamierzali urządzić tu duży s
 
 Latem 1982 roku po sadzie oprowadzali Leonardę Uljanicką inżynierowie Roman Fischer i Andrzej Gogolek. Pokazywali kwatery odmian Wealthy, McIntosh, Spartan i Malinowa. Zatrudniali 36 stałych pracowników, potrzebowali już 50, a docelowo 70. Zakład planował dwa domy dla 36 rodzin i przechowalnię na tysiąc ton. Reportaż pozwala poznać zamiary, dalsze losy inwestycji wymagają sprawdzenia. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
+### Odmiana, kwatera i termin sprzedaży
+
+Podczas letniego spaceru po sadzie w 1982 roku uwagę reporterki kierowano także na przyszłoroczny zbiór. Na gałęziach dojrzewały owoce, a obok były już pąki, z których miały rozwinąć się kwiaty lub liście. W starszych kwaterach na swoją kolej czekało cięcie, w młodszych formowanie koron. Potrzebni byli ludzie, którzy potrafili odróżnić jedno zadanie od drugiego i wracali do tych samych drzew przez kilka sezonów. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
+
+Mieszkania i chłodne miejsce na owoce trafiły dlatego do jednego planu. Bez mieszkań trudno było powiększyć stałą załogę. Bez przechowalni o terminie sprzedaży decydowało to, jak długo uda się utrzymać jakość jabłek po zbiorze. Na papierze zakład miał w przyszłości pomieścić tysiąc ton. W sezonie pomagały ekipy przyjezdne, a część odbiorców kupowała owoce dla pracowników swoich zakładów. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
+
+### Ile kosztowało dwadzieścia kilo jabłek
+
+We wrześniu 1983 roku w gazecie ukazała się instrukcja, jak kupować owoce i warzywa na zimę. Wśród możliwości znalazło się zamówienie jabłek bezpośrednio w Sierpowie. Za kilogram pierwszej klasy podawano dwadzieścia złotych. Tańsze jabłka można było kupić nawet po dziesięć. Gazeta wspominała również o możliwości samodzielnego zbioru. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
+
+Gdyby ktoś zamówił po dwadzieścia kilogramów w każdej z tych cen, za jedną partię zapłaciłby czterysta, za drugą dwieście ówczesnych złotych. Waga dwudziestu kilogramów służy tu tylko do porównania. Oddzielnie gazeta opisywała bezpłatny dowóz przy dużych zakupach na kiermaszach w miastach. Tego udogodnienia nie przypisujemy sprzedaży na miejscu w sadzie. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
+
 ### Sklep, świetlica i turniej wsi
 
 W 1985 roku gazeta informowała o przejęciu opieki nad klubami w gminie przez koła gospodyń wiejskich. Z innej notatki wiemy, że jedyny sklep w Sierpowie zamykano o piętnastej. W ferie świetlica zapraszała dzieci od trzynastej do piętnastej. Latem 1988 roku drużyna z Sierpowa wystąpiła na boisku Skry w Bińczu w turnieju dziewięciu wsi. [49](https://bibliotekacyfrowa.eu/Content/7143/Image001.pdf#page=8) [50](https://bibliotekacyfrowa.eu/Content/79187/PDF/80729-0001.pdf#page=5) [51](https://bibliotekacyfrowa.eu/Content/7844/8091-0001.pdf#page=14) [52](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
+### Droga, która miała w nazwie sad
+
+W urzędowym wykazie dróg z lipca 1988 roku pod pozycją 43 widnieje trasa o numerze 39 06 122 Z. Biegła od Sierpowa przez Zakład Sadowniczy do drogi zapisanej w druku jako 49 483. W sąsiedniej rubryce powtórzono nazwę zakładu. Dla osoby szukającej dawnego wjazdu na teren gospodarstwa najważniejsza może być kolejność tych trzech nazw w wykazie. [69](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+![Dojazd do Zakładu Sadowniczego](assets/trakt88.jpg)
+
+Obraz 11, wiersz 43 wykazu. Zachowano numer końcowej drogi w brzmieniu z 1988 r. [69](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 ### Dokumenty uratowane z ognia
 
 W styczniu 1988 roku zakład wydzierżawiła od Spółdzielni Ogrodniczo-Pszczelarskiej w Człuchowie firma DORA. Rozmowy o sprzedaży nie przyniosły rezultatu. Część nieruchomości była spółdzielcza, a sad i pałac należały do Skarbu Państwa. W drugiej połowie 1991 roku zmienił się dzierżawca. [53](https://bibliotekacyfrowa.eu/Content/4357/Image00007.pdf#page=5) [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
 
 11 marca 1992 roku Robert Małolepszy opisał wizytę komisji w podupadłym zakładzie. Benedykt Otton próbował ratować palące się akta. Wśród nich były plany nasadzeń, dokumentacja ujęcia wody i mapy geodezyjne. Nie znamy dalszego losu ocalonych papierów ani rozstrzygnięć w sporze o mienie. Sześć lat później gazeta wróciła w te okolice przy okazji protestu rodzin pozbawionych pracy w sąsiednim Krzemieniewie. [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5) [62](https://bibliotekacyfrowa.eu/Content/13383/outimg-0001.pdf#page=10)
+
+### Siedem rodzin pod tym samym dachem
+
+W reportażu z 1992 roku pałac wraca jako dom. Oprócz dyrektora mieszkało w nim siedem rodzin. Części z nich nakazano przeprowadzkę ze względu na stan budynku i potrzebę remontu. Mieszkańcy pisali odwołania. Obok rozliczeń za instalacje, stolarkę i doprowadzenie wody pojawiło się pytanie o to, kto i na jak długo może zostać w swoim mieszkaniu. [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
+
+Ten szczegół zmienia też sposób czytania planu z 1982 roku. Dekadę wcześniej mieszkania miały zachęcić ludzi do podjęcia pracy w Sierpowie. W późniejszej relacji rodziny już tu mieszkające martwiły się o dalszy los swoich lokali. Nie wiadomo, czy którakolwiek z nich miała wcześniej dostać mieszkanie w jednym z dwóch zapowiadanych domów. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4) [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
+
+### Jeszcze raz praca w sadzie?
+
+W maju 2001 roku nazwa Sierpowo wróciła na łamy prasy przy okazji projektu Powiatowego Urzędu Pracy w Człuchowie. Wśród proponowanych zajęć dla osób bez zatrudnienia znalazła się rekultywacja sadu. W tym samym programie wymieniono remont w Człuchowie i prace w Wandzinie. Liczby planowanych miejsc pracy w artykule dotyczą całego powiatu. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5)
+
+W chwili publikacji trwały starania o pieniądze. Projekt pokazuje, że dziewięć lat po wizycie komisji myślano o przywróceniu wartości użytkowej terenu. Pozostają do odnalezienia umowy lub sprawozdanie z wykonanych robót. Dopiero one pozwoliłyby ustalić, czy do sadu wrócili ludzie i które kwatery objęto pracami. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5) [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
+
+### Ostatnie roczniki miejscowej szkoły
+
+W zapowiedzi roku szkolnego 1986/87 Sierpowo, Bińcze i Domisław znalazły się w prasowym wykazie szkół czteroklasowych. Starsze dzieci z Sierpowa uczyły się również w Krzemieniewie. Rok później mieszkańcom trzech wsi przedstawiono nowy termin ukończenia rozbudowy szkoły w Krzemieniewie. Na zebraniach zadeklarowano wspólną pomoc przy pracach. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+
+W czerwcu 1996 roku w zestawieniu dla gminy znalazły się już tylko dwie czteroklasowe filie, w Domisławiu i Bińczu. Sierpowa tam nie wymieniono. Te dwie gazety pozwalają zawęzić poszukiwania ostatniego miejscowego rocznika. Do podania roku zamknięcia szkoły potrzebny byłby jeszcze dokument gminy lub dziennik ostatniej klasy. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [74](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
+
+Latem 2001 roku dzieci ze wsi miały miejsce spotkań w świetlicy. W sierpniu zapraszano je w środy, czwartki i piątki między czternastą a szesnastą. Identyczny rozkład podano dla sąsiedniego Sokola. [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
 ### Dokąd jadą dzieci?
 
@@ -368,9 +484,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1856** — Parcelacja części gruntów. [3](https://czarne.pl/solectwo-sierpowo.html)
 
+**III 1880** — Młyn i wybudowania w wykazie właściwości sądu w Czarnem. [32](https://digi.bib.uni-mannheim.de/reichsanzeiger/ocr/film/tesseract-4.0.0-20181201/038-7957/0544.hocr)
+
+**1 XII 1885** — Spis wykazuje 244 mieszkańców w gminie i 276 w dobrach. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
 **1887** — Szkoła Hermanna Hinza. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
 **1893** — Nowy budynek szkolny. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+**1 XII 1910** — Spis wymienia dwie jednostki o łącznej ludności 395 osób. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**17 X 1915** — Postrzelenie rosyjskiego jeńca w parku majątku. Ranny umiera następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+
+**11 XII 1915** — Ukazuje się korespondencja z procesu w Chojnicach. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+
+**16 VI 1925** — Spis ludności, którego wyniki przedstawiono później według granic z 1930 r. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **1927** — 72 dzieci w trzech klasach. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
@@ -378,7 +506,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Urzędowa nazwa Sierpowo i poświęcenie kościoła. [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
+**5 VIII 1948** — Ósma gromada w wykazie gminy Cierznie. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
+**22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu 17. [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
 **1954** — Siedziba gromadzkiej rady narodowej. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+**5 X 1954** — Uchwała o włączeniu miejscowości z Lędyczka do gromady Sierpowo. [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
 
 **1960** — Wpis do rejestru zabytków. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
@@ -386,11 +520,35 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1971–72** — Koniec gromady, następnie utworzenie gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
+**1972** — Zmiana pokrycia dachu kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
 **1982** — Reportaż z kwater jabłoni. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
+
+**21 IX 1983** — Gazeta podaje ceny jabłek i możliwość zamawiania ich w Sierpowie. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
+
+**XII 1985** — Prasa opisuje rolę kół gospodyń w opiece nad klubami. [49](https://bibliotekacyfrowa.eu/Content/7143/Image001.pdf#page=8)
+
+**1986** — Sierpowo w wykazie szkół czteroklasowych. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
 
 **1987** — Trzy wsie wspierają rozbudowę szkoły. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
+**I 1988** — DORA obejmuje zakład w dzierżawę. [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
+
+**11 VII 1988** — Droga do zakładu w urzędowym wykazie. [69](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+
+**1 VIII 1988** — Sprawozdanie z turnieju dziewięciu wsi w Bińczu. [52](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
+**4 VIII 1989** — Erygowanie parafii w Krzemieniewie. [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+
+**17 VIII 1990** — W prezentacji gminy pojawia się DORA z Sierpowa. [53](https://bibliotekacyfrowa.eu/Content/4357/Image00007.pdf#page=5)
+
 **1992** — Gazeta opisuje los dokumentacji zakładu. [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
+
+**10 VI 1996** — Sierpowa nie ma w prasowym zestawieniu dwóch filii w gminie. [74](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
+
+**18 V 2001** — Powiatowy projekt przewiduje rekultywację sadu. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5)
+
+**10 VIII 2001** — Program wakacyjny dla dzieci w świetlicy. [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
 **2003** — Urodzinowa prośba rodziny Gerdy. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
@@ -442,6 +600,30 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Roman Fischer i Andrzej Gogolek** — Sad w 1982 roku
 
 **Benedykt Otton** — Ratowanie dokumentów
+
+**Michael Zabel** — Duchowny wymieniony w 1714 r.
+
+**Jacob Grützmacher** — Dzieje parafii
+
+**Johann Friedrich i Johann Samuel Hollatz** — Duchowni
+
+**Christian Gottlieb Frank** — Pastor od 1805 r.
+
+**Wilhelm Böse** — Majątek w wykazie z 1906 r.
+
+**Oskar Pauly** — Majątek w wykazie z 1909 r.
+
+**Christoph Steffen** — Majątek w wykazie z 1922 r.
+
+**Fritz Mertinat** — Inwentarz dzwonów
+
+**Dorota Cieślik** — Karta zabytku z 1993 r.
+
+**Ks. Krieger** — Relacja z Uniechowa · 1948
+
+**Leonarda Uljanicka** — Reportaż z sadu · 1982
+
+**Robert Małolepszy** — Reportaż o zakładzie · 1992
 
 ### Gdzie szukać śladów rodziny?
 
@@ -520,6 +702,8 @@ Im Katasterindex von 1772/73 findet man den Ort unter Breitenfeld, zum Teil mit 
 Die evangelische Pfarrstelle wurde 1827 nach Landeck verlegt. 1887 unterrichtete Hermann Hinz in Breitenfelde hundert Schulkinder. Die Fachwerkkirche wurde am 21. September 1947 katholisch geweiht und gehört heute zur Pfarrei Krzemieniewo. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 Im alten Gästebuch des Kreises suchte eine Familie 2003 nach Geburtstagsgrüßen für die hier geborene Gerda Flehmer. Zwei polnische Reportagen von 1982 und 1992 erzählen von der Arbeit in der Obstplantage und vom späteren Niedergang des Betriebs. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4) [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
+
+Im Dezember 1915 berichtete die „Ostdeutsche Presse“ über den Tod eines russischen Kriegsgefangenen, der im Oktober im Gutspark angeschossen worden war. Der Bericht aus Konitz nennt den Namen des Gefangenen nicht. Für die Nachkriegszeit ist in der Abteilung Słupsk des Staatsarchivs Koszalin der Bestand 27/769/0 zum örtlichen Nationalrat verzeichnet. Noch im Mai 2001 wurde in der Regionalpresse ein Vorhaben zur Rekultivierung der Obstplantage erwähnt. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7) [71](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5)
 
 ## Źródła i opracowania
 
@@ -723,6 +907,39 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 66. [Deutsche Biographie, Winrich von Kniprode](https://www.deutsche-biographie.de/118633791.html) · DE  
    Biogram wielkiego mistrza. Data wyboru 6 I 1352 r. ma znaczenie dla datowania przywileju nr 29. — Krytyka chronologii · XII 2026
 
+67. [„Ostdeutsche Presse”, nr 290, 11 XII 1915 r., Gerichtssaal](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7) · DE  
+   Bydgoszcz. Obraz 7, druga szpalta. Relacja z Chojnic datowana 8 grudnia. Zdarzenie z 17 października w majątku Breitenfelde, Kreis Schlochau. — Odczyt ze skanu · XII 2026
+
+68. [Rozporządzenie Rady Ministrów z 22 VIII 1953 r., Dz.U. nr 41, poz. 194](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2) · PL  
+   S. 311–312, § 1 pkt 3 i 4. Sokole Leśne w pkt 3. W pkt 4 część karty 2 obrębów Sokole, Sierpowo i Krzemieniewo. — Odczyt ze skanu · XII 2026
+
+69. [Dziennik Urzędowy Województwa Słupskiego, 11 VII 1988 r.](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11) · PL  
+   Wykaz dróg w gminie Czarne, obraz 11. Poz. 23–25 oraz 43. Nazwy używane w ewidencji dróg. — Odczyt ze skanu · XII 2026
+
+70. [Na nudę, „Dziennik Człuchowski”, 10 VIII 2001 r.](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8) · PL  
+   Nr 32 (145), s. 8. Plan zajęć w świetlicach Sokola, Sierpowa i Wyczech. — Odczyt tekstu cyfrowego · XII 2026
+
+71. [Prezydium Gromadzkiej Rady Narodowej w Sierpowie, 27/769/0](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) · AKTA  
+   Archiwum Państwowe w Koszalinie, Oddział w Słupsku. Lata 1955–1972, 115 jednostek. W wyszukiwarce archiwum szukaj sygnatury 27/769/0. Dostępny wykaz zespołów, bez skanów akt. — Opis zespołu · XII 2026
+
+72. [Stefan Żurawski, „Słupskie Studia Historyczne” 2, 1993, s. 155–162](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3) · PL  
+   S. 156–162. Zmiany terytorialne powiatu człuchowskiego. Dla granic rozstrzygające są brzmienia aktów z 1953 i 1954 r. — Odczyt ze skanu · XII 2026
+
+73. [„Głos Pomorza”, początek roku szkolnego 1986/87](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) · PL  
+   Obraz 8. Informacja z Czarnego o szkołach cztero- i ośmioklasowych, planowanej liczbie uczniów i dowozach. — Odczyt tekstu cyfrowego · XII 2026
+
+74. [„Głos Słupski”, nr 133 (1384), 10 VI 1996 r.](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16) · PL  
+   S. 16. Szkoły w gminie Czarne. Podległość filii w Bińczu i Domisławiu. — Odczyt tekstu cyfrowego · XII 2026
+
+75. [Uchwała WRN w Koszalinie nr 45/54 z 5 X 1954 r.](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11) · PL  
+   Dziennik Urzędowy WRN nr 17, s. 105. Prawa kolumna, § 1. Miejscowości wyłączone z miasta Lędyczek i włączone do gromady Sierpowo. — Odczyt ze skanu · XII 2026
+
+76. [Nie ma potrzeby wyruszać poza województwo, 21 IX 1983 r.](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7) · PL  
+   Prasa regionalna, s. 7. Zaopatrzenie zimowe. Zamówienia owoców z Sierpowa, ceny i zasady kiermaszów. — Odczyt tekstu cyfrowego · XII 2026
+
+77. [Starosta załatwi?, „Głos Słupski”, nr 114, 18 V 2001 r.](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5) · PL  
+   S. 5. Projekt programu powiatowego urzędu pracy. Wymieniono rekultywację sadu w Sierpowie. Brak potwierdzenia realizacji. — Odczyt tekstu cyfrowego · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 20 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Skany przywilejów pochodzą z wydania Paula Panskego z 1921 roku. **Ilustracje** · Zdjęcia kościoła i cmentarza © MOs810, Wikimedia Commons, 8 III 2016, pomniejszone i zapisane w formacie WebP. Okładka jest współczesną ilustracją stworzoną z pomocą AI na podstawie fotografii MOs810. Woźnica, zaprzęg i otoczenie są wyobrażone. Sześć zdjęcia i ilustracja na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mapy z arkusza Hammerstein 2367, AMPG, skan z Archiwum Map WIG. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie drugie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Skany przywilejów pochodzą z wydania Paula Panskego z 1921 roku. **Ilustracje** · Zdjęcia kościoła i cmentarza © MOs810, Wikimedia Commons, 8 III 2016, pomniejszone i zapisane w formacie WebP. Okładka jest współczesną ilustracją stworzoną z pomocą AI na podstawie fotografii MOs810. Woźnica, zaprzęg i otoczenie są wyobrażone. Sześć zdjęcia i ilustracja na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mapy z arkusza Hammerstein 2367, AMPG, skan z Archiwum Map WIG. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
