@@ -190,6 +190,8 @@ W 1789 roku topografia Goldbecka notowała 29 dymów, czyli domów z paleniski
 
 W czerwcu 1841 roku w Breitenfelde trwał wykup powinności wobec dworu. Prowadził go komisarz Märtins z Człuchowa. Kto miał w tej sprawie jakieś prawa, a nie został wezwany, mógł się zgłosić do 27 sierpnia. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
 
+Siedem lat później ten sam komisarz prowadził w Breitenfelde następną sprawę, podział pastwisk. Rejencja ogłosiła to 3 maja 1848 roku. Nie wiedziała jeszcze na pewno, komu przysługują prawa, dlatego pominięci mogli się zgłosić do 1 lipca. Wyniku podziału nie znamy. [146](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n409/mode/1up)
+
 ### Właściciel z erraty
 
 Goldbeck opisał Breitenfelde jako szlachecką wieś z folwarkiem, młynem i luterańskim kościołem nad Gwdą. Należała do dóbr Blumfelde, razem z Zamartem i Klein Jentznick. Tutejsza parafia miała trzy filie: Crummensee, Wusters i Gotzkau, czyli Krzemieniewo, Ostrzę i Gockowo. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
@@ -744,6 +746,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1848** — Leksykon Huhna: 266 mieszkańców razem z młynem i folwarkiem. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up)
 
 **1848** — Carl Wien z Breitenfelde podpisuje protest przeciw trasie kolei. [140](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
+
+**3 V 1848** — Rejencja ogłasza, że w Breitenfelde trwa podział pastwisk. [146](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n409/mode/1up)
 
 **14 II 1850** — W Eggebrechtsmühle rodzi się pisarka Maria Albrecht. [108](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up)
 
@@ -1494,6 +1498,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 145. [Die landwirthschaftlichen Versuchs-Stationen, t. 15](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up) · DE  
    Chemnitz 1872, s. 21–37, R. Biedermann o żyzności gleb. Na s. 26 „Boden von Breitenfelde bei Hammerstein”, na s. 37 ocena próbki nr 1. — Odczyt ze skanu · XII 2026
+
+146. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n409/mode/1up) · DE  
+   Dodatek do nr 20 z 17 maja 1848 roku, s. 254, poz. 5: „Weide-Separation, Breitenfelde, Schlochau”, komisarz Märtins. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
