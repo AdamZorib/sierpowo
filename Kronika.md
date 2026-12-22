@@ -160,7 +160,7 @@ Siedzibą parafii było Sierpowo, a kościoły filialne miały Krzemieniewo, Os
 
 Dwa lata po połączeniu, 6 kwietnia 1829 roku, rejencja w Kwidzynie spisała zasady nowej parafii. Kościołem macierzystym był Lędyczek. Sierpowo, Krzemieniewo i Ostrza miały kościoły filialne. W każdą niedzielę pastor odprawiał nabożeństwa w dwóch z nich. Do Sierpowa przypisano jako gości Domshoff, młyn Egbrechts-Mühle i leśniczówkę Barkriege. Wcześniej nie należały do żadnej parafii. Dekret podaje też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub 2 talary. Właściciele większych gospodarstw, rzemieślnicy, młynarze i dzierżawcy płacili więcej: 1 talar i 3 talary. Za dodatkowy wyjazd pastor dostawał szefel owsa albo 15 groszy. Do budów kościelnych w Lędyczku właściciel Sierpowa dokładał 6 procent kosztów. [137](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
 
-W 1871 roku do kościoła w Sierpowie przypisano ewangelików z Domisławia, Bockriege i Eggebrechtsmühle. Dekret znamy na razie tylko ze skorowidza dziennika urzędowego. [95](https://archive.org/details/pbc.gda.pl.Register_76513/page/n9/mode/1up)
+W 1871 roku ewangelików z Domslaff, Barkriege i Eggebrechtsmühle przypisano do kościoła w Sierpowie na stałe. Dotąd należeli do niego jako goście. Odtąd mieli płacić za obrzędy i ponosić ciężary parafii tak jak miejscowi. Posługę nadal pełnił pastor z Lędyczka. [95](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638)
 
 ![Wieża i jej hełm](assets/foto3.webp)
 
@@ -1400,8 +1400,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 94. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1846, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up) · DE  
    Ogłoszenie nr 26 landrata w Człuchowie z 11 IX 1846 r. — Odczyt ze skanu · XII 2026
 
-95. [Amtsblatt der Königlichen Regierung zu Marienwerder, skorowidz za 1871 rok](https://archive.org/details/pbc.gda.pl.Register_76513/page/n9/mode/1up) · DE  
-   Dekret parafialny z numeru 14, s. 150. Pełnego tekstu nie obejrzano. — Odczyt ze skanu · XII 2026
+95. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1871](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638) · DE  
+   S. 150 (obraz 638), pkt 10. Dekret parafialny ogłoszony w lipcu 1871 r. — Odczyt ze skanu · XII 2026
 
 96. [Westpreussisches Güter-Adressbuch, Paul Niekammer, Stettin 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) · DE  
    S. 140–141, Breitenfelde i Eggebrechtsmühle. W zbiorze plik „Westpreussisches Gueter-Adressbuch- 1903”, strony pliku 176–177. — Odczyt ze skanu · XII 2026
