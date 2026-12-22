@@ -407,6 +407,8 @@ Zostaje 60 wpisów: 38 o rannych, 12 o zaginionych i 10 o śmierci. To nie j
 | Arthur Bölz | 26 VI 1918 | Poległ. |
 | Paul Berndt | 18 VIII 1919 | Kompania budowy kolei, urodzony 15 IX 1888. Zmarł z choroby 17 XI 1918. |
 
+Arthur Bölz z tabeli to najpewniej Arthur Völz. W księdze 265. rezerwowego pułku piechoty zapisano, że urodził się 15 listopada 1893 roku w Breitenfelde w powiecie człuchowskim i zginął 27 kwietnia 1918 roku. Na liście strat pojawił się dwa miesiące później. [122](https://archive.org/details/rir265_rir267/page/n1081/mode/1up) [116](https://des.genealogy.net/eingabe-verlustlisten/search)
+
 Gustav Orthmann nosił nazwisko dawnego nauczyciela i kantora Samuela Orthmanna. Czy byli rodziną, nie wiemy. [116](https://des.genealogy.net/eingabe-verlustlisten/search) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 Najdłużej można śledzić Gustava Wollermanna. We wrześniu 1914 roku był podoficerem 5. pułku grenadierów i zaginął. W listopadzie dopisano, że leży w lazarecie. W sierpniu 1916 roku miał już stopień wicefeldfebla i był lekko ranny. W grudniu 1917 roku znów był lekko ranny, ale został przy oddziale. Na liście z 15 maja 1918 roku jest podporucznikiem rezerwy. Zaginął po raz drugi. Dalszego losu nie znamy. Dwa ostatnie wpisy łączy data urodzenia, 25 stycznia, wcześniejsze tylko nazwisko, imię i wieś. To najpewniej jeden człowiek. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
@@ -696,6 +698,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 X 1915** — Postrzelenie rosyjskiego jeńca w parku majątku. Ranny umiera następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
 **11 XII 1915** — Ukazuje się korespondencja z procesu w Chojnicach. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+
+**27 IV 1918** — Ginie Arthur Völz z Breitenfelde. [122](https://archive.org/details/rir265_rir267/page/n1081/mode/1up)
 
 **15 V 1918** — Podporucznik Gustav Wollermann na liście zaginionych. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -1312,6 +1316,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Jahresbericht des Königlichen Fürstin-Hedwig-Gymnasiums zu Neustettin, 1897/98](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up) · DE  
    Metryka uczniów z objaśnieniami, s. 40, nr 88. Michael Christoph Grützmacher aus Breitenfelde. — Odczyt ze skanu · XII 2026
+
+122. [Das Reserve-Infanterie-Regiment Nr. 265 in Angriff und Abwehr 1914–1918](https://archive.org/details/rir265_rir267/page/n1081/mode/1up) · DE  
+   Wyd. B. Sporn, Zeulenroda. Lista poległych, 3. kompania, Arthur Völz. W Internet Archive dostępny jest przepisany tekst, nie obraz strony. — Odczyt z przepisanego tekstu · XII 2026
 
 ## O opracowaniu
 
