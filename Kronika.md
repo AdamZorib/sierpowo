@@ -34,7 +34,7 @@ W gminnym zarysie i programie opieki nad zabytkami występuje rok 1352, a imi
 
 W samym nadaniu Winrich von Kniprode nosi już tytuł wielkiego mistrza. Tymczasem według „Deutsche Biographie” wybrano go dopiero 6 stycznia 1352 roku. To jedyny argument przeciw dacie z nagłówka. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [66](https://www.deutsche-biographie.de/118633791.html)
 
-Za rokiem 1350 przemawia więcej. Odnowienie z 1381 roku podaje datę słowami, Niedziela Palmowa roku pięćdziesiątego. Na tej samej stronie wydania Panske zamieścił inny dokument Ludolfa Hakego, numer 28, wystawiony w środę 17 marca 1350 roku. Cztery dni przed naszą niedzielą był więc komturem w Człuchowie. W listopadzie 1354 roku urząd ten sprawował już Henryk von Thabach, a Hake wystąpił tylko jako świadek. Najprostsze wyjaśnienie jest takie, że pisarz z 1381 roku przepisał dawną treść i dodał Winrichowi tytuł, pod którym go pamiętano. To wniosek, nie wiadomość z dokumentu. Bliżej nam jednak do 1350 roku niż do 1352. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Za rokiem 1350 przemawia więcej. Odnowienie z 1381 roku podaje dzień i rok nadania, Niedzielę Palmową 1350 roku. W druku rok zapisano cyframi rzymskimi, „M°CCC° in dem L° iare”. Na tej samej stronie wydania Panske zamieścił inny dokument Ludolfa Hakego, numer 28, wystawiony w środę 17 marca 1350 roku. Cztery dni przed naszą niedzielą był więc komturem w Człuchowie. W listopadzie 1354 roku urząd ten sprawował już Henryk von Thabach, a Hake wystąpił tylko jako świadek. Najprostsze wyjaśnienie jest takie, że pisarz z 1381 roku przepisał dawną treść i dodał Winrichowi tytuł, pod którym go pamiętano. To wniosek, nie wiadomość z dokumentu. Bliżej nam jednak do 1350 roku niż do 1352. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Wersja z roku 1352](assets/plan33.jpg)
 
@@ -350,7 +350,7 @@ Różnica powierzchni to 628,7 ha. Przy badaniu losów jednej rodziny przydaje s
 
 W czasie pierwszej wojny światowej w majątku Breitenfelde w powiecie człuchowskim przebywali rosyjscy jeńcy wojenni. Wiemy o tym dzięki relacji z sali sądowej w Chojnicach. Korespondencję z 8 grudnia wydrukowała trzy dni później bydgoska „Ostdeutsche Presse”. W nagłówku sprawy zapisano niemieckie określenie *fahrlässige Tötung*, czyli nieumyślne spowodowanie śmierci. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
-Według gazety w niedzielę 17 października jeńcy śpiewali w parku. Uwagę pomocniczego strażnika, miejscowego robotnika, zwróciła na to żona innego robotnika. Mężczyzna był podpity. Odpowiedział, że zaraz „pośle im jednego”. Pierwszy raz strzelił w powietrze. Jeńcy się roześmiali, a dwaj podeszli bliżej. Za drugim razem trzymał rewolwer niżej i trafił jednego z nich. Pozostali przenieśli rannego. Trafił do obozu w Hammerstein, dzisiejszym Czarnem. Mimo operacji zmarł następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+Według gazety w niedzielę 17 października jeńcy śpiewali w parku. Uwagę pomocniczego strażnika, miejscowego robotnika, zwróciła na to żona robotnika. Mężczyzna był podpity. Odpowiedział, że zaraz „pośle im jednego”. Pierwszy raz strzelił w powietrze. Jeńcy się roześmiali, a dwaj podeszli bliżej. Za drugim razem trzymał rewolwer niżej. Według gazety nie zważał na to, że jeden z jeńców się do niego zbliża, i go trafił. Pozostali przenieśli rannego. Trafił do obozu w Hammerstein, dzisiejszym Czarnem. Mimo operacji zmarł następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
 W „Der Gesellige” z tej samej niedzieli jest ogłoszenie Pauly’ego. Od zaraz szukał pługa motorowego albo parowego, żeby zaorać 400 mórg, czyli około stu hektarów. W listopadzie pani Pauly szukała dyplomowanej wychowawczyni, ewangeliczki, do dwojga dzieci w wieku od pięciu do siedmiu lat. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up) [105](https://archive.org/details/dlibra.bibliotekaelblaska.pl.277.17363070/page/n7/mode/1up)
 
@@ -368,7 +368,7 @@ Wojskowy obóz z tej wiadomości działał podczas pierwszej wojny światowej. 
 
 ### Breitenfelde na listach strat
 
-Od 1914 do 1919 roku w Niemczech drukowano listy rannych, zaginionych i poległych żołnierzy. Indeks tych list łączy z tutejszym Breitenfelde 61 wpisów. Jeden pominęliśmy, bo stoi przy nim jeszcze Wilkowo. Przy nazwisku drukowano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy. Od grudnia 1916 do końca 1918 roku nie podawano oddziałów. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
+Od 1914 do 1919 roku w Niemczech drukowano listy rannych, zaginionych i poległych żołnierzy. Indeks tych list łączy z tutejszym Breitenfelde 61 wpisów. Jeden pominęliśmy, bo stoi przy nim jeszcze Wilkowo. Przy nazwisku drukowano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy. Od grudnia 1916 do listopada 1918 roku nie podawano oddziałów. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Zostaje 60 wpisów: 38 o rannych, 12 o zaginionych i 10 o śmierci. To nie jest liczba ludzi, bo jedna osoba mogła trafić na listy kilka razy. Różnych zapisów imienia i nazwiska jest 52. W dwóch wpisach zamiast powiatu człuchowskiego podano Marienwerder. W tej samej rejencji było jeszcze Breitenfelde koło Krojanki, dlatego te dwa są niepewne. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -629,11 +629,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1778** — Dział B przechodzi do Grabowskiego. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
-**1827** — Połączenie parafii z Lędyczkiem. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
-
 **1 IV 1824** — Samuel Orthmann obejmuje szkołę i kantorat. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 **20 V 1824** — Steffen chce przenieść młyn i zbudować tartak. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
+
+**1827** — Połączenie parafii z Lędyczkiem. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 **VI 1841** — Trwa wykup powinności wobec dworu. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
 
@@ -695,9 +695,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1965** — Piętnaście miejsc w gromadzkiej radzie. [84](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116287/page/n1/mode/1up)
 
-**X 1966** — Wzorcowy regulamin zespołu rolnego dla gromady. [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
-
 **1966** — Pomysł utworzenia dużego sadu. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
+
+**X 1966** — Wzorcowy regulamin zespołu rolnego dla gromady. [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
 
 **1971–72** — Koniec gromady, następnie utworzenie gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
