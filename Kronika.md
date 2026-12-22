@@ -158,7 +158,7 @@ Jacob Hoffmann jest wymieniony w 1682 roku, Michael Zabel w 1714. Pośród nas
 
 Siedzibą parafii było Sierpowo, a kościoły filialne miały Krzemieniewo, Ostrza i Gockowo. Frank obsługiwał też Lędyczek. Zmarł 12 stycznia 1827 roku. Sześć dni później połączono Lędyczek, Sierpowo, Krzemieniewo i Ostrzę. Gockowo trafiło do parafii w Olszanowie. Dlaczego pastor nie został na miejscu? Plebania w Sierpowie popadła w ruinę, a ówczesny właściciel dóbr, który był patronem kościoła, odmówił pieniędzy na odbudowę. W Lędyczku plebanię nabyto za pieniądze ze sprzedaży ziemi plebańskiej w Sierpowie. Nowy pastor Gustav Adolph Henkel sprawował urząd do 1866 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
-Dwa lata po połączeniu, 6 kwietnia 1829 roku, rejencja w Kwidzynie wydała dla kościoła w Breitenfelde osobny dekret parafialny. Nazwano go już kościołem filialnym. Dekret ukazał się w dzienniku urzędowym nr 19, na stronie 187. Znamy go na razie ze skorowidza. Taki dekret powinien wymieniać miejscowości należące do kościoła. [137](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
+Dwa lata po połączeniu, 6 kwietnia 1829 roku, rejencja w Kwidzynie spisała zasady nowej parafii. Kościołem macierzystym był Lędyczek. Sierpowo, Krzemieniewo i Ostrza miały kościoły filialne. W każdą niedzielę pastor odprawiał nabożeństwa w dwóch z nich. Do Sierpowa przypisano jako gości Domshoff, młyn Egbrechts-Mühle i leśniczówkę Barkriege. Wcześniej nie należały do żadnej parafii. Dekret podaje też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub 2 talary. Właściciele większych gospodarstw, rzemieślnicy, młynarze i dzierżawcy płacili więcej: 1 talar i 3 talary. Za dodatkowy wyjazd pastor dostawał szefel owsa albo 15 groszy. Do budów kościelnych w Lędyczku właściciel Sierpowa dokładał 6 procent kosztów. [137](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
 
 W 1871 roku do kościoła w Sierpowie przypisano ewangelików z Domisławia, Bockriege i Eggebrechtsmühle. Dekret znamy na razie tylko ze skorowidza dziennika urzędowego. [95](https://archive.org/details/pbc.gda.pl.Register_76513/page/n9/mode/1up)
 
@@ -773,7 +773,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1827** — Połączenie parafii z Lędyczkiem. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
-**6 IV 1829** — Dekret parafialny dla kościoła filialnego w Breitenfelde. [137](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
+**6 IV 1829** — Dekret parafialny dla kościoła filialnego w Breitenfelde. [137](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
 
 **25 IX 1833** — Rejencja dziękuje Güterbockowi za ziemię dla kościoła i nową szkołę. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
 
@@ -1522,8 +1522,8 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 136. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up) · DE  
    Poz. 11, „Subhastations-Patent” sądu w Hammerstein z 12 II 1845 r. — Odczyt ze skanu · XII 2026
 
-137. [J. E. Laube, Haupt-Register zum Amts-Blatt für den Regierungs-Bezirk Marienwerder, 1811–1836](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up) · DE  
-   Chojnice 1838, s. 33, hasło „Einpfarrungs-Decret”. Samego dekretu nie widzieliśmy. — Odczyt ze skanu · XII 2026
+137. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1829, nr 19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353) · DE  
+   S. 183–184 i 187–189 (obrazy 349–350 i 353–355). Dekrety nr I i III z 6 kwietnia 1829 r. Hasło w skorowidzu: J. E. Laube, Haupt-Register, Chojnice 1838, s. 33. — Odczyt ze skanu · XII 2026
 
 138. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
    Elbing 1937. S. 45–46, Breitenfelde w 1437 roku. Autor nie podaje sygnatury protokołu z 1437 roku. — Odczyt ze skanu · XII 2026
