@@ -190,6 +190,8 @@ Goldbeck opisał Breitenfelde jako szlachecką wieś z folwarkiem, młynem i l
 
 Zanim książka wyszła, wieś zmieniła pana. Na końcu tomu, wśród poprawek, autor dopisał, że Breitenfelde nie należy już do dóbr Blumfelde. „W tym roku” kupił je radca wojenny von Fahrenheid, właściciel dóbr złotowskich. Chodzi najpewniej o 1789 rok, bo tę datę nosi książka. Imienia, ceny ani sprzedawcy Goldbeck nie podaje. Nie wiemy też, jak długo Fahrenheid trzymał Sierpowo. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
+W tym samym czasie pojawia się jeszcze jedna rodzina. Herbarz Leopolda von Ledebura przypisuje Breitenfelde Girtom, zwanym von Gerhard. W lutym 1785 roku król potwierdził szlachectwo dwóm braciom: rotmistrzowi huzarów Friedrichowi Wilhelmowi i Heinrichowi Bernhardowi Siegfriedowi. Przy rodzinie stoją cztery majątki, w tym dwa z powiatu człuchowskiego, Breitenfelde i Lanken. Dat przy nich nie ma. Może Girtowie mieli wieś po Fahrenheidzie, ale to tylko domysł. [131](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n272/mode/1up)
+
 Trzy liczby Mützella dają razem 159 mieszkańców. Tyle samo podaje atlas, ale pod rokiem 1818. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 Leksykon Huhna, w tomie z 1848 roku, rozdziela te same trzy miejsca. W majątku z kościołem jest 28 domów i 227 osób, w folwarku trzy domy i 32 osoby, w młynie siedem osób. Razem 266. Książka adresowa z 1858 roku liczy już 301 mieszkańców, bez młyna. Podaje też nazwiska. Dobra należały do Berndta, dzierżawił je Otto, a młyn miał Steffen. Steffena jako właściciela młyna znamy już z ogłoszenia z 1824 roku. Czy to ten sam człowiek, nie wiemy. Eggebrechtsmühle miała 19 mieszkańców. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up) [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
@@ -687,6 +689,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1789** — Breitenfelde u Goldbecka: 29 dymów. Wieś kupuje radca wojenny von Fahrenheid. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
+**Bez daty** — Majątek należy do rodziny Girt, zwanej von Gerhard. Znamy ją z herbarza. [131](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n272/mode/1up)
+
 **1821** — Breitenfelde w słowniku Mützella: 159 mieszkańców razem z młynem i folwarkiem. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up)
 
 **1 IV 1824** — Samuel Orthmann obejmuje szkołę i kantorat. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
@@ -851,6 +855,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Theodor Raddatz** — Eggebrechtsmühle · 1906
 
 **von Fahrenheid** — Radca wojenny, kupił wieś około 1789 roku
+
+**Friedrich Wilhelm i Heinrich Bernhard Siegfried Girt, zwani von Gerhard** — Rodzina właścicieli według herbarza
 
 **Bartłomiej Doręgowski** — Czternaście łanów i młyn w 1570 roku
 
@@ -1387,6 +1393,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) · DE  
    S. 197. „Breitenfelde, Ritterg. u. Df. (nebst Vw.), 301 E., Besitzer Berndt, Pächter Otto”. Parafia ewangelicka na miejscu, katolicka Heinrichswalde, poczta Hammerstein. Młyn, właściciel Steffen. Egebrechtsmühle, 19 osób. — Odczyt ze skanu · XII 2026
+
+131. [Leopold von Ledebur, Adelslexikon der preussischen Monarchie, t. 1](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n272/mode/1up) · DE  
+   S. 260, hasło Girt gen. v. Gerhard. Breitenfelde (Schlochau) bez daty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
