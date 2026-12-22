@@ -228,7 +228,7 @@ Dobra miał już w styczniu 1842 roku. Król pozwolił mu wtedy przyjąć medal
 
 Później dobra miał baron Wilhelm von Ledebur. Podaje go almanach rodów baronowskich na 1871 rok. Urodził się 17 września 1807 roku i był emerytowanym radcą rejencyjnym. W 1841 roku ożenił się z Hermine von Kleist. Almanach wymienia siedmioro ich dzieci, urodzonych w latach 1842–1852. Kiedy kupił Sierpowo, nie podaje. W 1858 roku właścicielem był jeszcze Berndt. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
 
-Wilhelm von Ledebur zmarł w Breitenfelde 24 stycznia 1871 roku. Rodzina mieszkała tu dalej. 23 czerwca 1874 roku jego córka Elisabeth wyszła w Breitenfelde za kuzyna, Ernsta von Ledebura. Wdowa Hermine zmarła tu 22 kwietnia 1877 roku. Miesiąc później, 23 maja, urodził się syn Elisabeth i Ernsta, Gerhard. 25 lipca był jeszcze ślub drugiej córki, Wilhelmine. Almanach na 1879 rok dopisał przy Breitenfelde, że dobra są już sprzedane. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492)
+Wilhelm von Ledebur zmarł w Breitenfelde 24 stycznia 1871 roku. Rodzina mieszkała tu dalej. 23 czerwca 1874 roku jego córka Elisabeth wyszła w Breitenfelde za kuzyna, Ernsta von Ledebura. Wdowa Hermine zmarła tu 22 kwietnia 1877 roku. Miesiąc później, 23 maja, urodził się tu syn Elisabeth i Ernsta, Gerhard. 25 lipca był jeszcze ślub drugiej córki, Wilhelmine. Almanach na 1879 rok dopisał przy Breitenfelde, że dobra są już sprzedane. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492)
 
 ![Breitenfelde ma nowego właściciela](assets/gold284.webp)
 
@@ -276,11 +276,11 @@ Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, 
 
 ### Jedna spółka, dwie wsie
 
-W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) Prace ruszyły. Budżety na 1871 i 1872 rok wymieniają drenaż dóbr Breitenfelde i Crummensee wśród robót w toku. Na oba te lata i na 1873 rok zapisano po 5000 talarów. Czy roboty ukończono, nie wiemy. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [164](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
+W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) Prace najpewniej ruszyły. Budżety na 1871 i 1872 rok wymieniają drenaż dóbr Breitenfelde i Crummensee wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono i ile z planu wykonano, nie wiemy. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [164](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
 W 1873 roku granica między dworem a wsią się przesunęła. 30 lipca ogłoszono, że szesnaście działek odłączono od obszaru dworskiego Breitenfelde i przyłączono do gminy wiejskiej. Razem miały 39 hektarów i 32 ary. Największą, około 96 mórg przy granicy Lędyczka, miał Lorenz Kurzhals. Franz Pankonin miał około 19 mórg we wsi, karczmarz Schimmelpfennig około 6. Pozostałe były małe, zwykle po dwa, trzy morgi. Wymieniono przy nich Friedricha Volza, Friedricha Reinickego, Augusta Fischera, Carla Hardtkego, Ferdinanda Pöplo, Michaela Gehrkego, Johanna Drewsa, Alberta Berndta, Erdmanna i Wilhelma Pankoninów, Carla Mielkego i Franza Buchholza. Szesnastą pozycją była wiejska kuźnia. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
 
-Ziemię z Breitenfelde koło Hammersteinu badali w tamtych latach chemicy rolni z Lipska. Wyniki ogłoszono w 1872 roku. Porównano 23 gleby i próbka stąd trafiła do dwóch najsłabszych. Opisano ją jako luźną ziemię z piasku kwarcowego, poczerniałą od próchnicy. Profesor Knop uznał, że sama z siebie nigdy nie będzie lepsza. Była to jedna próbka, więc nie mówi o wszystkich polach we wsi. Kto ją posłał, w artykule nie podano. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up) W książce Knopa z 1871 roku przy podobnym opisie ziemi z Breitenfelde stoi nazwisko von Ledebur. Próbkę dostarczył więc najpewniej dwór. [167](https://www.digitale-sammlungen.de/de/view/bsb11011976?page=119)
+Ziemię z Breitenfelde koło Hammersteinu badali w tamtych latach chemicy rolni z Lipska. Wyniki ogłoszono w 1872 roku. Porównano 23 gleby i próbka stąd trafiła do dwóch najsłabszych. Opisano ją jako luźną ziemię z piasku kwarcowego, poczerniałą od próchnicy. Profesor Knop uznał, że sama z siebie nigdy nie będzie lepsza. Była to jedna próbka, więc nie mówi o wszystkich polach we wsi. Skąd dokładnie ją wzięto i kto ją posłał, w artykule nie podano. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up) W książce Knopa z 1871 roku przy podobnym opisie ziemi z Breitenfelde stoi nazwisko von Ledebur. Próbkę dostarczył więc najpewniej dwór. [167](https://www.digitale-sammlungen.de/de/view/bsb11011976?page=119)
 
 ### Breitenfelder Mühle
 
@@ -372,7 +372,7 @@ S. 82, nr 4. Przy szkole wymieniono również pastora Müllera z Lędyczka. [35
 
 ### 444 tysiące marek
 
-Von Benda był tu właścicielem już w czerwcu 1878 roku. Przejął wtedy obowiązki urzędnika stanu cywilnego okręgu Krummensee po baronie von Ledebur, również z Breitenfelde. Ten Ledebur był urzędnikiem od 1874 roku. [162](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Nie mógł to być Wilhelm, bo zmarł trzy lata wcześniej. Najpewniej był to ktoś z jego rodziny, może zięć Ernst. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492) W listopadzie 1883 roku zastąpił go nauczyciel Steinhaus z Krummensee. Zastępcą urzędnika został nauczyciel Hinz z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) [113](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
+Von Benda był tu właścicielem już w czerwcu 1878 roku. Przejął wtedy obowiązki urzędnika stanu cywilnego okręgu Krummensee po baronie von Ledebur, również z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) Baron von Ledebur miał ten urząd od 1874 roku. Wykaz nazywa go właścicielem dóbr, ale imienia nie podaje. [162](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Nie mógł to być Wilhelm, bo zmarł trzy lata wcześniej. Najpewniej był to ktoś z jego rodziny, syn albo zięć. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492) W listopadzie 1883 roku von Bendę zastąpił nauczyciel Steinhaus z Krummensee. Zastępcą urzędnika został nauczyciel Hinz z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) [113](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
 
 W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Breitenfelde za 444 tysiące marek. Nabywcę nazwano „einem Herrn Böse”. Jeśli transakcja objęła całe 1116 hektarów znane ze spisu z 1885 roku, wypada niecałe czterysta marek za hektar. Notatka powierzchni nie podaje. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -831,7 +831,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1872** — Chemicy rolni ogłaszają wynik badania ziemi z Breitenfelde. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up)
 
-**1871–1873** — Państwo daje pieniądze na drenaż Breitenfelde i Crummensee. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
+**1871–1873** — Drenaż Breitenfelde i Crummensee w planach budżetu państwa. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
 **30 VII 1873** — Szesnaście działek przechodzi z obszaru dworskiego do gminy wiejskiej. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
 
@@ -1014,7 +1014,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Gustav Daniel Natango Hartwich** — Pastor z Lędyczka od 1866 r.
 
-**Friedrich Georg Johann Paetow** — Właściciel dóbr w latach 1842–1843
+**Paetow, najpewniej Friedrich Georg Johann** — Właściciel dóbr, wymieniony w 1842 i 1843 r.
 
 **Wilhelm, Hermine, Elisabeth i Ernst von Ledebur** — Właściciel dóbr i jego rodzina
 
@@ -1637,13 +1637,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 2 (obraz 402), okręg stanu cywilnego nr 8, Krummensee. — Odczyt ze skanu · XII 2026
 
 163. [Budżet państwa pruskiego na 1871 rok, aneks 3, dodatek D](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) · DE  
-   S. 28, poz. 26: drenaż dóbr Breitenfelde i Crummensee w dziale prac będących w wykonaniu, 5000 talarów. — Odczyt ze skanu · XII 2026
+   S. 28, poz. 26: drenaż dóbr Breitenfelde i Crummensee w dziale prac będących w wykonaniu. 5000 talarów pożyczki, o którą wystąpiono. — Odczyt ze skanu · XII 2026
 
 164. [Budżet państwa pruskiego na 1872 rok, wykaz melioracji](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) · DE  
-   S. 32, poz. 33: ten sam drenaż w wykonaniu, 5000 talarów. — Odczyt ze skanu · XII 2026
+   S. 32, poz. 33: ten sam drenaż w wykonaniu. 5000 talarów, o które wystąpiono. — Odczyt ze skanu · XII 2026
 
 165. [Plan wydatków na większe melioracje w 1873 roku](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692) · DE  
-   Dodatek E.2, s. 64: „Drainage der Güter Breitenfelde-Krummensee, Kreis Schlochau”, 5000 talarów. — Odczyt ze skanu · XII 2026
+   Dodatek E.2, s. 64: „Drainage der Güter Breitenfelde-Krummensee, Kreis Schlochau”. 5000 talarów w planie pożyczek i dopłat. — Odczyt ze skanu · XII 2026
 
 166. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1866](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338) · DE  
    S. 296 (obraz 338), kronika personalna. — Odczyt ze skanu · XII 2026
