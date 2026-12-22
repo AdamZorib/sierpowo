@@ -348,7 +348,7 @@ Przy Breitenfelder Mühle stała elektrownia, która zasilała majątki i wsie 
 
 Fragment planu z 1907 r. Czarny kwadrat to elektrownia, gruba linia to przewody wysokiego napięcia, czarne koło to transformator. [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
-Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. Miasto Hammerstein, dzisiejsze Czarne, zobowiązało się brać od niej prąd przez dwadzieścia lat. Elektrownia przejęła siłę wody starego młyna. Młyn był spalony. Autor pracy o spółdzielniach pisze o nim „in einer abgebrannten Mühle an der Küddow”. Kiedy wybuchł pożar, nie podaje. Inżynier Adolf Ludin opisał ją w 1913 roku. Dawny jaz piętrzył wodę o 0,9 metra. Nowy stopień zbudowano kilometr niżej i miał 2,6 metra spadu. Z właścicielami łąk toczyły się długie i kosztowne spory. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
+Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. Miasto Hammerstein, dzisiejsze Czarne, zobowiązało się brać od niej prąd przez dwadzieścia lat. Elektrownia przejęła siłę wody starego młyna. Młyn był spalony. Autor pracy o spółdzielniach pisze o nim „in einer abgebrannten Mühle an der Küddow”. Kiedy wybuchł pożar, nie podaje. Najpewniej chodzi o ogień z 10 sierpnia 1895 roku. Tego dnia, według gazety z Grudziądza, spaliła się „Breitenfelder Wassermühle” pod Czarnem. Przyczyny gazeta nie podała. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up) Inżynier Adolf Ludin opisał ją w 1913 roku. Dawny jaz piętrzył wodę o 0,9 metra. Nowy stopień zbudowano kilometr niżej i miał 2,6 metra spadu. Z właścicielami łąk toczyły się długie i kosztowne spory. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
 
 Elektrownia ruszyła 1 stycznia 1904 roku. W marcu 1908 roku nosiła już nazwę Lottin, od dzisiejszego Lotynia, i była spółdzielnią. W inwestycję włożono 690 tysięcy marek. Statystyka wymienia Breitenfelde wśród miejscowości, które dostawały stąd prąd. Nie wiemy, czy chodziło o wieś, dwór, czy sam młyn. Na planie z 1907 roku linia omija wieś od zachodu i północy, a przy zabudowaniach Breitenfelde nie ma transformatora. Według Ludina ten układ sieci pokazuje stan z 1 lipca 1906 roku. [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up) [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
@@ -718,6 +718,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1891** — Dwór szuka gospodyni za 180 marek. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_178_245747/page/n6/mode/1up)
 
 **1893** — Nowy budynek szkolny. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+**10 VIII 1895** — Płonie młyn wodny Breitenfelder Mühle. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up)
 
 **23 V 1902** — Powstaje spółdzielnia elektryczna Wangerow-Breitenfelde. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up)
 
@@ -1368,6 +1370,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) · PL  
    28 IV 1947. Ogłoszenie Urzędu Wojewódzkiego z 6 III o nazwach miejscowości powiatu człuchowskiego. S. 251, l.p. 6: „Sierpowo, -wa, sierpowski, Breitenfelde”. S. 252, przysiółki, l.p. 29 i 44: Sierpówko i Domyśl. — Odczyt ze skanu · XII 2026
+
+128. [Der Gesellige, nr 190 z 1895 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up) · DE  
+   Wiadomość z powiatu Flatow z 12 sierpnia: „Vorgestern brannte die Breitenfelder Wassermühle bei Hammerstein nieder”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
