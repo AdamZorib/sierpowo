@@ -192,6 +192,8 @@ Zanim książka wyszła, wieś zmieniła pana. Na końcu tomu, wśród poprawek,
 
 Trzy liczby Mützella dają razem 159 mieszkańców. Tyle samo podaje atlas, ale pod rokiem 1818. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
+Leksykon Huhna, w tomie z 1848 roku, rozdziela te same trzy miejsca. W majątku z kościołem jest 28 domów i 227 osób, w folwarku trzy domy i 32 osoby, w młynie siedem osób. Razem 266. Książka adresowa z 1858 roku liczy już 301 mieszkańców, bez młyna. Podaje też nazwiska. Dobra należały do Berndta, dzierżawił je Otto, a młyn miał Steffen. Steffena jako właściciela młyna znamy już z ogłoszenia z 1824 roku. Czy to ten sam człowiek, nie wiemy. Eggebrechtsmühle miała 19 mieszkańców. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up) [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+
 ![Breitenfelde ma nowego właściciela](assets/gold284.webp)
 
 Goldbeck, uzupełnienia, s. 284. Poprawka do strony 77, wiersz 14. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
@@ -318,7 +320,7 @@ W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Brei
 
 Krótka notatka w rubryce o zmianach własności. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
 
-Jak wyglądał ten majątek pod zarządem Bösego? W książce adresowej z 1903 roku ma nadal 1116 hektarów, z czego 966 zajmowały pola i ogrody. W stajniach, oborach i owczarni naliczono 43 konie, 182 sztuki bydła, 138 świń i 926 owiec. Eggebrechtsmühle, z młynem wodnym i tartakiem, było osobnym dobrem o powierzchni 384 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks)
+Jak wyglądał ten majątek pod zarządem Bösego? W książce adresowej z 1903 roku ma nadal 1116 hektarów, z czego 966 zajmowały pola i ogrody. W stajniach, oborach i owczarni naliczono 43 konie, 182 sztuki bydła, 138 świń i 926 owiec. Eggebrechtsmühle, z młynem wodnym i tartakiem, było osobnym dobrem o powierzchni 384 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
 Trzy lata później ogólnoniemiecka książka adresowa nadal wymienia w Breitenfelde Wilhelma Bösego. W Eggebrechtsmühle gospodarował wtedy Theodor Raddatz. [120](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
@@ -697,9 +699,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1846** — Moses Steinert chce przebudować śluzę w Eggebrechtsmühle. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
+**1848** — Leksykon Huhna: 266 mieszkańców razem z młynem i folwarkiem. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up)
+
 **14 II 1850** — W Eggebrechtsmühle rodzi się pisarka Maria Albrecht. [108](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up)
 
 **1856** — Parcelacja części gruntów. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+**1858** — Książka adresowa: 301 mieszkańców, właściciel Berndt, dzierżawca Otto. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
 **21 III 1871** — Pięćdziesięciolecie pracy Orthmanna. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
@@ -818,6 +824,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1821 | 159 | Rok wydania. Majątek główny 141, folwark 13, młyn 5. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) Atlas podaje tę sumę pod rokiem 1818. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
+| 1848 | 266 | Rok wydania leksykonu Huhna. Majątek 227, folwark 32, młyn 7. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up) |
+| 1858 | 301 | Rok wydania książki adresowej. Dobra i wieś z folwarkiem, bez młyna. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
 | 1868 | 462 | Suma trzech pozycji w podręczniku. Rok wydania. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
 | 1885 | 520 | Gmina 244 i obszar dworski 276. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 466 | Gmina 242 i obszar dworski 224. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
@@ -1275,7 +1283,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 95. [Amtsblatt der Königlichen Regierung zu Marienwerder, skorowidz za 1871 rok](https://archive.org/details/pbc.gda.pl.Register_76513/page/n9/mode/1up) · DE  
    Dekret parafialny z numeru 14, s. 150. Pełnego tekstu nie obejrzano. — Odczyt ze skanu · XII 2026
 
-96. [Westpreussisches Güter-Adressbuch, Paul Niekammer, Stettin 1903](https://archive.org/details/WestPrussia-AddressBooks) · DE  
+96. [Westpreussisches Güter-Adressbuch, Paul Niekammer, Stettin 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) · DE  
    S. 140–141, Breitenfelde i Eggebrechtsmühle. W zbiorze plik „Westpreussisches Gueter-Adressbuch- 1903”, strony pliku 176–177. — Odczyt ze skanu · XII 2026
 
 97. [Elektrotechnische Zeitschrift, z. 43, 24 X 1907](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) · DE  
@@ -1373,6 +1381,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [Der Gesellige, nr 190 z 1895 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up) · DE  
    Wiadomość z powiatu Flatow z 12 sierpnia: „Vorgestern brannte die Breitenfelder Wassermühle bei Hammerstein nieder”. — Odczyt ze skanu · XII 2026
+
+129. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 1](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up) · DE  
+   Hildburghausen 1848, s. 691. „Breitenfelde”, powiat Schlochau, majątek główny z kościołem parafialnym, 28 domów i 227 mieszkańców; folwark, 3 domy i 32 osoby; młyn, 7 osób. Na tej samej stronie dwie inne miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
+
+130. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) · DE  
+   S. 197. „Breitenfelde, Ritterg. u. Df. (nebst Vw.), 301 E., Besitzer Berndt, Pächter Otto”. Parafia ewangelicka na miejscu, katolicka Heinrichswalde, poczta Hammerstein. Młyn, właściciel Steffen. Egebrechtsmühle, 19 osób. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
