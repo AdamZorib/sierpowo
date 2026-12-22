@@ -92,6 +92,12 @@ To najstarsza wiadomość o młynie w Sierpowie, jaką znamy. Rejestr nie mówi,
 
 Wpis Brethfelda w wydaniu z 1911 r. Trzy działy, trzy osobne wpłaty. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
 
+Piotr i Marek byli braćmi. Mówi o tym inny zapis. W 1569 roku lub niedługo potem starosta Stanisław Latalski powołał do Człuchowa pastora Johannesa Elarda. Wśród świadków stanęli „bracia Petrus i Markus Borne, dziedzice Breitenfelde”. Hermann Freytag, który opisał ten dokument, uważał świadków za zwolenników reformacji. Pasuje to do wiadomości o Piotrze i pastorze Ludolffusie. Tomasza z rejestru w tym zdaniu nie ma. [126](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+
+![Bracia Borne, dziedzice Breitenfelde](assets/bracia69.webp)
+
+Freytag, 1905 r. Bracia Borne w ostatnim wierszu. [126](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+
 W 1717 roku spór Jana Borna z Kleistem przerodził się w zajazd. Gminny opis mówi o pięćdziesięciu ludziach i czterech tygodniach trwania konfliktu. Oddzielne dzieje własności pomagają zrozumieć, dlaczego jeden akt sprzedaży nie wystarcza do ustalenia, komu w danym roku podlegała cała wieś. [3](https://czarne.pl/solectwo-sierpowo.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 ### Działy A i B
@@ -660,6 +666,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1413** — Granica Sierpowa przy opisie Mokrzenicy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1552** — Brzozowe Błota dla Melchiora Borna. [7](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
+
+**ok. 1569** — Piotr i Marek Bornowie świadkami przy powołaniu pastora w Człuchowie. [126](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
 **1570** — Rejestr poborowy wymienia Bornów, Doręgowskiego i młyn. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
 
@@ -1354,6 +1362,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) · DE  
    Lipsk 1911, s. 22, poz. 563, lista właścicieli z powiatu chojnickiego z 1775 roku. [S. 14, poz. 336](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/25), Adam Grabowski. [S. 105, nr 1248](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/116), wypis z księgi hipotecznej. — Odczyt ze skanu · XII 2026
+
+126. [Hermann Freytag, Die Reformation in der Starostei Schlochau](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) · DE  
+   Zeitschrift des Westpreußischen Geschichtsvereins, z. 48, 1905, s. 74. Świadkowie powołania Elarda: „die Brüder Petrus und Markus Borne, Erbherren auf Breitenfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
