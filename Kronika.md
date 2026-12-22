@@ -230,6 +230,10 @@ Suma trzech pozycji wynosi 462. W popularnym opisie gminy liczbę 413 podano ja
 
 Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, w tym jeden dom, i jedenastu mieszkańców. Z nimi byłoby 473. Eggebrechtsmühle zapisano osobno, pod numerem 59, jako dobra na prawie chełmińskim. Na 1503 morgach stało piętnaście budynków, w tym dwa domy. Mieszkało tam dziewiętnaście osób, osiemnaścioro ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Vangerow, już w powiecie szczecineckim. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
+### Jedna spółka, dwie wsie
+
+W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. Ile z planu wykonano, nie wiemy. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
+
 ### Breitenfelder Mühle
 
 W maju 1824 roku młyn należał do Steffena. Koło napędzała woda płynąca pod spodem, a wewnątrz pracowały dwa złożenia kamieni. Steffen chciał przenieść młyn zbożowy obok pobliskiej śluzy, gdzie dawniej stał folusz. Na starym miejscu miał powstać tartak. Poziom wody miał się nie zmienić. Landratura dała sąsiadom osiem tygodni na sprzeciw. Czy przebudowę wykonano, nie wiemy. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
@@ -710,6 +714,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1856** — Parcelacja części gruntów. [3](https://czarne.pl/solectwo-sierpowo.html)
 
 **1858** — Książka adresowa: 301 mieszkańców, właściciel Berndt, dzierżawca Otto. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
+
+**VI 1869** — Zatwierdzona część projektu spółki drenarskiej Breitenfelde-Domslaw. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
 
 **21 III 1871** — Pięćdziesięciolecie pracy Orthmanna. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
@@ -1396,6 +1402,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 131. [Leopold von Ledebur, Adelslexikon der preussischen Monarchie, t. 1](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n272/mode/1up) · DE  
    S. 260, hasło Girt gen. v. Gerhard. Breitenfelde (Schlochau) bez daty. — Odczyt ze skanu · XII 2026
+
+132. [Posener Zeitung, nr 131 z 9 VI 1869 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) · DE  
+   Korespondencja z Gdańska z 5 czerwca, za „Danziger Zeitung”: „Drainage-Genossenschaft zu Breitenfelde-Domslaw”, 6300 mórg, „das erste im preußischen Staate”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
