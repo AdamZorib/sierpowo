@@ -30,7 +30,7 @@ Od tej pory zamiast ziarna przypadało po 16 skojców od włóki, a obowiązek 
 
 Pół wieku później nie miał kto płacić. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Kiedy w 1437 roku komisja zakonna objechała komturię człuchowską, w Breitenfelde wszystkie gospodarstwa stały puste. Pisze o tym historyk Karl Kasiske. Kiedy ludzie wrócili, nie wiemy. [138](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
-Pustki wracają w zapisie z 1504 roku. Król Aleksander był wtedy w Malborku i 16 czerwca wystawił przywilej dla szlachcica Zygmunta Chwałkowskiego. Za służbę dał mu na zawsze jedenaście opuszczonych łanów „w naszej wsi *Breythenfelth*”. Dostał je z kmieciami i zagrodnikami, tymi, którzy już tam siedzieli, i tymi, których dopiero osadzi. Mógł ziemię sprzedać albo zamienić. W zamian miał stawać na wyprawy wojenne jak inna szlachta w Prusach. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html)
+Pustki wracają w zapisie z 1504 roku. Król Aleksander był wtedy w Malborku i 16 czerwca wystawił przywilej dla szlachcica Zygmunta Chwałkowskiego. Za służbę dał mu na zawsze, prawem lennym, jedenaście opuszczonych łanów „w naszej wsi *Breythenfelth*”. Dostał je z kmieciami i zagrodnikami, tymi, którzy już tam siedzieli, i tymi, których dopiero osadzi. To zwykła formuła. Nie dowodzi, że ktoś tam wtedy mieszkał. Mógł ziemię sprzedać albo zamienić. W zamian miał stawać na wyprawy wojenne jak inna szlachta w Prusach. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html)
 
 Tego samego dnia Chwałkowski otrzymał też osiem wolnych łanów w Debrznie, na podobnych warunkach. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html) W 1554 roku przywilej na łany w Debrznie pokazała Zygmuntowi Augustowi Barbara, mieszczka z Tucholi, wdowa po Jakubie Vostku. Król go potwierdził. Jak dokument do niej trafił, wpis nie mówi. O Sierpowie też nie wspomina. [153](http://agadd2.home.net.pl/metrykalia/MK/0086/PL_1_4_1-086_0234.html)
 
@@ -38,7 +38,7 @@ Kto przejął jedenaście łanów w Sierpowie, nie wiemy. W 1570 roku ziemię 
 
 ![Jedenaście łanów w 1504 roku](assets/mk1504.webp)
 
-Nad dokumentem pisarz zapisał: „Sigismundo Chwalkowski undecim mansi deserti in villa Breytenfelth”. Metryka Koronna, księga 21, k. 2. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html)
+Nad dokumentem pisarz zapisał: „Sigismundo Chwalkowski undecim mansi deserti in villa Breytenfelth”. Dalej podał powiat człuchowski, „in districtu Slochov…”. Metryka Koronna, księga 21, k. 2. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html)
 
 ### Skąd dwie daty założenia?
 
@@ -236,7 +236,7 @@ Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przes
 
 Sześć lat później Prusy powołały obronę krajową, Landwehrę. Sierpowo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [149](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
-Wielu ludzi nie chciało iść do wojska. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Sierpowa trafił do Landwehry, nie wiemy. [149](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o wsiach polskojęzycznych. W niemieckich częściach powiatu ludzie stawili się przeważnie bez przymusu. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Sierpowa trafił do Landwehry, nie wiemy. [149](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 ### Altana z lip
 
