@@ -132,6 +132,8 @@ Zachowaliśmy pisownię indeksu w przykładach Gotfrid Meier, Peter Roeglien, J
 
 W średniowieczu zarezerwowano ziemię dla plebana. W 1410 roku dziekan Mikołaj wymienił kościół w dekanacie chojnickim. W drugiej połowie XVI wieku opiekę nad miejscowymi ewangelikami objął z woli Piotra Borna Mateusz Ludolffus. W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Breitenfelde do katolickiego dekanatu w Czarnem. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) W 1653 roku katolicki wizytator odnotował, że świątynię użytkują protestanci. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
 
+Pastor z Sierpowa bywał też w Debrznie. W 1740 roku trzej starzy mieszkańcy tego miasta zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Breitenfelde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. On jeździł za to do ich parafii. [187](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
+
 ![Kościół przy drodze](assets/foto2.webp)
 
 Fotografia MOs810 z 8 marca 2016 roku, Wikimedia Commons, CC BY-SA 4.0. Na podstawie tego ujęcia powstała ilustracja okładkowa. [25](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(2).JPG)
@@ -247,6 +249,8 @@ Słownik Mützella z 1821 roku, s. 169, poz. 4536–4538. Liczby mieszkańców 
 ### Wojsko w okolicy, 1807 i 1813
 
 W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [148](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
+
+Dwa lata później wracało tędy pruskie wojsko. 21 stycznia 1809 roku hrabia Henckel von Donnersmarck przeszedł ze swoją kompanią przez Czarne i stanął na noc w folwarku Breitenfelde, najpewniej w Sierpowie. Następnego dnia ruszył do Szczecinka. [188](https://www.digitale-sammlungen.de/de/view/bsb10063749?page=89)
 
 Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Sierpowie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
 
@@ -1738,6 +1742,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 186. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
    S. 128, poz. 473: „Breitenfelde”, hrabia Götzendorff-Grabowski 18 włók, M. L. v. Born 3 włóki, razem 129 mieszkańców. S. 22 i 24: właściciele. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
+
+187. [Program progimnazjum w Pr. Friedland (Debrzno), 1885/86](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26) · DE  
+   S. 22 i 26: zeznania zapisane w Chojnicach 16 XII 1740 r., punkt 16. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+188. [Wilhelm Henckel von Donnersmarck, Erinnerungen aus meinem Leben, 1846](https://www.digitale-sammlungen.de/de/view/bsb10063749?page=89) · DE  
+   S. 71: marsz z Królewca na Pomorze w styczniu 1809 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
