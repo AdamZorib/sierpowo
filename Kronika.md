@@ -222,6 +222,8 @@ Kim był Berndt? Wykaz dóbr rycerskich Prus, wydany w 1857 roku, nazywa go rad
 
 Znamy też właściciela z wcześniejszych lat. We wrześniu 1833 roku rejencja w Kwidzynie publicznie podziękowała panu Güterbockowi, właścicielowi dóbr Breitenfelde w powiecie człuchowskim. Podarował kościołowi 20 mórg ziemi i obrus na ołtarz. Dzieciom szkolnym kupił książki, a na przelanie dzwonu dał znaczną sumę. Kazał też zbudować dobry budynek szkoły. Imienia dziennik nie podaje. Kiedy Güterbock kupił dobra i kiedy przejął je po nim Wien, nie wiemy. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
 
+Dziesięć lat po Güterbocku właścicielem był już ktoś inny. W listopadzie 1843 roku rejencja pochwaliła pana Pätowa, właściciela dóbr i patrona kościoła w Breitenfelde. Podarował srebrny kielich z pateną, czerwone aksamitne nakrycia ołtarza i ambony, żeliwne świeczniki i duże porcelanowe wazony. Urządził też na nowo wnętrze kościoła. Imienia i tu brak. Między Güterbockiem a Wienem był więc co najmniej jeden właściciel. [158](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=677)
+
 Później dobra miał baron Wilhelm von Ledebur. Podaje go almanach rodów baronowskich na 1871 rok. Urodził się 17 września 1807 roku i był emerytowanym radcą rejencyjnym. W 1841 roku ożenił się z Hermine von Kleist. Almanach wymienia siedmioro ich dzieci, urodzonych w latach 1842–1852. Kiedy kupił Sierpowo, nie podaje. W 1858 roku właścicielem był jeszcze Berndt. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
 
 ![Breitenfelde ma nowego właściciela](assets/gold284.webp)
@@ -778,6 +780,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 IX 1833** — Rejencja dziękuje Güterbockowi za ziemię dla kościoła i nową szkołę. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
 
 **VI 1841** — Trwa wykup powinności wobec dworu. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
+
+**6 XI 1843** — Rejencja chwali Pätowa, właściciela dóbr, za dary dla kościoła. [158](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=677)
 
 **23 X 1845** — Termin licytacji Eggebrechtsmühle po młynarzu Johannie Steffenie. [136](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up)
 
@@ -1584,6 +1588,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 157. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1833](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up) · DE  
    S. 236. Podziękowanie rejencji z 25 września 1833 r. dla właściciela dóbr Breitenfelde „im Schlochauer Kreise”, pana Güterbocka. — Odczyt ze skanu · XII 2026
+
+158. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1843, nr 46](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=677) · DE  
+   S. 313 (obraz 677), pkt I, pismo z 6 listopada 1843 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
