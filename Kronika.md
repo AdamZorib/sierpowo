@@ -66,7 +66,7 @@ Przywilej nr 168, s. 175. Mokrzenica występuje jako Mockernitz. [1](https://kpb
 
 ### Szerokie pole
 
-Breitenfelde znaczy w przybliżeniu „szerokie pole”. W zapisach z 1410 roku znajdziemy formę Breytenfelt. Z czasem przybywają polskie końcówki. W 1565 roku pisarz zanotował „z Breiweldem”, w 1570 roku „Brethfelda”, w 1682 roku „w Bretfeldzie”. Nazwę Sierpowo wprowadzono po wojnie. [6](https://rcin.org.pl/ijp/Content/236241/NMPol_XIII%20%E2%80%93%20ostateczny%20pdf.pdf#page=186)
+Breitenfelde znaczy w przybliżeniu „szerokie pole”. W zapisach z 1410 roku znajdziemy formę Breytenfelt. Z czasem przybywają polskie końcówki. W 1565 roku pisarz zanotował „z Breiweldem”, w 1570 roku „Brethfelda”, w 1682 roku „w Bretfeldzie”. W tym ostatnim rejestrze to wieś szlachecka. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) Nazwę Sierpowo wprowadzono po wojnie. [6](https://rcin.org.pl/ijp/Content/236241/NMPol_XIII%20%E2%80%93%20ostateczny%20pdf.pdf#page=186)
 
 ![Dwie miejscowości o tej samej nazwie](assets/ie2186.jpg)
 
@@ -118,7 +118,7 @@ Zachowaliśmy pisownię indeksu w przykładach Gotfrid Meier, Peter Roeglien, J
 
 ## 1410–1947 · Parafia, która przeniosła się do Lędyczka
 
-W średniowieczu zarezerwowano ziemię dla plebana. W 1410 roku dziekan Mikołaj wymienił kościół w dekanacie chojnickim. W drugiej połowie XVI wieku opiekę nad miejscowymi ewangelikami objął z woli Piotra Borna Mateusz Ludolffus. W 1653 roku katolicki wizytator odnotował, że świątynię użytkują protestanci. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
+W średniowieczu zarezerwowano ziemię dla plebana. W 1410 roku dziekan Mikołaj wymienił kościół w dekanacie chojnickim. W drugiej połowie XVI wieku opiekę nad miejscowymi ewangelikami objął z woli Piotra Borna Mateusz Ludolffus. W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Breitenfelde do katolickiego dekanatu w Czarnem. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) W 1653 roku katolicki wizytator odnotował, że świątynię użytkują protestanci. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
 
 ![Kościół przy drodze](assets/foto2.webp)
 
@@ -694,6 +694,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **ok. 1569** — Piotr i Marek Bornowie świadkami przy powołaniu pastora w Człuchowie. [126](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
 **1570** — Rejestr poborowy wymienia Bornów, Doręgowskiego i młyn. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
+
+**1617** — Kościół zaliczony do dekanatu w Czarnem. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
 **1668** — Datowanie zachowanego kościoła według NID. [21](https://zabytek.pl/pl/obiekty/sierpowo-kosciol-fil-pw-sw-judy-tadeusza)
 
@@ -1449,6 +1451,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 138. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
    Elbing 1937. S. 45–46, Breitenfelde w 1437 roku. Autor nie podaje sygnatury protokołu z 1437 roku. — Odczyt ze skanu · XII 2026
+
+139. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
+   „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Breitenfelde w dekanacie czarneńskim w 1617 roku i wśród wsi szlacheckich w 1682 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
