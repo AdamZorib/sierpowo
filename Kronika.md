@@ -244,6 +244,8 @@ Ogłoszenie z 20 maja 1824 r. W czwartym wierszu „Walkmühle”, dawny folus
 
 Rozporządzeniem królewskim z 26 lutego 1880 roku młyn i Breitenfelder Remmen przyłączono do okręgu sądu w Czarnem, choć nadal należały do okręgu urzędowego Lędyczka. Tą samą drogą trafiły tam Eggebrechtsmühle i młyn lędycki. W zachodniopruskim wykazie urządzeń na rzece młyn Sierpowa zajmuje ósmą pozycję. Wzmianka o metrowym piętrzeniu obok dotyczy już kolejnej miejscowości. [32](https://digi.bib.uni-mannheim.de/reichsanzeiger/ocr/film/tesseract-4.0.0-20181201/038-7957/0544.hocr) [33](https://dlibra.bibliotekaelblaska.pl/Content/69141/PDF%20czarno-bia%C5%82y/B3czb.pdf#page=42)
 
+W listopadzie 1898 roku działka „Breitenfelder Mühle” należała do Hermanna Allersa, kupca ze Szczecinka. Według gazety odkrył tam duże złoże ziemi okrzemkowej, po niemiecku Kieselguhr. Gazeta pisała o niej jako o rodzaju piasku potrzebnym w hutach szkła. Na co dzień sprowadzano ją z daleka, głównie ze Szwecji. Czy Allers zaczął wydobycie, nie wiemy. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up)
+
 Eggebrechtsmühle też miało swój ruch. We wrześniu 1846 roku właściciel Moses Steinert chciał przebudować śluzę między młynem zbożowym a tartakiem i poszerzyć ją o dwie stopy. Landrat dał sąsiadom cztery tygodnie na sprzeciw. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
 W Eggebrechtsmühle urodziła się 14 lutego 1850 roku pisarka Maria Albrecht. Podpisywała się Maria Hellmuth. W 1913 roku mieszkała w Görlitz i miała w dorobku dziewięć tytułów, między innymi powieść „Arme Mädchen” z 1905 roku. Autor przewodnika po literaturze chwalił jej humor. Młyn nie należał jeszcze wtedy do Sierpowa. [108](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
@@ -736,6 +738,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1893** — Nowy budynek szkolny. [3](https://czarne.pl/solectwo-sierpowo.html)
 
 **10 VIII 1895** — Płonie młyn wodny Breitenfelder Mühle. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up)
+
+**XI 1898** — Wiadomość o złożu ziemi okrzemkowej przy Breitenfelder Mühle. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up)
 
 **23 V 1902** — Powstaje spółdzielnia elektryczna Wangerow-Breitenfelde. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up)
 
@@ -1405,6 +1409,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 132. [Posener Zeitung, nr 131 z 9 VI 1869 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) · DE  
    Korespondencja z Gdańska z 5 czerwca, za „Danziger Zeitung”: „Drainage-Genossenschaft zu Breitenfelde-Domslaw”, 6300 mórg, „das erste im preußischen Staate”. — Odczyt ze skanu · XII 2026
+
+133. [Der Gesellige, nr 272 z 20 XI 1898 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up) · DE  
+   Wiadomość z powiatu Schlochau z 17 listopada: „Kaufmann Hermann Allers-Neustettin”, „ein großes Lager Kieselguhr”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
