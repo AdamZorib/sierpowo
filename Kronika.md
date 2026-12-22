@@ -489,7 +489,7 @@ Na arkuszu Hammerstein punktem odniesienia może być kościół. Od niego warto
 
 ### Dobrepole, potem Sierpowo
 
-Gminny zarys historii przytacza nazwę przejściową Dobrepole i datuje używanie nazwy Sierpowo od 1946 roku. Rozporządzenie z 1 lipca 1947 roku ogłoszono 22 sierpnia. W jego tabeli nazwa niemiecka stoi obok polskiej, formy dopełniacza i przymiotnika. Rok później Sierpowo znajdziemy w gminie Cierznie. [3](https://czarne.pl/solectwo-sierpowo.html) [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+Gminny zarys historii przytacza nazwę przejściową Dobrepole i datuje używanie nazwy Sierpowo od 1946 roku. Rozporządzenie z 1 lipca 1947 roku ogłoszono 22 sierpnia. W jego tabeli nazwa niemiecka stoi obok polskiej, formy dopełniacza i przymiotnika. Wcześniej, 28 kwietnia, nazwę podał wykaz wojewódzki drukowany w Szczecinie. Breitenfelder Mühle nazywa się w nim Sierpówko, a Eggebrechtsmühle Domyśl. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Rok później Sierpowo znajdziemy w gminie Cierznie. [3](https://czarne.pl/solectwo-sierpowo.html) [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
 ![Sierpowo, Sierpowa, sierpowski](assets/nazwa2.jpg)
 
@@ -1365,6 +1365,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Hermann Freytag, Die Reformation in der Starostei Schlochau](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78) · DE  
    Zeitschrift des Westpreußischen Geschichtsvereins, z. 48, 1905, s. 74. Świadkowie powołania Elarda: „die Brüder Petrus und Markus Borne, Erbherren auf Breitenfelde”. — Odczyt ze skanu · XII 2026
+
+127. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) · PL  
+   28 IV 1947. Ogłoszenie Urzędu Wojewódzkiego z 6 III o nazwach miejscowości powiatu człuchowskiego. S. 251, l.p. 6: „Sierpowo, -wa, sierpowski, Breitenfelde”. S. 252, przysiółki, l.p. 29 i 44: Sierpówko i Domyśl. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
