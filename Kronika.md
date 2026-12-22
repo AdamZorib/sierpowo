@@ -172,9 +172,25 @@ Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [28](https://commons.wikimedia.org
 
 ## 1789–1939 · Dom, folwark i dwa młyny
 
-W 1789 roku topografia Goldbecka notowała 29 dymów. W 1818 roku zestawienie rozdzielało już 141 osób w głównej części majątku, 13 w folwarku i pięć przy młynie. Po uwłaszczeniu gospodarze powiększyli swoje grunty w wyniku częściowej parcelacji z 1856 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
+W 1789 roku topografia Goldbecka notowała 29 dymów, czyli domów z paleniskiem. Słownik Mützella z 1821 roku rozdzielał już 141 osób w majątku głównym, 13 w folwarku i pięć przy młynie. Po uwłaszczeniu gospodarze powiększyli swoje grunty w wyniku częściowej parcelacji z 1856 roku. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up) [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) [3](https://czarne.pl/solectwo-sierpowo.html)
 
 W czerwcu 1841 roku w Breitenfelde trwał wykup powinności wobec dworu. Prowadził go komisarz Märtins z Człuchowa. Kto miał w tej sprawie jakieś prawa, a nie został wezwany, mógł się zgłosić do 27 sierpnia. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
+
+### Właściciel z erraty
+
+Goldbeck opisał Breitenfelde jako szlachecką wieś z folwarkiem, młynem i luterańskim kościołem nad Gwdą. Należała do dóbr Blumfelde, razem z Zamartem i Klein Jentznick. Tutejsza parafia miała trzy filie: Crummensee, Wusters i Gotzkau, czyli Krzemieniewo, Ostrzę i Gockowo. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
+
+Zanim książka wyszła, wieś zmieniła pana. Na końcu tomu, wśród poprawek, autor dopisał, że Breitenfelde nie należy już do dóbr Blumfelde. „W tym roku” kupił je radca wojenny von Fahrenheid, właściciel dóbr złotowskich. Chodzi najpewniej o 1789 rok, bo tę datę nosi książka. Imienia, ceny ani sprzedawcy Goldbeck nie podaje. Nie wiemy też, jak długo Fahrenheid trzymał Sierpowo. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
+
+Trzy liczby Mützella dają razem 159 mieszkańców. Tyle samo podaje atlas, ale pod rokiem 1818. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
+![Breitenfelde ma nowego właściciela](assets/gold284.webp)
+
+Goldbeck, uzupełnienia, s. 284. Poprawka do strony 77, wiersz 14. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
+
+![Majątek, młyn i folwark](assets/mutz169.webp)
+
+Słownik Mützella z 1821 roku, s. 169, poz. 4536–4538. Liczby mieszkańców w przedostatniej kolumnie. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up)
 
 ### Altana z lip
 
@@ -655,6 +671,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1778** — Dział B przechodzi do Grabowskiego. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
+**1789** — Breitenfelde u Goldbecka: 29 dymów. Wieś kupuje radca wojenny von Fahrenheid. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
+
+**1821** — Breitenfelde w słowniku Mützella: 159 mieszkańców razem z młynem i folwarkiem. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up)
+
 **1 IV 1824** — Samuel Orthmann obejmuje szkołę i kantorat. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 **20 V 1824** — Steffen chce przenieść młyn i zbudować tartak. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
@@ -783,7 +803,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1818 | 159 | Wieś, folwark i młyn. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
+| 1821 | 159 | Rok wydania. Majątek główny 141, folwark 13, młyn 5. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) Atlas podaje tę sumę pod rokiem 1818. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
 | 1868 | 462 | Suma trzech pozycji w podręczniku. Rok wydania. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
 | 1885 | 520 | Gmina 244 i obszar dworski 276. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 466 | Gmina 242 i obszar dworski 224. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
@@ -807,6 +827,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Piotr, Marek i Tomasz Bornowie** — Płatnicy podatku w 1570 roku
 
 **Theodor Raddatz** — Eggebrechtsmühle · 1906
+
+**von Fahrenheid** — Radca wojenny, kupił wieś około 1789 roku
 
 **Bartłomiej Doręgowski** — Czternaście łanów i młyn w 1570 roku
 
@@ -1319,6 +1341,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Das Reserve-Infanterie-Regiment Nr. 265 in Angriff und Abwehr 1914–1918](https://archive.org/details/rir265_rir267/page/n1081/mode/1up) · DE  
    Wyd. B. Sporn, Zeulenroda. Lista poległych, 3. kompania, Arthur Völz. W Internet Archive dostępny jest przepisany tekst, nie obraz strony. — Odczyt z przepisanego tekstu · XII 2026
+
+123. [Johann Friedrich Goldbeck, Volständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n166/mode/1up) · DE  
+   Marienwerder 1789. Wykaz miejscowości, s. 17, wiersz Breitenfelde. [Część opisowa, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up), punkty 3 i 8. [Uzupełnienia, s. 284](https://archive.org/details/10000859bsb/page/n433/mode/1up), sprzedaż Breitenfelde. — Odczyt ze skanu · XII 2026
+
+124. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) · DE  
+   Halle 1821, s. 169, poz. 4536–4538. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
