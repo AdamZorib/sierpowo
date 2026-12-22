@@ -527,6 +527,10 @@ Dziennik Ustaw z 1953 roku, s. 312. Słowa o części karty 2 poprzedzają naz
 
 W 1954 roku właśnie tu wyznaczono siedzibę gromadzkiej rady narodowej dla Sierpowa, Sokola, Domisławia i Krzemieniewa oraz Lędyczka Leśnego z wybudowaniami. Pod koniec października 1966 roku gazeta opisała wzorcowy regulamin zespołu rolnego przygotowany dla gromady Sierpowo. Podobne zespoły miały do końca roku powstać w całym powiecie i służyć radom fachową pomocą. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
 
+Dwa lata wcześniej po ważne sprawy jeździło się jeszcze do Cierzni. Tam, w siedzibie gminnej rady, wyznaczono mieszkańcom Sierpowa lokal na wybory do Sejmu w 1952 roku. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
+
+We wsi działała spółdzielnia produkcyjna „Nowy Rolnik”. W kwietniu 1957 roku ogłoszono, że członkowie uchwalili jej rozwiązanie i likwidację. Daty założenia nie znamy. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038477_106109916/page/n2/mode/1up)
+
 W 1965 roku ustalono, że rada w Sierpowie ma liczyć piętnastu członków. Tyle samo miały Brzezie i Wyczechy, najmniej w powiecie. Cztery lata później liczbę miejsc w Sierpowie zwiększono do siedemnastu. [84](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116287/page/n1/mode/1up) [85](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038527_106116524/page/n2/mode/1up)
 
 ![Siedziba gromadzkiej rady](assets/gr3.jpg)
@@ -769,11 +773,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 VIII 1948** — Ósma gromada w wykazie gminy Cierznie. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
+**VIII 1952** — Lokal wyborczy dla Sierpowa w Cierzniach. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
+
 **22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu 17. [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
 **1954** — Siedziba gromadzkiej rady narodowej. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **5 X 1954** — Uchwała o włączeniu miejscowości z Lędyczka do gromady Sierpowo. [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
+
+**IV 1957** — Ogłoszenie o rozwiązaniu spółdzielni „Nowy Rolnik”. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038477_106109916/page/n2/mode/1up)
 
 **1960** — Wpis do rejestru zabytków. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
@@ -1412,6 +1420,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 133. [Der Gesellige, nr 272 z 20 XI 1898 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up) · DE  
    Wiadomość z powiatu Schlochau z 17 listopada: „Kaufmann Hermann Allers-Neustettin”, „ein großes Lager Kieselguhr”. — Odczyt ze skanu · XII 2026
+
+134. [Dziennik Urzędowy WRN w Koszalinie, nr 4 z 6 IX 1952 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up) · PL  
+   Uchwała Prezydium PRN w Człuchowie z sierpnia 1952 r. o obwodach głosowania, obwód 18, gmina Cierznie. — Odczyt ze skanu · XII 2026
+
+135. [Dziennik Urzędowy WRN w Koszalinie, nr 3 z 9 IV 1957 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038477_106109916/page/n2/mode/1up) · PL  
+   Ogłoszenie o rozwiązaniu spółdzielni produkcyjnych: RZS „Nowy Rolnik”, Sierpowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
