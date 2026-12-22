@@ -346,7 +346,7 @@ Kandydaci mieli zgłaszać się do właściciela dóbr. [80](https://archive.org
 
 ### Szkoła Hermanna Hinza
 
-Początkowo szkoła mieściła się w starej chacie. Przed jesienią 1833 roku właściciel dóbr Güterbock kazał postawić we wsi dobry budynek szkolny. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up) Gmina datuje jej początki na okres przed 1772 rokiem, a nowy budynek na 1893. Z wykazu z 1887 roku znamy nauczyciela. Hermann Hinz urodził się 8 listopada 1860 roku. Przy jego nazwisku wskazano seminarium w Debrznie i rok 1880. Jeden nauczyciel, jedna klasa, stu uczniów i nauka w systemie półdniowym. [3](https://czarne.pl/solectwo-sierpowo.html) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+Początkowo szkoła mieściła się w starej chacie. Przed jesienią 1833 roku właściciel dóbr Güterbock kazał postawić we wsi dobry budynek szkolny. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up) Gmina datuje początki szkoły na okres przed 1772 rokiem, a nowy budynek na 1893. Z wykazu z 1887 roku znamy nauczyciela. Hermann Hinz urodził się 8 listopada 1860 roku. Przy jego nazwisku wskazano seminarium w Debrznie i rok 1880. Jeden nauczyciel, jedna klasa, stu uczniów i nauka w systemie półdniowym. [3](https://czarne.pl/solectwo-sierpowo.html) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
 Nowy budynek opisano w gazecie w czerwcu 1894 roku. Był przestronny, miał dwie klasy i działał od roku. Dlatego wybudowanie Landeck I, odległe o niecałe dwa kilometry, postanowiono przenieść z okręgu szkolnego Remmen do sierpowskiego. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4/mode/1up)
 
