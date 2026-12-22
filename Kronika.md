@@ -312,7 +312,7 @@ Krótka notatka w rubryce o zmianach własności. [81](https://archive.org/det
 
 Jak wyglądał ten majątek pod zarządem Bösego? W książce adresowej z 1903 roku ma nadal 1116 hektarów, z czego 966 zajmowały pola i ogrody. W stajniach, oborach i owczarni naliczono 43 konie, 182 sztuki bydła, 138 świń i 926 owiec. Eggebrechtsmühle, z młynem wodnym i tartakiem, było osobnym dobrem o powierzchni 384 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks)
 
-Trzy lata później ogólnoniemiecka książka adresowa nadal wymienia w Breitenfelde Wilhelma Bösego. W Eggebrechtsmühle gospodarował wtedy Theodor Raddatz. [120](https://archive.org/details/Posen)
+Trzy lata później ogólnoniemiecka książka adresowa nadal wymienia w Breitenfelde Wilhelma Bösego. W Eggebrechtsmühle gospodarował wtedy Theodor Raddatz. [120](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 W czerwcu 1907 roku majątek znów zmienił właściciela. „Thorner Zeitung” podała, że za 550 tysięcy marek kupił go Pauly ze Schildbergu. Powierzchnię oceniono na około 3500 mórg. Sprzedającego nie wymieniono. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599350/page/n1/mode/1up)
 
@@ -711,7 +711,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 I 1904** — Rusza elektrownia przy sierpowskim młynie. [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up)
 
-**1906** — Wilhelm Böse w Breitenfelde, Theodor Raddatz w Eggebrechtsmühle. [120](https://archive.org/details/Posen)
+**1906** — Wilhelm Böse w Breitenfelde, Theodor Raddatz w Eggebrechtsmühle. [120](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
 
 **1 XII 1910** — Spis wymienia dwie jednostki o łącznej ludności 395 osób. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -1333,7 +1333,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 119. [C. Leuchs, Adressbuch aller Länder der Erde, t. 11: Westpreussen, 1885](https://archive.org/details/17524144128888bsb-11654085) · DE  
    S. 121 (obraz 187), właściciele dóbr w powiecie Schlochau. „Breitenfelde (Hammerstein): v. Benda”. — Sprawdzono na obrazie strony · XII 2026
 
-120. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+120. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 614 (obraz 699), wykaz rolników: „Breitenfelde b. Hammerstein. (R.) Wilhelm Böse” i „Eggebrechtsmühle b. Landeck. Theodor Raddatz”. — Sprawdzono na obrazie strony · XII 2026
 
 121. [Jahresbericht des Königlichen Fürstin-Hedwig-Gymnasiums zu Neustettin, 1897/98](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up) · DE  
