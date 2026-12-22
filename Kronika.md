@@ -28,6 +28,8 @@ Nr 132, s. 143. Dokument przytacza wcześniejsze nadanie i wyjaśnia zmianę po
 
 Od tej pory zamiast ziarna przypadało po 16 skojców od włóki, a obowiązek jego transportu zniesiono. Gdyby następny pomiar wykazał więcej ziemi, nadwyżka miała zostać przy mieszkańcach. Niedoboru zakon nie zamierzał wyrównywać. Przy stałej stawce rachunek dawałby 792 skojce. To wyliczenie, nie pokwitowanie wpłaty. Nie ma podstaw, aby wraz z podwodą skreślić wszystkie pozostałe świadczenia. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+Pół wieku później nie miał kto płacić. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Kiedy w 1437 roku komisja zakonna objechała komturię człuchowską, w Breitenfelde wszystkie gospodarstwa stały puste. Pisze o tym historyk Karl Kasiske. Kiedy ludzie wrócili, nie wiemy. [138](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
 ### Skąd dwie daty założenia?
 
 W gminnym zarysie i programie opieki nad zabytkami występuje rok 1352, a imiona i nazwiska stron mają różne brzmienie. Panske podaje rok 1350 na podstawie odnowienia z 1381 roku. Tę datę spotykamy także u Friedricha Lorentza i w słowniku Instytutu Języka Polskiego PAN. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [3](https://czarne.pl/solectwo-sierpowo.html) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=60) [6](https://rcin.org.pl/ijp/Content/236241/NMPol_XIII%20%E2%80%93%20ostateczny%20pdf.pdf#page=186)
@@ -681,7 +683,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1381** — Powtórny pomiar i zwolnienie z przewozu ziarna. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+**1410** — Kościół w dekanacie chojnickim. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
 **1413** — Granica Sierpowa przy opisie Mokrzenicy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+**1437** — Komisja zakonna zastaje wszystkie gospodarstwa puste. [138](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
 **1552** — Brzozowe Błota dla Melchiora Borna. [7](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
@@ -1440,6 +1446,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [J. E. Laube, Haupt-Register zum Amts-Blatt für den Regierungs-Bezirk Marienwerder, 1811–1836](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up) · DE  
    Chojnice 1838, s. 33, hasło „Einpfarrungs-Decret”. Samego dekretu nie widzieliśmy. — Odczyt ze skanu · XII 2026
+
+138. [Karl Kasiske, Ordenskomturei Schlochau](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up) · DE  
+   Elbing 1937. S. 45–46, Breitenfelde w 1437 roku. Autor nie podaje sygnatury protokołu z 1437 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
