@@ -144,6 +144,8 @@ Jacob Hoffmann jest wymieniony w 1682 roku, Michael Zabel w 1714. Pośród nas
 
 Siedzibą parafii było Sierpowo, a kościoły filialne miały Krzemieniewo, Ostrza i Gockowo. Frank obsługiwał też Lędyczek. Zmarł 12 stycznia 1827 roku. Sześć dni później połączono Lędyczek, Sierpowo, Krzemieniewo i Ostrzę. Gockowo trafiło do parafii w Olszanowie. Dlaczego pastor nie został na miejscu? Plebania w Sierpowie popadła w ruinę, a ówczesny właściciel dóbr, który był patronem kościoła, odmówił pieniędzy na odbudowę. W Lędyczku plebanię nabyto za pieniądze ze sprzedaży ziemi plebańskiej w Sierpowie. Nowy pastor Gustav Adolph Henkel sprawował urząd do 1866 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
+Dwa lata po połączeniu, 6 kwietnia 1829 roku, rejencja w Kwidzynie wydała dla kościoła w Breitenfelde osobny dekret parafialny. Nazwano go już kościołem filialnym. Dekret ukazał się w dzienniku urzędowym nr 19, na stronie 187. Znamy go na razie ze skorowidza. Taki dekret powinien wymieniać miejscowości należące do kościoła. [137](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
+
 W 1871 roku do kościoła w Sierpowie przypisano ewangelików z Domisławia, Bockriege i Eggebrechtsmühle. Dekret znamy na razie tylko ze skorowidza dziennika urzędowego. [95](https://archive.org/details/pbc.gda.pl.Register_76513/page/n9/mode/1up)
 
 ![Wieża i jej hełm](assets/foto3.webp)
@@ -710,6 +712,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **20 V 1824** — Steffen chce przenieść młyn i zbudować tartak. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
 
 **1827** — Połączenie parafii z Lędyczkiem. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
+**6 IV 1829** — Dekret parafialny dla kościoła filialnego w Breitenfelde. [137](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
 
 **VI 1841** — Trwa wykup powinności wobec dworu. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
 
@@ -1433,6 +1437,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up) · DE  
    Poz. 11, „Subhastations-Patent” sądu w Hammerstein z 12 II 1845 r. — Odczyt ze skanu · XII 2026
+
+137. [J. E. Laube, Haupt-Register zum Amts-Blatt für den Regierungs-Bezirk Marienwerder, 1811–1836](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up) · DE  
+   Chojnice 1838, s. 33, hasło „Einpfarrungs-Decret”. Samego dekretu nie widzieliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
