@@ -200,6 +200,8 @@ Trzy liczby Mützella dają razem 159 mieszkańców. Tyle samo podaje atlas, ale
 
 Leksykon Huhna, w tomie z 1848 roku, rozdziela te same trzy miejsca. W majątku z kościołem jest 28 domów i 227 osób, w folwarku trzy domy i 32 osoby, w młynie siedem osób. Razem 266. Książka adresowa z 1858 roku liczy już 301 mieszkańców, bez młyna. Podaje też nazwiska. Dobra należały do Berndta, dzierżawił je Otto, a młyn miał Steffen. Steffena jako właściciela młyna znamy już z ogłoszenia z 1824 roku. Czy to ten sam człowiek, nie wiemy. Eggebrechtsmühle miała 19 mieszkańców. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up) [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
+Dziesięć lat wcześniej był tu inny właściciel. Wiosną lub na początku lata 1848 roku czterej właściciele dóbr z powiatu człuchowskiego ogłosili protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. Jeden z podpisów brzmi: „Carl Wien auf Breitenfelde”. [140](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
+
 ![Breitenfelde ma nowego właściciela](assets/gold284.webp)
 
 Goldbeck, uzupełnienia, s. 284. Poprawka do strony 77, wiersz 14. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
@@ -730,6 +732,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1846** — Moses Steinert chce przebudować śluzę w Eggebrechtsmühle. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
 **1848** — Leksykon Huhna: 266 mieszkańców razem z młynem i folwarkiem. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up)
+
+**1848** — Carl Wien z Breitenfelde podpisuje protest przeciw trasie kolei. [140](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
 **14 II 1850** — W Eggebrechtsmühle rodzi się pisarka Maria Albrecht. [108](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up)
 
@@ -1454,6 +1458,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 139. [Ernst Bahr, Die Verwaltungsgebiete Königlich-Preußens, s. 101 i 157–158](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) · DE  
    „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74, 1938. Breitenfelde w dekanacie czarneńskim w 1617 roku i wśród wsi szlacheckich w 1682 roku. Samych rejestrów i wizytacji nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+140. [Berliner Revolutions-Chronik: Darstellung der Berliner Bewegungen im Jahre 1848](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) · DE  
+   Rozdział z 20–26 czerwca, s. 559. „Offener Protest” z powiatu człuchowskiego w sprawie trasy Ostbahn. Podpisy: „v. Rohr auf Brummensee. v. Versen auf Schönwerder. Carl Wien auf Breitenfelde. v. Zitzewitz auf Bärenwalde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
