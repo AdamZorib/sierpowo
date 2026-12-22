@@ -830,6 +830,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 Zacznij od *Breitenfelde, Kreis Schlochau*. W pruskim katastrze szukaj też pisowni *Breitenfeld*. Dla młyna sprawdź nazwy *Breitenfelder Mühle* i *Breitenfeldermühle*. Koniecznie porównaj powiat. [40](https://www.meyersgaz.org/place/10233058) [9](https://www.odessa3.org/collections/land/wprussia/) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html).
+
 Księgi ewangelickie prowadzono od 1683 roku. Według katalogu Westpreussen.de prawdopodobnie zostały zniszczone. Zachowała się wzmianka o karcie ze stycznia do kwietnia 1683 roku w dawnym archiwum w Gdańsku. Dla późniejszych lat warto sprawdzić także Lędyczek. [42](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=604) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 ### Urząd w Krzemieniewie
