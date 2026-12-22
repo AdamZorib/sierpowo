@@ -1553,7 +1553,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Archiwum Główne Akt Dawnych w Warszawie. Przywilej króla Aleksandra dla Zygmunta Chwałkowskiego, Malbork, 16 czerwca 1504 r. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 3, poz. 1551 i 1552. — Odczyt ze skanu · XII 2026
 
 151. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
-   Arkusz GUS, stan na 31 III 2011 r. Sierpowo, symbol 0742658: 202 osób, w tym 104 mężczyzn i 98 kobiet. — Odczyt danych · XII 2026
+   Arkusz GUS, stan na 31 III 2011 r. Sierpowo, symbol 0742658: 202 osoby, w tym 104 mężczyzn i 98 kobiet. — Odczyt danych · XII 2026
 
 152. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, nr 14](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n290/mode/1up) · DE  
    S. 73, wykaz pożarów z 1847 roku w rejencji kwidzyńskiej, dla których przyznano odszkodowania: „Johann Marunde, Breitenfelde”, 200 talarów, jeden dom. — Odczyt ze skanu · XII 2026
