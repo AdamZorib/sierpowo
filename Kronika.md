@@ -585,13 +585,15 @@ W 1954 roku właśnie tu wyznaczono siedzibę gromadzkiej rady narodowej dla Si
 
 Dwa lata wcześniej po ważne sprawy jeździło się jeszcze do Cierzni. Tam, w siedzibie gminnej rady, wyznaczono mieszkańcom Sierpowa lokal na wybory do Sejmu w 1952 roku. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
+W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych lub areszt do sześciu tygodni. [174](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+
 W spisie telefonów na 1954 rok jest sołtys Sierpowa. Miał numer 4 w sieci Domisław. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [170](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
 
 Latem 1954 roku ogłoszono nowe granice obwodów łowieckich. W Sierpowie zbiegały się trzy obwody: Domisław, Czarne i Lędyczek. Granice biegły szosą z Czarnego przez Sierpowo do Krzemieniewa i drogą gruntową na Domyśl. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
 
 We wsi działała spółdzielnia produkcyjna „Nowy Rolnik”. W kwietniu 1957 roku ogłoszono, że członkowie uchwalili jej rozwiązanie i likwidację. Daty założenia nie znamy. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038477_106109916/page/n2/mode/1up)
 
-W 1965 roku ustalono, że rada w Sierpowie ma liczyć piętnastu członków. Tyle samo miały Brzezie i Wyczechy, najmniej w powiecie. Cztery lata później liczbę miejsc w Sierpowie zwiększono do siedemnastu. [84](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116287/page/n1/mode/1up) [85](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038527_106116524/page/n2/mode/1up)
+W 1954 roku ustalono, że rada w Sierpowie ma liczyć trzynastu członków. W grudniu 1957 roku wyznaczono jej piętnaście miejsc. [175](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) [176](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up) Tę samą liczbę podano w 1965 roku. Tyle samo miały wtedy Brzezie i Wyczechy, najmniej w powiecie. Cztery lata później liczbę miejsc w Sierpowie zwiększono do siedemnastu. [84](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116287/page/n1/mode/1up) [85](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038527_106116524/page/n2/mode/1up)
 
 W latach sześćdziesiątych rolnicy musieli sprzedawać państwu wyznaczone ilości zboża, ziemniaków i zwierząt rzeźnych. Nazywało się to obowiązkowymi dostawami. Od listopada 1964 roku urząd gromadzki w Sierpowie sam decydował o nadzwyczajnych ulgach. W powiecie człuchowskim takie prawo dostało osiem urzędów. W pozostałych gromadach decydował powiat. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up)
 
@@ -627,7 +629,9 @@ W słupskim oddziale Archiwum Państwowego w Koszalinie pozostał po tym urzę
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać szkoły, ośrodki zdrowia i sklepy dla całej okolicy. Pod Czarnem wskazano Wyczechy i Domisław. Sierpowa na liście nie ma, chociaż to ono było siedzibą gromadzkiej rady. [143](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
-Śluby i narodziny zgłaszano w mieście. Według ogłoszenia z maja 1968 roku urząd stanu cywilnego w Czarnem obejmował miasto oraz gromady Sierpowo i Wyczechy. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
+Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem miał obejmować miasto oraz gromady Sierpowo i Wyczechy. Księgi były wspólne, bez podziału na gromady. [173](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Ten sam obszar podaje ogłoszenie z maja 1968 roku. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
+
+W sierpniu 1969 roku ogłoszono, że dla gromady Sierpowo założono ewidencję gruntów. Kto szuka dawnych właścicieli ziemi, może o nią zapytać. [177](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 Jakich śladów szukać w aktach? Dla Domisławia i Sokola ważne byłyby wzmianki o drogach i budynkach szkolnych. Dla samego Sierpowa szczególnie cenne byłyby zapisy z 1966 roku, kiedy powstawał pomysł urządzenia sadu. Katalog zespołu pozwala podać adres poszukiwań. Nie zawiera cyfrowych kopii protokołów ani dowodu, że rada omawiała założenie sadu na konkretnym posiedzeniu. [71](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
@@ -896,6 +900,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **5 X 1954** — Uchwała o włączeniu miejscowości z Lędyczka do gromady Sierpowo. [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
 
 **IV 1957** — Ogłoszenie o rozwiązaniu spółdzielni „Nowy Rolnik”. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038477_106109916/page/n2/mode/1up)
+
+**2 XII 1957** — Piętnaście miejsc w gromadzkiej radzie zamiast trzynastu. [176](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up)
+
+**1 I 1960** — Urząd stanu cywilnego dla gromady w Czarnem. [173](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
 **1960** — Wpis do rejestru zabytków. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
@@ -1669,6 +1677,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 172. [Główny Urząd Statystyczny, Bank Danych Lokalnych, ludność miejscowości w spisach z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
    Sierpowo, identyfikator 0742658: 199 osób w 1988 r., 167 w 2002 r. i 187 w 2021 r. Tematy P2883, P2867 i P4182. Bank podaje pierwszą liczbę pod rokiem 1998, ale temat nosi tytuł „Ludność wg faktycznego miejsca zamieszkania i płci (dane NSP - 1988)”. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
+
+173. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 31 XII 1959 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) · PL  
+   Poz. 60, uchwała nr XXXI/334 z 31 XII 1959 r. o rejonowych urzędach stanu cywilnego, § 3 pkt 2, § 17 i § 21. Czarne z gromadami Wyczechy i Sierpowo. — Odczyt ze skanu · XII 2026
+
+174. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 25 V 1951 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up) · PL  
+   Poz. 13, s. 3–4. Plan sprawdzania narzędzi mierniczych w powiecie człuchowskim, pkt 3, gmina Cierznie. — Odczyt ze skanu · XII 2026
+
+175. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 9 X 1954 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) · PL  
+   Poz. 35, s. 68. Uchwała z 5 X 1954 r. o liczbie członków gromadzkich rad w powiecie człuchowskim, lp. 18, Sierpowo. — Odczyt ze skanu · XII 2026
+
+176. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 7 XII 1957 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up) · PL  
+   Poz. 45, s. 1–2. Uchwała nr 31/V/57 z 2 XII 1957 r. o liczbie członków gromadzkich rad w powiecie człuchowskim. — Odczyt ze skanu · XII 2026
+
+177. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 5 IX 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
+   Poz. 91, s. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów, wśród jednostek gromady Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
