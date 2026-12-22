@@ -98,6 +98,8 @@ W 1717 roku spór Jana Borna z Kleistem przerodził się w zajazd. Gminny opi
 
 W części A w 1722 roku pojawia się Andrzej Teodor Grabowski młodszy, pół wieku później Ignacy. Część B przed 1736 rokiem trzymał Johann Georg Born. Po nim występuje syn Richard Moritz Lorenz, związany z polską kawalerią. W 1778 roku dział przeszedł do Ignacego Goetzendorfa-Grabowskiego. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
+Ignacego znajdziemy też na pruskiej liście właścicieli z 1775 roku. Hrabia Ignaz von Grabowski miał wtedy 30 lat oraz dobra Grabau i Breitenfelde. Blumfelde należało do hrabiego Adama Grabowskiego, lat 38, dawnego polskiego podpułkownika. Księga hipoteczna wymienia Adama i Ignacego wśród braci, więc to najpewniej ta sama rodzina. Tłumaczyłoby to, dlaczego Goldbeck zaliczył później Sierpowo do dóbr Blumfelde. [125](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
+
 ### Nazwiska z lat 1772 i 1773
 
 W indeksie katastru Prus Zachodnich pod hasłem *Breitenfeld*, bez końcowego „e”, znajdują się dwie serie wpisów. Obie mają oznaczenie Hammerstein, Schlochau, 18113044. W pierwszej serii, 6041, strona 28, rejestr 3, jest 21 pozycji przy nazwie Gotzendorff i 10 przy Borne. W drugiej, 6039, strona 113, rejestr 3, trzydzieści jeden pozycji biegnie pod wspólną nazwą. Nie sumujemy ich jako sześćdziesięciu dwóch rodzin. [9](https://www.odessa3.org/collections/land/wprussia/) [10](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [13](https://www.odessa3.org/collections/land/wprussia/link/kk-h.txt) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [78](https://www.odessa3.org/collections/land/wprussia/link/kk-x.txt)
@@ -668,6 +670,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 VI 1735** — Michael Christoph Grützmacher w gimnazjum w Szczecinku. [121](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up)
 
 **1772/73** — Nazwiska w pruskim katastrze. [9](https://www.odessa3.org/collections/land/wprussia/)
+
+**1775** — Hrabia Ignacy Grabowski, lat 30, na liście właścicieli. [125](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
 **1778** — Dział B przechodzi do Grabowskiego. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
@@ -1347,6 +1351,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 1](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) · DE  
    Halle 1821, s. 169, poz. 4536–4538. — Odczyt ze skanu · XII 2026
+
+125. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen zur Zeit der preussischen Besitzergreifung](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) · DE  
+   Lipsk 1911, s. 22, poz. 563, lista właścicieli z powiatu chojnickiego z 1775 roku. [S. 14, poz. 336](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/25), Adam Grabowski. [S. 105, nr 1248](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/116), wypis z księgi hipotecznej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
