@@ -162,6 +162,8 @@ Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [28](https://commons.wikimedia.org
 
 W 1789 roku topografia Goldbecka notowała 29 dymów. W 1818 roku zestawienie rozdzielało już 141 osób w głównej części majątku, 13 w folwarku i pięć przy młynie. Po uwłaszczeniu gospodarze powiększyli swoje grunty w wyniku częściowej parcelacji z 1856 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
 
+W czerwcu 1841 roku w Breitenfelde trwał wykup powinności wobec dworu. Prowadził go komisarz Märtins z Człuchowa. Kto miał w tej sprawie jakieś prawa, a nie został wezwany, mógł się zgłosić do 27 sierpnia. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
+
 ### Altana z lip
 
 Około 1800 roku na południowy wschód od zabudowy wiejskiej powstał folwark. Drogą od dworu dochodziło się do alei bukowej. Po jednej stronie były lipy tworzące altanę, po drugiej prostokątna polana. Na sad i warzywnik przeznaczono południową część ogrodu. Późniejszy dwór z przełomu XIX i XX wieku został w ostatnich latach rozebrany i zastąpiony współczesnym domem. Z gminnego opracowania znamy jeszcze układ parku. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
@@ -187,6 +189,12 @@ Nagłówki i trzy wiersze z prawej strony. Wiersz 26 dodaje 22 osoby, a wiers
 Suma trzech pozycji wynosi 462. W popularnym opisie gminy liczbę 413 podano jako ogół mieszkańców i wymieniono 106 budynków. Warto przy tym rachunku wrócić do rozkładówki, zwłaszcza że młyn miał własne dwa domy mieszkalne, a folwark jeden. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [3](https://czarne.pl/solectwo-sierpowo.html)
 
 ### Breitenfelder Mühle
+
+W maju 1824 roku młyn należał do Steffena. Koło napędzała woda płynąca pod spodem, a wewnątrz pracowały dwa złożenia kamieni. Steffen chciał przenieść młyn zbożowy obok pobliskiej śluzy, gdzie dawniej stał folusz. Na starym miejscu miał powstać tartak. Poziom wody miał się nie zmienić. Landratura dała sąsiadom osiem tygodni na sprzeciw. Czy przebudowę wykonano, nie wiemy. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
+
+![Steffen chce przenieść młyn](assets/mlyn24.webp)
+
+Ogłoszenie z 20 maja 1824 r. W czwartym wierszu „Walkmühle”, dawny folusz, w szóstym „Schneidemühle”, planowany tartak. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
 
 Rozporządzeniem królewskim z 26 lutego 1880 roku młyn i Breitenfelder Remmen przyłączono do okręgu sądu w Czarnem, choć nadal należały do okręgu urzędowego Lędyczka. Tą samą drogą trafiły tam Eggebrechtsmühle i młyn lędycki. W zachodniopruskim wykazie urządzeń na rzece młyn Sierpowa zajmuje ósmą pozycję. Wzmianka o metrowym piętrzeniu obok dotyczy już kolejnej miejscowości. [32](https://digi.bib.uni-mannheim.de/reichsanzeiger/ocr/film/tesseract-4.0.0-20181201/038-7957/0544.hocr) [33](https://dlibra.bibliotekaelblaska.pl/Content/69141/PDF%20czarno-bia%C5%82y/B3czb.pdf#page=42)
 
@@ -260,6 +268,8 @@ S. 82, nr 4. Przy szkole wymieniono również pastora Müllera z Lędyczka. [35
 
 ### 444 tysiące marek
 
+Von Benda był tu właścicielem już w czerwcu 1878 roku. Przejął wtedy obowiązki urzędnika stanu cywilnego okręgu Krummensee po baronie von Ledebur, również z Breitenfelde. W listopadzie 1883 roku zastąpił go nauczyciel Steinhaus z Krummensee. Zastępcą urzędnika został nauczyciel Hinz z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) [113](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
+
 W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Breitenfelde za 444 tysiące marek. Nabywcę nazwano „einem Herrn Böse”. Jeśli transakcja objęła całe 1116 hektarów znane ze spisu z 1885 roku, wypada niecałe czterysta marek za hektar. Notatka powierzchni nie podaje. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 ![Majątek za 444 000 marek](assets/benda89.jpg)
@@ -294,9 +304,13 @@ Przy Breitenfelder Mühle stała elektrownia, która zasilała majątki i wsie 
 
 Fragment planu z 1907 r. Czarny kwadrat to elektrownia, gruba linia to przewody wysokiego napięcia, czarne koło to transformator. [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
-Elektrownia ruszyła 1 stycznia 1904 roku. W marcu 1908 roku nosiła już nazwę Lottin, od dzisiejszego Lotynia, i była spółdzielnią. W inwestycję włożono 690 tysięcy marek. Statystyka wymienia Breitenfelde wśród miejscowości, które dostawały stąd prąd. Nie wiemy, czy chodziło o wieś, dwór, czy sam młyn. Na planie z 1907 roku linia omija wieś od zachodu i północy, a przy zabudowaniach Breitenfelde nie ma transformatora. [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
+Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. Miasto Hammerstein, dzisiejsze Czarne, zobowiązało się brać od niej prąd przez dwadzieścia lat. Elektrownia przejęła siłę wody starego młyna. Inżynier Adolf Ludin opisał ją w 1913 roku. Dawny jaz piętrzył wodę o 0,9 metra. Nowy stopień zbudowano kilometr niżej i miał 2,6 metra spadu. Z właścicielami łąk toczyły się długie i kosztowne spory. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
+
+Elektrownia ruszyła 1 stycznia 1904 roku. W marcu 1908 roku nosiła już nazwę Lottin, od dzisiejszego Lotynia, i była spółdzielnią. W inwestycję włożono 690 tysięcy marek. Statystyka wymienia Breitenfelde wśród miejscowości, które dostawały stąd prąd. Nie wiemy, czy chodziło o wieś, dwór, czy sam młyn. Na planie z 1907 roku linia omija wieś od zachodu i północy, a przy zabudowaniach Breitenfelde nie ma transformatora. Według Ludina ten układ sieci pokazuje stan z 1 lipca 1906 roku. [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up) [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
 W 1908 roku inżynier Kurt Krohne podał, że 137 kilometrów linii obsługuje 61 gospodarstw i pięć miejscowości. Woda dawała 200 kilowatów, para 120. Za kilowatogodzinę płacono średnio 12 fenigów, gdy prąd napędzał maszyny, i 27 fenigów, gdy służył do oświetlenia. Do elektrycznej orki mocy starczało tylko chwilami. [99](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n1004/mode/1up)
+
+W hali maszyn było zimą tak zimno, że wstawiono piece koksowe. Rok 1908/09 spółdzielnia zamknęła stratą 1870 marek i 80 fenigów. Potem podniosła ceny. Za światło brała 30 fenigów za kilowatogodzinę, za siłę dla rolników od 15 do 25. Pod koniec 1909 roku sieć miała 134,5 kilometra i 54 transformatory. [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
 
 ### Dwie jednostki w 1910 roku
 
@@ -351,6 +365,35 @@ Sąd w Chojnicach uznał czyn za bardzo ciężki, niemal graniczący z zabójs
 Ogłoszenie z 17 października 1915 r. Tego dnia w parku śpiewali jeńcy. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up) [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
 Wojskowy obóz z tej wiadomości działał podczas pierwszej wojny światowej. Użycie późniejszej nazwy Stalag II B przeniosłoby historię o całe pokolenie. Gazeta mówi o parku majątku. Z zachowanego opisu zieleni nie sposób wskazać konkretnej alei, przy której wydarzyła się tragedia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+### Breitenfelde na listach strat
+
+Od 1914 do 1919 roku w Niemczech drukowano listy rannych, zaginionych i poległych żołnierzy. Indeks tych list łączy z tutejszym Breitenfelde 61 wpisów. Jeden pominęliśmy, bo stoi przy nim jeszcze Wilkowo. Przy nazwisku drukowano zwykle miejsce urodzenia, a nie adres. Data to dzień wydania listy. Od grudnia 1916 do końca 1918 roku nie podawano oddziałów. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+Zostaje 60 wpisów: 38 o rannych, 12 o zaginionych i 10 o śmierci. To nie jest liczba ludzi, bo jedna osoba mogła trafić na listy kilka razy. Różnych zapisów imienia i nazwiska jest 52. W dwóch wpisach zamiast powiatu człuchowskiego podano Marienwerder. W tej samej rejencji było jeszcze Breitenfelde koło Krojanki, dlatego te dwa są niepewne. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+*Polegli i zmarli urodzeni w Breitenfelde, według list. Kolejność według daty listy.*
+
+| Nazwisko | Data listy | Co wydrukowano |
+|---|---|---|
+| Karl Berndt | 6 XII 1914 | Landwerzysta, 149. pułk piechoty. Poległ. W druku „Marienwerder”, więc wieś niepewna. |
+| Gustav Gehrke | 16 XII 1914 | 205. rezerwowy pułk piechoty. Poległ. |
+| Otto Schmidt | 16 IX 1915 | 47. pułk piechoty. Zmarł z ran w lazarecie polowym. |
+| Gustav Orthmann | 29 X 1915 | 15. pułk artylerii pieszej. Zmarł z choroby w lazarecie Berlin-Tempelhof. |
+| Paul Schmidt | 27 X 1916 | Zmarł z choroby w lazarecie polowym. |
+| Paul Kuhlmeyer | 13 IX 1917 | Poległ. W druku „Breitenfeld”. |
+| Friedrich Mielke | 4 I 1918 | Zmarł z choroby. |
+| Karl Gehrtee | 17 I 1918 | Zmarł z choroby. |
+| Arthur Bölz | 26 VI 1918 | Poległ. |
+| Paul Berndt | 18 VIII 1919 | Kompania budowy kolei, urodzony 15 IX 1888. Zmarł z choroby 17 XI 1918. |
+
+Gustav Orthmann nosił nazwisko dawnego nauczyciela i kantora Samuela Orthmanna. Czy byli rodziną, nie wiemy. [116](https://des.genealogy.net/eingabe-verlustlisten/search) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
+
+Najdłużej można śledzić Gustava Wollermanna. We wrześniu 1914 roku był podoficerem 5. pułku grenadierów i zaginął. W listopadzie dopisano, że leży w lazarecie. W sierpniu 1916 roku miał już stopień wicefeldfebla i był lekko ranny. W grudniu 1917 roku znów był lekko ranny, ale został przy oddziale. Na liście z 15 maja 1918 roku jest podporucznikiem rezerwy. Zaginął po raz drugi. Dalszego losu nie znamy. Dwa ostatnie wpisy łączy data urodzenia, 25 stycznia, wcześniejsze tylko nazwisko, imię i wieś. To najpewniej jeden człowiek. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
+
+![Od podoficera do podporucznika](assets/leutnant18.webp)
+
+Gustav Wollermann na listach z 24 września 1914, 26 sierpnia 1916 i 15 maja 1918 r. Na pierwszej wydrukowano „Wollemann”. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 ### Drugi młyn w przypisie
 
@@ -590,6 +633,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 IV 1824** — Samuel Orthmann obejmuje szkołę i kantorat. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
+**20 V 1824** — Steffen chce przenieść młyn i zbudować tartak. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
+
+**VI 1841** — Trwa wykup powinności wobec dworu. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
+
 **IX 1846** — Moses Steinert chce przebudować śluzę w Eggebrechtsmühle. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
 **14 II 1850** — W Eggebrechtsmühle rodzi się pisarka Maria Albrecht. [108](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up)
@@ -597,6 +644,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1856** — Parcelacja części gruntów. [3](https://czarne.pl/solectwo-sierpowo.html)
 
 **21 III 1871** — Pięćdziesięciolecie pracy Orthmanna. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
+
+**30 VI 1878** — Von Benda zostaje urzędnikiem stanu cywilnego. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up)
 
 **26 II 1880** — Młyn i Breitenfelder Remmen przyłączone do okręgu sądu w Czarnem. [32](https://digi.bib.uni-mannheim.de/reichsanzeiger/ocr/film/tesseract-4.0.0-20181201/038-7957/0544.hocr)
 
@@ -612,6 +661,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1893** — Nowy budynek szkolny. [3](https://czarne.pl/solectwo-sierpowo.html)
 
+**23 V 1902** — Powstaje spółdzielnia elektryczna Wangerow-Breitenfelde. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up)
+
 **1 I 1904** — Rusza elektrownia przy sierpowskim młynie. [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up)
 
 **1 XII 1910** — Spis wymienia dwie jednostki o łącznej ludności 395 osób. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
@@ -619,6 +670,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 X 1915** — Postrzelenie rosyjskiego jeńca w parku majątku. Ranny umiera następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
 **11 XII 1915** — Ukazuje się korespondencja z procesu w Chojnicach. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+
+**15 V 1918** — Podporucznik Gustav Wollermann na liście zaginionych. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 **16 VI 1925** — Spis ludności, którego wyniki przedstawiono później według granic z 1930 r. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
@@ -848,6 +901,8 @@ Im Katasterindex von 1772/73 findet man den Ort unter Breitenfeld, zum Teil mit 
 Die evangelische Pfarrstelle wurde 1827 nach Landeck verlegt. 1887 unterrichtete Hermann Hinz in Breitenfelde hundert Schulkinder. Die Fachwerkkirche wurde am 21. September 1947 katholisch geweiht und gehört heute zur Pfarrei Krzemieniewo. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 Der Lehrer und Kantor Samuel Orthmann wirkte seit 1824 in Breitenfelde und feierte am 21. März 1871 sein fünfzigjähriges Dienstjubiläum. 1889 verkaufte der Rittergutsbesitzer von Benda das Gut für 444 000 Mark an einen Herrn Böse. Das Reichstelefonbuch von 1942 nennt vier Anschlüsse aus Breitenfelde. Ziegenhagen, Kropp und Panknin stehen unter Domslaff, Christoph Steffen unter Hammerstein. [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up) An der Breitenfelder Mühle arbeitete seit 1904 ein Wasserkraftwerk, die Überlandzentrale Vangerow-Breitenfelde, später Lottin. [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up) [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [83](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
+
+Im Mai 1824 wollte der Müller Steffen seine Mahlmühle verlegen und an der alten Stelle eine Schneidemühle bauen. Die Elektrizitätsgenossenschaft Wangerow-Breitenfelde wurde am 23. Mai 1902 gegründet. In den deutschen Verlustlisten des Ersten Weltkriegs beziehen sich etwa 60 Einträge auf Breitenfelde im Kreis Schlochau, zehn davon melden einen Todesfall. Angegeben ist in der Regel der Geburtsort. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up) [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Im alten Gästebuch des Kreises suchte eine Familie 2003 nach Geburtstagsgrüßen für die hier geborene Gerda Flehmer. Zwei polnische Reportagen von 1982 und 1992 erzählen von der Arbeit in der Obstplantage und vom späteren Niedergang des Betriebs. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4) [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
 
@@ -1183,6 +1238,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 109. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-pomieranskaja nastupatielnaja opieracyja, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
    Rozdział 4, s. 98 i 116. Radziecki opis operacji, po rosyjsku. Zapis „г. дв. Брайтенфельде”. — Odczyt tekstu cyfrowego · XII 2026
+
+110. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1824, dodatek](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up) · DE  
+   Ogłoszenie landratury w Człuchowie z 20 maja 1824 r. o przebudowie Breitenfelder Mühle. Powtórzone w dwóch następnych numerach, n327 i n345 tego samego skanu. — Odczyt ze skanu · XII 2026
+
+111. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1841, dodatek](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up) · DE  
+   Ogłoszenie 7 rejencji z 18 czerwca 1841 r., s. 217–218. Breitenfelde w poz. 15, wykup powinności, komisarz Märtins z Człuchowa. Powtórzone na n507. — Odczyt ze skanu · XII 2026
+
+112. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 29 z 17 lipca 1878](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) · DE  
+   Ogłoszenie 5 z 30 czerwca 1878 r. Von Benda urzędnikiem stanu cywilnego okręgu VIII Krummensee. — Odczyt ze skanu · XII 2026
+
+113. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 46 z 14 listopada 1883](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up) · DE  
+   Ogłoszenie 6, s. 303–304. Steinhaus zamiast von Bendy, zastępcą Hinz z Breitenfelde. — Odczyt ze skanu · XII 2026
+
+114. [Gerhard Thiele, Die Entwicklung des landwirtschaftlichen Genossenschaftswesens in der Provinz Pommern](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) · DE  
+   Rozprawa doktorska, Halle 1919, s. 131. Założenie spółdzielni elektrycznej Wangerow-Breitenfelde i jej umowa z miastem Hammerstein. — Odczyt ze skanu · XII 2026
+
+115. [Adolf Ludin, Die Wasserkräfte, ihr Ausbau und ihre wirtschaftliche Ausnutzung](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up) · DE  
+   Berlin 1913, s. 363–369 i 377. Opis elektrowni Lottin, jej budowy, sieci i rachunków. Plan sieci na s. 364 pokazuje stan z 1 lipca 1906 r. — Odczyt ze skanu · XII 2026
+
+116. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
+   Wpisy z miejscowością Breitenfelde w powiecie człuchowskim. Na skanach sprawdzono 16 z 61, w tym wszystkie o śmierci. Baza na licencji CC0, doi 10.5281/zenodo.18330751. Ostatni wpis Gustava Wollermanna: https://des.genealogy.net/search/show/7702878 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
