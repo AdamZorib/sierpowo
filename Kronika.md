@@ -218,7 +218,9 @@ Leksykon Huhna, w tomie z 1848 roku, rozdziela te same trzy miejsca. W majątku 
 
 Dziesięć lat wcześniej był tu inny właściciel. Wiosną lub na początku lata 1848 roku czterej właściciele dóbr z powiatu człuchowskiego ogłosili protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. Jeden z podpisów brzmi: „Carl Wien auf Breitenfelde”. [140](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
-Kim był Berndt? Wykaz dóbr rycerskich Prus, wydany w 1857 roku, nazywa go radcą sądu powiatowego. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr uzupełniono późniejsze zmiany. Wien nie był więc właścicielem Breitenfelde już najpóźniej w 1857 roku. Przy Eggebrechtsmühle, w grupie dóbr na prawie chełmińskim, stoi pan Eggebrecht. Imienia Berndta ani daty kupna nie podano. [154](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+Kim był Berndt? Wykaz dóbr rycerskich Prus, wydany w 1857 roku, nazywa go radcą sądu powiatowego. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr uzupełniono późniejsze zmiany. Wien nie był więc właścicielem Breitenfelde już najpóźniej w 1857 roku. Przy Eggebrechtsmühle, w grupie dóbr na prawie chełmińskim, stoi pan Eggebrecht. Imienia Berndta ani daty kupna wykaz nie podaje, ale wyjaśnia je inna książka. [154](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
+W 1849 roku Breitenfelde kupił Friedrich August Gottlob Berndt, profesor medycyny z Greifswaldu. Jesienią na jego srebrne wesele przysłano stąd pieczeń z jelenia, chleb, owoce i masło ze stemplem „Breitenfelde”. Rok później wyprawił tu chrzciny pierwszego wnuka. Od 1852 roku majątek miał dzierżawca, ale pokoje od strony parku i sam park profesor zostawił sobie. Opisał to jego syn Albert, sędzia w Człuchowie. To najpewniej on jest radcą Berndtem z wykazu z 1857 roku. [179](https://www.digitale-sammlungen.de/de/view/bsb10061695?page=227)
 
 Znamy też właściciela z wcześniejszych lat. We wrześniu 1833 roku rejencja w Kwidzynie publicznie podziękowała panu Güterbockowi, właścicielowi dóbr Breitenfelde w powiecie człuchowskim. Podarował kościołowi 20 mórg ziemi i obrus na ołtarz. Dzieciom szkolnym kupił książki, a na przelanie dzwonu dał znaczną sumę. Kazał też zbudować dobry budynek szkoły. Imienia dziennik nie podaje. Kiedy Güterbock kupił dobra, nie wiemy. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
 
@@ -373,6 +375,8 @@ S. 82, nr 4. Przy szkole wymieniono również pastora Müllera z Lędyczka. [35
 ### 444 tysiące marek
 
 Von Benda był tu właścicielem już w czerwcu 1878 roku. Przejął wtedy obowiązki urzędnika stanu cywilnego okręgu Krummensee po baronie von Ledebur, również z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) Baron von Ledebur miał ten urząd od 1874 roku. Wykaz nazywa go właścicielem dóbr, ale imienia nie podaje. [162](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Nie mógł to być Wilhelm, bo zmarł trzy lata wcześniej. Najpewniej był to ktoś z jego rodziny, syn albo zięć. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492) W listopadzie 1883 roku von Bendę zastąpił nauczyciel Steinhaus z Krummensee. Zastępcą urzędnika został nauczyciel Hinz z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) [113](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
+
+Von Benda miał na imię Kurt Robert. We wrześniu 1887 roku ogłoszono zgodę, by nazywał się von Lambrecht-Benda. Niecałe dwa lata później sprzedał Breitenfelde. [178](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202860/page/n0/mode/1up)
 
 W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Breitenfelde za 444 tysiące marek. Nabywcę nazwano „einem Herrn Böse”. Jeśli transakcja objęła całe 1116 hektarów znane ze spisu z 1885 roku, wypada niecałe czterysta marek za hektar. Notatka powierzchni nie podaje. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -1692,6 +1696,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 177. [Dziennik Urzędowy WRN w Koszalinie, nr 11 z 5 IX 1969 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) · PL  
    Poz. 91, s. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów, wśród jednostek gromady Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
+
+178. [Thorner Ostdeutsche Zeitung, nr 228 z 30 IX 1887 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202860/page/n0/mode/1up) · DE  
+   Zgoda dla Kurta Roberta von Bendy, właściciela dóbr Breitenfelde w powiecie człuchowskim, na nazwisko „von Lambrecht-Benda”. — Odczyt ze skanu · XII 2026
+
+179. [Albert Berndt, Dr. Friedrich August Gottlob Berndt. Eine biographische Skizze, Greifswald und Leipzig 1856](https://www.digitale-sammlungen.de/de/view/bsb10061695?page=227) · DE  
+   S. 217–221 i 225. Kupno dóbr Breitenfelde w powiecie człuchowskim w 1849 r., srebrne wesele, chrzest wnuka w 1850 r., dzierżawca od 1852 r. Autor jest synem profesora. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
