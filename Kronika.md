@@ -585,7 +585,7 @@ W 1954 roku właśnie tu wyznaczono siedzibę gromadzkiej rady narodowej dla Si
 
 Dwa lata wcześniej po ważne sprawy jeździło się jeszcze do Cierzni. Tam, w siedzibie gminnej rady, wyznaczono mieszkańcom Sierpowa lokal na wybory do Sejmu w 1952 roku. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
-W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych lub areszt do sześciu tygodni. [174](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+Rok wcześniej, w maju 1951 roku, wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [174](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
 W spisie telefonów na 1954 rok jest sołtys Sierpowa. Miał numer 4 w sieci Domisław. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [170](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
 
@@ -629,7 +629,7 @@ W słupskim oddziale Archiwum Państwowego w Koszalinie pozostał po tym urzę
 
 W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać szkoły, ośrodki zdrowia i sklepy dla całej okolicy. Pod Czarnem wskazano Wyczechy i Domisław. Sierpowa na liście nie ma, chociaż to ono było siedzibą gromadzkiej rady. [143](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
-Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem miał obejmować miasto oraz gromady Sierpowo i Wyczechy. Księgi były wspólne, bez podziału na gromady. [173](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Ten sam obszar podaje ogłoszenie z maja 1968 roku. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
+Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem miał obejmować miasto oraz gromady Sierpowo i Wyczechy. Księgi miały być wspólne, bez podziału na gromady. [173](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Ten sam obszar podaje ogłoszenie z maja 1968 roku. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
 W sierpniu 1969 roku ogłoszono, że dla gromady Sierpowo założono ewidencję gruntów. Kto szuka dawnych właścicieli ziemi, może o nią zapytać. [177](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
