@@ -246,6 +246,8 @@ Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, 
 
 W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. Ile z planu wykonano, nie wiemy. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
 
+W 1873 roku granica między dworem a wsią się przesunęła. 30 lipca ogłoszono, że szesnaście działek odłączono od obszaru dworskiego Breitenfelde i przyłączono do gminy wiejskiej. Razem miały 39 hektarów i 32 ary. Największą, około 96 mórg przy granicy Lędyczka, miał Lorenz Kurzhals. Franz Pankonin miał około 19 mórg we wsi, karczmarz Schimmelpfennig około 6. Pozostałe były małe, zwykle po dwa, trzy morgi. Wymieniono przy nich Friedricha Volza, Friedricha Reinickego, Augusta Fischera, Carla Hardtkego, Ferdinanda Pöplo, Michaela Gehrkego, Johanna Drewsa, Alberta Berndta, Erdmanna i Wilhelma Pankoninów, Carla Mielkego i Franza Buchholza. Szesnastą pozycją była wiejska kuźnia. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
+
 Ziemię z Breitenfelde koło Hammersteinu badali w tamtych latach chemicy rolni z Lipska. Wyniki ogłoszono w 1872 roku. Porównano 23 gleby i próbka stąd trafiła do dwóch najsłabszych. Opisano ją jako luźną ziemię z piasku kwarcowego, poczerniałą od próchnicy. Profesor Knop uznał, że sama z siebie nigdy nie będzie lepsza. Była to jedna próbka, więc nie mówi o wszystkich polach we wsi. Skąd ją wzięto i kto ją posłał, w artykule nie podano. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up)
 
 ### Breitenfelder Mühle
@@ -762,6 +764,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **21 III 1871** — Pięćdziesięciolecie pracy Orthmanna. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 **1872** — Chemicy rolni ogłaszają wynik badania ziemi z Breitenfelde. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up)
+
+**30 VII 1873** — Szesnaście działek przechodzi z obszaru dworskiego do gminy wiejskiej. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
 
 **30 VI 1878** — Von Benda zostaje urzędnikiem stanu cywilnego. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up)
 
@@ -1501,6 +1505,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 146. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n409/mode/1up) · DE  
    Dodatek do nr 20 z 17 maja 1848 roku, s. 254, poz. 5: „Weide-Separation, Breitenfelde, Schlochau”, komisarz Märtins. — Odczyt ze skanu · XII 2026
+
+147. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1873, nr 32](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up) · DE  
+   S. 143, poz. 5: wykaz szesnastu działek z nazwiskami, razem 39 ha 31 a 96 m², „von dem Gutsbezirke Breitenfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
