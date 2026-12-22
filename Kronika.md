@@ -222,9 +222,13 @@ Kim był Berndt? Wykaz dóbr rycerskich Prus, wydany w 1857 roku, nazywa go rad
 
 Znamy też właściciela z wcześniejszych lat. We wrześniu 1833 roku rejencja w Kwidzynie publicznie podziękowała panu Güterbockowi, właścicielowi dóbr Breitenfelde w powiecie człuchowskim. Podarował kościołowi 20 mórg ziemi i obrus na ołtarz. Dzieciom szkolnym kupił książki, a na przelanie dzwonu dał znaczną sumę. Kazał też zbudować dobry budynek szkoły. Imienia dziennik nie podaje. Kiedy Güterbock kupił dobra, nie wiemy. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
 
-Dziesięć lat po Güterbocku właścicielem był już ktoś inny. W listopadzie 1843 roku rejencja pochwaliła pana Pätowa, właściciela dóbr i patrona kościoła w Breitenfelde. Podarował srebrny kielich z pateną, czerwone aksamitne nakrycia ołtarza i ambony, żeliwne świeczniki i duże porcelanowe wazony. Zadbał też o urządzenie wnętrza kościoła. Imienia i tu brak. Między Güterbockiem a Wienem był więc co najmniej jeden właściciel. [158](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=677)
+Dziesięć lat po Güterbocku właścicielem był już ktoś inny. W listopadzie 1843 roku rejencja pochwaliła pana Pätowa, właściciela dóbr i patrona kościoła w Breitenfelde. Podarował srebrny kielich z pateną, czerwone aksamitne nakrycia ołtarza i ambony, żeliwne świeczniki i duże porcelanowe wazony. Zadbał też o urządzenie wnętrza kościoła. Imienia dziennik nie podał. Między Güterbockiem a Wienem był więc co najmniej jeden właściciel. [158](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=677)
+
+Dobra miał już w styczniu 1842 roku. Król pozwolił mu wtedy przyjąć medal wojenny od wielkiego księcia Meklemburgii-Schwerinu. Gazeta pisała nazwisko Paetow i umieściła Breitenfelde koło Peterswalde, dzisiejszych Cierzni. [159](https://www.digitale-sammlungen.de/de/view/bsb10486448?page=83) Spis członków lóż masońskich z 1844 roku wymienia właściciela dóbr z Breitenfelde o tym nazwisku: Friedrich Georg Johann Paetow. Powiatu w spisie nie ma, ale to najpewniej ten sam człowiek. [160](https://www.digitale-sammlungen.de/de/view/bsb10446294?page=19)
 
 Później dobra miał baron Wilhelm von Ledebur. Podaje go almanach rodów baronowskich na 1871 rok. Urodził się 17 września 1807 roku i był emerytowanym radcą rejencyjnym. W 1841 roku ożenił się z Hermine von Kleist. Almanach wymienia siedmioro ich dzieci, urodzonych w latach 1842–1852. Kiedy kupił Sierpowo, nie podaje. W 1858 roku właścicielem był jeszcze Berndt. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
+
+Wilhelm von Ledebur zmarł w Breitenfelde 24 stycznia 1871 roku. Rodzina mieszkała tu dalej. 23 czerwca 1874 roku jego córka Elisabeth wyszła w Breitenfelde za kuzyna, Ernsta von Ledebura. Wdowa Hermine zmarła tu 22 kwietnia 1877 roku. Miesiąc później, 23 maja, urodził się syn Elisabeth i Ernsta, Gerhard. 25 lipca był jeszcze ślub drugiej córki, Wilhelmine. Almanach na 1879 rok dopisał przy Breitenfelde, że dobra są już sprzedane. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492)
 
 ![Breitenfelde ma nowego właściciela](assets/gold284.webp)
 
@@ -272,11 +276,11 @@ Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, 
 
 ### Jedna spółka, dwie wsie
 
-W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. Ile z planu wykonano, nie wiemy. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
+W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) Prace ruszyły. Budżety na 1871 i 1872 rok wymieniają drenaż dóbr Breitenfelde i Crummensee wśród robót w toku. Na oba te lata i na 1873 rok zapisano po 5000 talarów. Czy roboty ukończono, nie wiemy. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [164](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
 W 1873 roku granica między dworem a wsią się przesunęła. 30 lipca ogłoszono, że szesnaście działek odłączono od obszaru dworskiego Breitenfelde i przyłączono do gminy wiejskiej. Razem miały 39 hektarów i 32 ary. Największą, około 96 mórg przy granicy Lędyczka, miał Lorenz Kurzhals. Franz Pankonin miał około 19 mórg we wsi, karczmarz Schimmelpfennig około 6. Pozostałe były małe, zwykle po dwa, trzy morgi. Wymieniono przy nich Friedricha Volza, Friedricha Reinickego, Augusta Fischera, Carla Hardtkego, Ferdinanda Pöplo, Michaela Gehrkego, Johanna Drewsa, Alberta Berndta, Erdmanna i Wilhelma Pankoninów, Carla Mielkego i Franza Buchholza. Szesnastą pozycją była wiejska kuźnia. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
 
-Ziemię z Breitenfelde koło Hammersteinu badali w tamtych latach chemicy rolni z Lipska. Wyniki ogłoszono w 1872 roku. Porównano 23 gleby i próbka stąd trafiła do dwóch najsłabszych. Opisano ją jako luźną ziemię z piasku kwarcowego, poczerniałą od próchnicy. Profesor Knop uznał, że sama z siebie nigdy nie będzie lepsza. Była to jedna próbka, więc nie mówi o wszystkich polach we wsi. Skąd ją wzięto i kto ją posłał, w artykule nie podano. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up)
+Ziemię z Breitenfelde koło Hammersteinu badali w tamtych latach chemicy rolni z Lipska. Wyniki ogłoszono w 1872 roku. Porównano 23 gleby i próbka stąd trafiła do dwóch najsłabszych. Opisano ją jako luźną ziemię z piasku kwarcowego, poczerniałą od próchnicy. Profesor Knop uznał, że sama z siebie nigdy nie będzie lepsza. Była to jedna próbka, więc nie mówi o wszystkich polach we wsi. Kto ją posłał, w artykule nie podano. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up) W książce Knopa z 1871 roku przy podobnym opisie ziemi z Breitenfelde stoi nazwisko von Ledebur. Próbkę dostarczył więc najpewniej dwór. [167](https://www.digitale-sammlungen.de/de/view/bsb11011976?page=119)
 
 ### Breitenfelder Mühle
 
@@ -336,6 +340,8 @@ Przed Hinzem uczył tu Samuel Orthmann. Urodził się 27 marca 1798 roku w Bald
 
 21 marca 1871 roku obchodzono jego pięćdziesięciolecie. Pochód ruszył ze szkoły do kościoła ze śpiewem i przy biciu dzwonów. Kazanie wygłosił pastor Hartwich z Lędyczka. Wręczył też jubilatowi przyznanego przez króla Orła Orderu Domowego Hohenzollernów. Nauczyciele podarowali mu fotel. Przy stole wznoszono toasty, jeden za syna, który nie wrócił jeszcze z wojny z Francją. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
+Gustav Daniel Natango Hartwich był pastorem w Lędyczku od niedawna. Powołano go jesienią 1866 roku, także do kościołów w Breitenfelde i Crummensee. Wcześniej był rektorem w Mewe, dzisiejszym Gniewie. [166](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338)
+
 ![Jubileusz Samuela Orthmanna](assets/orthmann71.jpg)
 
 Początek relacji. Dalszy ciąg znajduje się w następnej szpalcie. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
@@ -366,7 +372,7 @@ S. 82, nr 4. Przy szkole wymieniono również pastora Müllera z Lędyczka. [35
 
 ### 444 tysiące marek
 
-Von Benda był tu właścicielem już w czerwcu 1878 roku. Przejął wtedy obowiązki urzędnika stanu cywilnego okręgu Krummensee po baronie von Ledebur, również z Breitenfelde. W listopadzie 1883 roku zastąpił go nauczyciel Steinhaus z Krummensee. Zastępcą urzędnika został nauczyciel Hinz z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) [113](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
+Von Benda był tu właścicielem już w czerwcu 1878 roku. Przejął wtedy obowiązki urzędnika stanu cywilnego okręgu Krummensee po baronie von Ledebur, również z Breitenfelde. Ten Ledebur był urzędnikiem od 1874 roku. [162](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Nie mógł to być Wilhelm, bo zmarł trzy lata wcześniej. Najpewniej był to ktoś z jego rodziny, może zięć Ernst. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492) W listopadzie 1883 roku zastąpił go nauczyciel Steinhaus z Krummensee. Zastępcą urzędnika został nauczyciel Hinz z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) [113](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
 
 W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Breitenfelde za 444 tysiące marek. Nabywcę nazwano „einem Herrn Böse”. Jeśli transakcja objęła całe 1116 hektarów znane ze spisu z 1885 roku, wypada niecałe czterysta marek za hektar. Notatka powierzchni nie podaje. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -551,6 +557,10 @@ Gminny zarys historii przytacza nazwę przejściową Dobrepole i datuje używan
 
 Monitor Polski, nr 111, poz. 719, prawa kolumna. Powiat człuchowski odróżnia wieś od miejsc o podobnej nazwie. [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2)
 
+### Czterdzieści cztery rodziny
+
+W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Sierpowie było 41 rodzin polskich i 3 ukraińskie. Liczby osób tabela nie podaje. [168](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
 ![Ósma gromada gminy Cierznie](assets/wyk17.jpg)
 
 S. 181. Wiersz poniżej Mokrzenicy podaje przedwojenną nazwę Breitenfelde. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
@@ -575,9 +585,15 @@ W 1954 roku właśnie tu wyznaczono siedzibę gromadzkiej rady narodowej dla Si
 
 Dwa lata wcześniej po ważne sprawy jeździło się jeszcze do Cierzni. Tam, w siedzibie gminnej rady, wyznaczono mieszkańcom Sierpowa lokal na wybory do Sejmu w 1952 roku. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
+W spisie telefonów na 1954 rok jest sołtys Sierpowa. Miał numer 4 w sieci Domisław. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [170](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
+
+Latem 1954 roku ogłoszono nowe granice obwodów łowieckich. W Sierpowie zbiegały się trzy obwody: Domisław, Czarne i Lędyczek. Granice biegły szosą z Czarnego przez Sierpowo do Krzemieniewa i drogą gruntową na Domyśl. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
+
 We wsi działała spółdzielnia produkcyjna „Nowy Rolnik”. W kwietniu 1957 roku ogłoszono, że członkowie uchwalili jej rozwiązanie i likwidację. Daty założenia nie znamy. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038477_106109916/page/n2/mode/1up)
 
 W 1965 roku ustalono, że rada w Sierpowie ma liczyć piętnastu członków. Tyle samo miały Brzezie i Wyczechy, najmniej w powiecie. Cztery lata później liczbę miejsc w Sierpowie zwiększono do siedemnastu. [84](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116287/page/n1/mode/1up) [85](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038527_106116524/page/n2/mode/1up)
+
+W latach sześćdziesiątych rolnicy musieli sprzedawać państwu wyznaczone ilości zboża, ziemniaków i zwierząt rzeźnych. Nazywało się to obowiązkowymi dostawami. Od listopada 1964 roku urząd gromadzki w Sierpowie sam decydował o nadzwyczajnych ulgach. W powiecie człuchowskim takie prawo dostało osiem urzędów. W pozostałych gromadach decydował powiat. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up)
 
 ![Siedziba gromadzkiej rady](assets/gr3.jpg)
 
@@ -781,6 +797,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1841** — Trwa wykup powinności wobec dworu. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
 
+**I 1842** — Właściciel dóbr Paetow może przyjąć medal wojenny z Meklemburgii. [159](https://www.digitale-sammlungen.de/de/view/bsb10486448?page=83)
+
 **6 XI 1843** — Rejencja chwali Pätowa, właściciela dóbr, za dary dla kościoła. [158](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=677)
 
 **23 X 1845** — Termin licytacji Eggebrechtsmühle po młynarzu Johannie Steffenie. [136](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up)
@@ -807,9 +825,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1871** — Almanach wymienia barona Wilhelma von Ledebura jako pana na Breitenfelde. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
 
+**24 I 1871** — W Breitenfelde umiera Wilhelm von Ledebur. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492)
+
 **21 III 1871** — Pięćdziesięciolecie pracy Orthmanna. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 **1872** — Chemicy rolni ogłaszają wynik badania ziemi z Breitenfelde. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up)
+
+**1871–1873** — Państwo daje pieniądze na drenaż Breitenfelde i Crummensee. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
 **30 VII 1873** — Szesnaście działek przechodzi z obszaru dworskiego do gminy wiejskiej. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
 
@@ -859,11 +881,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1947** — Urzędowa nazwa Sierpowo i poświęcenie kościoła. [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
+**14 IX 1947** — W Sierpowie mieszka 41 rodzin polskich i 3 ukraińskie. [168](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
 **5 VIII 1948** — Ósma gromada w wykazie gminy Cierznie. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
 **VIII 1952** — Lokal wyborczy dla Sierpowa w Cierzniach. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
 **22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu 17. [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
+
+**14 VII 1954** — Trzy obwody łowieckie zbiegają się w Sierpowie. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
 
 **1954** — Siedziba gromadzkiej rady narodowej. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
@@ -872,6 +898,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IV 1957** — Ogłoszenie o rozwiązaniu spółdzielni „Nowy Rolnik”. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038477_106109916/page/n2/mode/1up)
 
 **1960** — Wpis do rejestru zabytków. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+**11 XI 1964** — Gromada sama decyduje o ulgach w obowiązkowych dostawach. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up)
 
 **1965** — Piętnaście miejsc w gromadzkiej radzie. [84](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116287/page/n1/mode/1up)
 
@@ -984,7 +1012,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Samuel Orthmann** — Nauczyciel i kantor od 1824 r.
 
-**Hartwich** — Pastor z Lędyczka w 1871 r.
+**Gustav Daniel Natango Hartwich** — Pastor z Lędyczka od 1866 r.
+
+**Friedrich Georg Johann Paetow** — Właściciel dóbr w latach 1842–1843
+
+**Wilhelm, Hermine, Elisabeth i Ernst von Ledebur** — Właściciel dóbr i jego rodzina
 
 **Von Benda** — Właściciel dóbr do 1889 r.
 
@@ -1591,6 +1623,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 158. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1843, nr 46](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=677) · DE  
    S. 313 (obraz 677), pkt I, pismo z 6 listopada 1843 r. — Odczyt ze skanu · XII 2026
+
+159. [Allgemeine Preußische Staats-Zeitung, nr 20 z 20 stycznia 1842 r.](https://www.digitale-sammlungen.de/de/view/bsb10486448?page=83) · DE  
+   S. 1, lewa kolumna. Zgoda na przyjęcie meklemburskiego medalu wojennego. — Odczyt ze skanu · XII 2026
+
+160. [Nachweis der Grossen Landesloge der Freimaurer von Deutschland zu Berlin für 1844 und 1845](https://www.digitale-sammlungen.de/de/view/bsb10446294?page=19) · DE  
+   S. 13, stan na 24 VI 1844. „Paetow, Friedr. Georg Joh., Gutsbesitzer zu Breitenfelde”. Powiatu nie podano. — Odczyt ze skanu · XII 2026
+
+161. [Gothaisches Genealogisches Taschenbuch der freiherrlichen Häuser, 1879](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492) · DE  
+   S. 468–469 (obrazy 492 i 493), rodzina von Ledebur. — Odczyt ze skanu · XII 2026
+
+162. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1874, dodatek nadzwyczajny](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+   S. 2 (obraz 402), okręg stanu cywilnego nr 8, Krummensee. — Odczyt ze skanu · XII 2026
+
+163. [Budżet państwa pruskiego na 1871 rok, aneks 3, dodatek D](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) · DE  
+   S. 28, poz. 26: drenaż dóbr Breitenfelde i Crummensee w dziale prac będących w wykonaniu, 5000 talarów. — Odczyt ze skanu · XII 2026
+
+164. [Budżet państwa pruskiego na 1872 rok, wykaz melioracji](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) · DE  
+   S. 32, poz. 33: ten sam drenaż w wykonaniu, 5000 talarów. — Odczyt ze skanu · XII 2026
+
+165. [Plan wydatków na większe melioracje w 1873 roku](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692) · DE  
+   Dodatek E.2, s. 64: „Drainage der Güter Breitenfelde-Krummensee, Kreis Schlochau”, 5000 talarów. — Odczyt ze skanu · XII 2026
+
+166. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1866](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338) · DE  
+   S. 296 (obraz 338), kronika personalna. — Odczyt ze skanu · XII 2026
+
+167. [Wilhelm Knop, Die Bonitirung der Ackererde, Lipsk 1871](https://www.digitale-sammlungen.de/de/view/bsb11011976?page=119) · DE  
+   S. 111, nr 42: „Breitenfelde bei Hammerstein: v. Ledebur”. — Odczyt ze skanu · XII 2026
+
+168. [Roman Drozd, Osadnictwo ludności ukraińskiej na ziemi człuchowskiej w ramach akcji „Wisła”](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11) · PL  
+   Słupskie Studia Historyczne, nr 5, 1997, tabela 1 na s. 236. Stan na 14 IX 1947 według sprawozdania starostwa w Człuchowie. Sierpowo: 41 rodzin polskich i 3 ukraińskie. — Odczyt ze skanu · XII 2026
+
+169. [Dziennik Urzędowy WRN w Koszalinie, nr 7 z 14 VII 1954 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up) · PL  
+   Poz. 19, s. 37–38. Granice obwodów łowieckich nr 120, 121 i 124. — Odczyt ze skanu · XII 2026
+
+170. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up) · PL  
+   S. 57, sieć Domisław: sołtys w Sierpowie, numer 4. — Odczyt ze skanu · XII 2026
+
+171. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 30 XI 1964 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up) · PL  
+   Poz. 70, s. 1. Uchwała nr XXVII/438 z 11 XI 1964 r. z wykazem gromad. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
