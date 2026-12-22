@@ -64,7 +64,7 @@ Przywilej nr 168, s. 175. Mokrzenica występuje jako Mockernitz. [1](https://kpb
 
 ### Szerokie pole
 
-Breitenfelde znaczy w przybliżeniu „szerokie pole”. W zapisach z 1410 roku znajdziemy formę Breytenfelt. Z czasem przybywają polskie końcówki. W 1565 roku pisarz zanotował „z Breiweldem”, w 1682 roku „w Bretfeldzie”. Nazwę Sierpowo wprowadzono po wojnie. [6](https://rcin.org.pl/ijp/Content/236241/NMPol_XIII%20%E2%80%93%20ostateczny%20pdf.pdf#page=186)
+Breitenfelde znaczy w przybliżeniu „szerokie pole”. W zapisach z 1410 roku znajdziemy formę Breytenfelt. Z czasem przybywają polskie końcówki. W 1565 roku pisarz zanotował „z Breiweldem”, w 1570 roku „Brethfelda”, w 1682 roku „w Bretfeldzie”. Nazwę Sierpowo wprowadzono po wojnie. [6](https://rcin.org.pl/ijp/Content/236241/NMPol_XIII%20%E2%80%93%20ostateczny%20pdf.pdf#page=186)
 
 ![Dwie miejscowości o tej samej nazwie](assets/ie2186.jpg)
 
@@ -81,6 +81,16 @@ U góry lewej kolumny widać kolejne wersje nazwy i jej objaśnienie. [6](http
 ### Cztery tygodnie zajazdu
 
 Według gminnej historii w XVI wieku do Bornów należało 39½ łanu, a do Doręgowskiego 14. W XVII wieku wśród zależnych od dworu znalazł się Michał Kumerow, wcześniej wolny chłop. Wraz z rodziną oddał się w poddaństwo Teodorowi Wollschlegerowi. Nie znamy przyczyn tej decyzji. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+Te same liczby daje rejestr poborowy z 1570 roku. Wieś nazywa się w nim Brethfelda i ma kościół. Piotr i Marek Bornowie zapłacili od 28 osiadłych łanów, Tomasz Born od 11½. Razem to 39½ łanu. Bartłomiej Doręgowski, w druku Dorągawski, płacił od 14. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262) [3](https://czarne.pl/solectwo-sierpowo.html)
+
+U Piotra i Marka Bornów zapisano też dwóch zagrodników, kowala i dwie osoby określone słowem „inquilina”, najpewniej komorników, czyli ludzi bez własnego domu. U Doręgowskiego był zagrodnik i młyn o jednym kole. Za łan płacono 20 groszy, za młyńskie koło 24. Cała wieś dała 37 florenów i 22 grosze. Rachunek się zgadza, jeśli liczyć 30 groszy na floren. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
+
+To najstarsza wiadomość o młynie w Sierpowie, jaką znamy. Rejestr nie mówi, gdzie stał. Nie wiemy więc, czy późniejszy młyn, Breitenfelder Mühle, powstał w tym samym miejscu. Piotr Born z rejestru to najpewniej ten sam, który sprowadził do wsi pastora Ludolffusa. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262) [3](https://czarne.pl/solectwo-sierpowo.html)
+
+![Sierpowo w rejestrze z 1570 roku](assets/pobor70.webp)
+
+Wpis Brethfelda w wydaniu z 1911 r. Trzy działy, trzy osobne wpłaty. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
 
 W 1717 roku spór Jana Borna z Kleistem przerodził się w zajazd. Gminny opis mówi o pięćdziesięciu ludziach i czterech tygodniach trwania konfliktu. Oddzielne dzieje własności pomagają zrozumieć, dlaczego jeden akt sprzedaży nie wystarcza do ustalenia, komu w danym roku podlegała cała wieś. [3](https://czarne.pl/solectwo-sierpowo.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
@@ -623,6 +633,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1552** — Brzozowe Błota dla Melchiora Borna. [7](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
+**1570** — Rejestr poborowy wymienia Bornów, Doręgowskiego i młyn. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
+
 **1668** — Datowanie zachowanego kościoła według NID. [21](https://zabytek.pl/pl/obiekty/sierpowo-kosciol-fil-pw-sw-judy-tadeusza)
 
 **1717** — Zajazd na siedzibę Borna. [3](https://czarne.pl/solectwo-sierpowo.html)
@@ -776,6 +788,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Melchior Born** — Nadanie z 1552 roku
 
+**Piotr, Marek i Tomasz Bornowie** — Płatnicy podatku w 1570 roku
+
+**Bartłomiej Doręgowski** — Czternaście łanów i młyn w 1570 roku
+
 **Michał Kumerow** — Poddaństwo rodziny
 
 **Bornowie i Grabowscy** — Dwa działy majątku
@@ -899,6 +915,8 @@ Po południowej stronie drogi, blisko wschodniego końca wsi, stoi kościół. P
 ## Breitenfelde im Kreis Schlochau
 
 Das heutige Sierpowo gehört zur Gemeinde Czarne. Ludolf Hake verlieh Jacob Bernkows und seinen Erben 71 Hufen zu kulmischem Recht. Panske datiert die Handfeste auf 1350. Die Nennung Winrichs von Kniprode als Hochmeister wirft jedoch Fragen auf, da er erst 1352 gewählt wurde. Für 1350 spricht, dass die Erneuerung von 1381 dieses Jahr ausdrücklich nennt. [66](https://www.deutsche-biographie.de/118633791.html) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Nach Beschwerden der Bauern ergab die Nachmessung 49½ zinspflichtige Hufen. 1381 wurde der Kornzins in eine Geldzahlung umgewandelt. Der Getreidetransport entfiel. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=60)
+
+Im Steuerregister von 1570 heißt der Ort Brethfelda. Petrus, Marcus und Thomas Borna zahlten zusammen für 39½ besetzte Hufen, Bartholomaeus Dorągawski für 14 Hufen und ein Mühlrad. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
 
 Im Katasterindex von 1772/73 findet man den Ort unter Breitenfeld, zum Teil mit den Zusätzen Gotzendorff und Borne. 1885 lebten in der Landgemeinde 244 Menschen, im Gutsbezirk 276. Für die Familienforschung sind das Standesamt Krummensee sowie zwei Gemeindeseelenlisten und ein Ortsplan im Bestand Ost-Dok 3 von Interesse. [9](https://www.odessa3.org/collections/land/wprussia/) [10](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [57](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=304) [43](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
@@ -1263,6 +1281,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
    Wpisy z miejscowością Breitenfelde w powiecie człuchowskim. Na skanach sprawdzono 16 z 61, w tym wszystkie o śmierci. Baza na licencji CC0, doi 10.5281/zenodo.18330751. Ostatni wpis Gustava Wollermanna: https://des.genealogy.net/search/show/7702878 — Odczyt ze skanu · XII 2026
+
+117. [I. T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262) · PL  
+   Źródła dziejowe, t. XXIII, Warszawa 1911, s. 242, strona 262 pliku. Rejestr poborowy województwa pomorskiego z 1570 r., tekst łaciński. Hasło Brethfelda. Przypis wydawcy jest na skanie nieczytelny, ale słownik nazw miejscowych (źródło 6) odnosi ten zapis do Sierpowa w gminie Czarne. Jagiellońska Biblioteka Cyfrowa. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
