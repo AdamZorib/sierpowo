@@ -200,6 +200,8 @@ W czerwcu 1841 roku w Breitenfelde trwał wykup powinności wobec dworu. Prowa
 
 Siedem lat później ten sam komisarz prowadził w Breitenfelde następną sprawę, podział pastwisk. Rejencja ogłosiła to 3 maja 1848 roku. Nie wiedziała jeszcze na pewno, komu przysługują prawa, dlatego pominięci mogli się zgłosić do 1 lipca. Wyniku podziału nie znamy. [146](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n409/mode/1up)
 
+Rok wcześniej w Breitenfelde palił się dom Johanna Marunde. Wykaz pożarów z 1847 roku przyznaje mu 200 talarów odszkodowania za jeden budynek mieszkalny. Stodoły ani obory nie wymienia. Dokładnej daty i przyczyny też nie podaje. [152](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n290/mode/1up)
+
 ### Właściciel z erraty
 
 Goldbeck opisał Breitenfelde jako szlachecką wieś z folwarkiem, młynem i luterańskim kościołem nad Gwdą. Należała do dóbr Blumfelde, razem z Zamartem i Klein Jentznick. Tutejsza parafia miała trzy filie: Crummensee, Wusters i Gotzkau, czyli Krzemieniewo, Ostrzę i Gockowo. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
@@ -770,6 +772,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 X 1845** — Termin licytacji Eggebrechtsmühle po młynarzu Johannie Steffenie. [136](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up)
 
 **IX 1846** — Moses Steinert chce przebudować śluzę w Eggebrechtsmühle. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
+
+**1847** — Pożar domu Johanna Marunde. [152](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n290/mode/1up)
 
 **1848** — Leksykon Huhna: 266 mieszkańców razem z młynem i folwarkiem. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up)
 
@@ -1548,6 +1552,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 151. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
    Arkusz GUS, stan na 31 III 2011 r. Sierpowo, symbol 0742658: 202 osób, w tym 104 mężczyzn i 98 kobiet. — Odczyt danych · XII 2026
+
+152. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, nr 14](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n290/mode/1up) · DE  
+   S. 73, wykaz pożarów z 1847 roku w rejencji kwidzyńskiej, dla których przyznano odszkodowania: „Johann Marunde, Breitenfelde”, 200 talarów, jeden dom. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
