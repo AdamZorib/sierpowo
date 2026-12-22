@@ -178,7 +178,7 @@ W czerwcu 1841 roku w Breitenfelde trwał wykup powinności wobec dworu. Prowa
 
 Około 1800 roku na południowy wschód od zabudowy wiejskiej powstał folwark. Drogą od dworu dochodziło się do alei bukowej. Po jednej stronie były lipy tworzące altanę, po drugiej prostokątna polana. Na sad i warzywnik przeznaczono południową część ogrodu. Późniejszy dwór z przełomu XIX i XX wieku został w ostatnich latach rozebrany i zastąpiony współczesnym domem. Z gminnego opracowania znamy jeszcze układ parku. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
-W księgach adresowych i wykazach właścicieli pojawiają się kolejno nazwiska Böse, Pauly i Steffen. Przed nimi był jeszcze ktoś. W szkolnym wykazie z 1887 roku jako właściciel dóbr rycerskich figuruje von Benda. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) Bösego znajdziemy w 1894 roku, przy majątku liczącym 1116 hektarów. W 1906 roku odnotowano Wilhelma Bösego, w 1909 Oskara Pauly’ego, a w 1922 Christopha Steffena. Również w tych zestawieniach zmienia się wielkość majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+W księgach adresowych i wykazach właścicieli pojawiają się kolejno nazwiska Böse, Pauly i Steffen. Przed nimi był jeszcze ktoś. W szkolnym wykazie z 1887 roku jako właściciel dóbr rycerskich figuruje von Benda. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) Podaje go też książka adresowa z 1885 roku. [119](https://archive.org/details/17524144128888bsb-11654085) Bösego znajdziemy w 1894 roku, przy majątku liczącym 1116 hektarów. W 1906 roku odnotowano Wilhelma Bösego, w 1909 Oskara Pauly’ego, a w 1922 Christopha Steffena. Również w tych zestawieniach zmienia się wielkość majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 ![Aleje, klomb i warzywnik](assets/plan32.jpg)
 
@@ -197,6 +197,8 @@ Numery 25–27. Przy wsi i dobrach widać oddzielne zapisy powierzchni. Dalej f
 Nagłówki i trzy wiersze z prawej strony. Wiersz 26 dodaje 22 osoby, a wiersz 27 kolejnych 19. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
 Suma trzech pozycji wynosi 462. W popularnym opisie gminy liczbę 413 podano jako ogół mieszkańców i wymieniono 106 budynków. Warto przy tym rachunku wrócić do rozkładówki, zwłaszcza że młyn miał własne dwa domy mieszkalne, a folwark jeden. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [3](https://czarne.pl/solectwo-sierpowo.html)
+
+Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, w tym jeden dom, i jedenastu mieszkańców. Z nimi byłoby 473. Eggebrechtsmühle zapisano osobno, pod numerem 59, jako dobra na prawie chełmińskim. Na 1503 morgach stało piętnaście budynków, w tym dwa domy. Mieszkało tam dziewiętnaście osób, osiemnaścioro ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Vangerow, już w powiecie szczecineckim. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
 ### Breitenfelder Mühle
 
@@ -268,6 +270,8 @@ Początkowo szkoła mieściła się w starej chacie. Gmina datuje jej początki
 
 Nowy budynek opisano w gazecie w czerwcu 1894 roku. Był przestronny, miał dwie klasy i działał od roku. Dlatego wybudowanie Landeck I, odległe o niecałe dwa kilometry, postanowiono przenieść z okręgu szkolnego Remmen do sierpowskiego. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4/mode/1up)
 
+W 1911 roku gdański almanach umieścił Breitenfelde wśród szkół z dwiema siłami nauczycielskimi. Szkoła w Remmen miała jedną. [118](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
+
 1 maja 1927 roku szkoła miała trzy klasy i 72 dzieci, 35 chłopców i 37 dziewcząt. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 ![Szkoła od roku w nowym budynku](assets/szkola94.jpg)
@@ -289,6 +293,8 @@ W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Brei
 Krótka notatka w rubryce o zmianach własności. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
 
 Jak wyglądał ten majątek pod zarządem Bösego? W książce adresowej z 1903 roku ma nadal 1116 hektarów, z czego 966 zajmowały pola i ogrody. W stajniach, oborach i owczarni naliczono 43 konie, 182 sztuki bydła, 138 świń i 926 owiec. Eggebrechtsmühle, z młynem wodnym i tartakiem, było osobnym dobrem o powierzchni 384 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks)
+
+Trzy lata później ogólnoniemiecka książka adresowa nadal wymienia w Breitenfelde Wilhelma Bösego. W Eggebrechtsmühle gospodarował wtedy Theodor Raddatz. [120](https://archive.org/details/Posen)
 
 W czerwcu 1907 roku majątek znów zmienił właściciela. „Thorner Zeitung” podała, że za 550 tysięcy marek kupił go Pauly ze Schildbergu. Powierzchnię oceniono na około 3500 mórg. Sprzedającego nie wymieniono. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599350/page/n1/mode/1up)
 
@@ -316,7 +322,7 @@ Przy Breitenfelder Mühle stała elektrownia, która zasilała majątki i wsie 
 
 Fragment planu z 1907 r. Czarny kwadrat to elektrownia, gruba linia to przewody wysokiego napięcia, czarne koło to transformator. [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
-Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. Miasto Hammerstein, dzisiejsze Czarne, zobowiązało się brać od niej prąd przez dwadzieścia lat. Elektrownia przejęła siłę wody starego młyna. Inżynier Adolf Ludin opisał ją w 1913 roku. Dawny jaz piętrzył wodę o 0,9 metra. Nowy stopień zbudowano kilometr niżej i miał 2,6 metra spadu. Z właścicielami łąk toczyły się długie i kosztowne spory. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
+Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. Miasto Hammerstein, dzisiejsze Czarne, zobowiązało się brać od niej prąd przez dwadzieścia lat. Elektrownia przejęła siłę wody starego młyna. Młyn był spalony. Autor pracy o spółdzielniach pisze o nim „in einer abgebrannten Mühle an der Küddow”. Kiedy wybuchł pożar, nie podaje. Inżynier Adolf Ludin opisał ją w 1913 roku. Dawny jaz piętrzył wodę o 0,9 metra. Nowy stopień zbudowano kilometr niżej i miał 2,6 metra spadu. Z właścicielami łąk toczyły się długie i kosztowne spory. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
 
 Elektrownia ruszyła 1 stycznia 1904 roku. W marcu 1908 roku nosiła już nazwę Lottin, od dzisiejszego Lotynia, i była spółdzielnią. W inwestycję włożono 690 tysięcy marek. Statystyka wymienia Breitenfelde wśród miejscowości, które dostawały stąd prąd. Nie wiemy, czy chodziło o wieś, dwór, czy sam młyn. Na planie z 1907 roku linia omija wieś od zachodu i północy, a przy zabudowaniach Breitenfelde nie ma transformatora. Według Ludina ten układ sieci pokazuje stan z 1 lipca 1906 roku. [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up) [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
@@ -679,6 +685,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 I 1904** — Rusza elektrownia przy sierpowskim młynie. [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up)
 
+**1906** — Wilhelm Böse w Breitenfelde, Theodor Raddatz w Eggebrechtsmühle. [120](https://archive.org/details/Posen)
+
 **1 XII 1910** — Spis wymienia dwie jednostki o łącznej ludności 395 osób. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **17 X 1915** — Postrzelenie rosyjskiego jeńca w parku majątku. Ranny umiera następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
@@ -789,6 +797,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Melchior Born** — Nadanie z 1552 roku
 
 **Piotr, Marek i Tomasz Bornowie** — Płatnicy podatku w 1570 roku
+
+**Theodor Raddatz** — Eggebrechtsmühle · 1906
 
 **Bartłomiej Doręgowski** — Czternaście łanów i młyn w 1570 roku
 
@@ -1025,7 +1035,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wikimedia Commons, seria Okonecczyzna. 8 marca 2016, CC BY-SA 4.0. Zmniejszono i zapisano jako WebP. — Karta fotografii · XII 2026
 
 31. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) · DE  
-   Gdańsk 1868, powiat Schlochau, s. 126–127, nr 25–27. Obrazy 208–209. — Odczyt obu stron · XII 2026
+   Gdańsk 1868, powiat Schlochau, s. 126–127, nr 25–27, s. 128–129, nr 59 (Eggebrechtsmühle), s. 142–143, nr 260 (Remmen). Obrazy 208–209. — Odczyt obu stron · XII 2026
 
 32. [Deutscher Reichsanzeiger, nr 57, 6 III 1880](https://digi.bib.uni-mannheim.de/reichsanzeiger/ocr/film/tesseract-4.0.0-20181201/038-7957/0544.hocr) · DE  
    S. 1. Sąd w Hammerstein, Breitenfelder Mühle i Breitenfelder Remmen. Tekst maszynowy Biblioteki Uniwersytetu w Mannheim. — OCR gazety · XII 2026
@@ -1284,6 +1294,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 117. [I. T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262) · PL  
    Źródła dziejowe, t. XXIII, Warszawa 1911, s. 242, strona 262 pliku. Rejestr poborowy województwa pomorskiego z 1570 r., tekst łaciński. Hasło Brethfelda. Przypis wydawcy jest na skanie nieczytelny, ale słownik nazw miejscowych (źródło 6) odnosi ten zapis do Sierpowa w gminie Czarne. Jagiellońska Biblioteka Cyfrowa. — Odczyt ze skanu · XII 2026
+
+118. [P. Gehrke, Danziger Schulalmanach für Westpreussen, 1911](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) · DE  
+   Rocznik VII, s. 91, obraz 89. Powiat Schlochau, szkoły według liczby nauczycieli, bez nazwisk. Breitenfelde w grupie szkół z dwiema siłami nauczycielskimi, Remmen z jedną. Pomorska Biblioteka Cyfrowa. — Sprawdzono na obrazie strony · XII 2026
+
+119. [C. Leuchs, Adressbuch aller Länder der Erde, t. 11: Westpreussen, 1885](https://archive.org/details/17524144128888bsb-11654085) · DE  
+   S. 121 (obraz 187), właściciele dóbr w powiecie Schlochau. „Breitenfelde (Hammerstein): v. Benda”. — Sprawdzono na obrazie strony · XII 2026
+
+120. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
+   Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 614 (obraz 699), wykaz rolników: „Breitenfelde b. Hammerstein. (R.) Wilhelm Böse” i „Eggebrechtsmühle b. Landeck. Theodor Raddatz”. — Sprawdzono na obrazie strony · XII 2026
 
 ## O opracowaniu
 
