@@ -132,6 +132,8 @@ Konstrukcja ściany na zdjęciu MOs810. Wikimedia Commons, CC BY-SA 4.0. [29](ht
 
 Jacob Hoffmann jest wymieniony w 1682 roku, Michael Zabel w 1714. Pośród następnych duchownych znajdziemy Jacoba Grützmachera oraz dwóch Hollatzów, Johanna Friedricha i Johanna Samuela. Po Johannie Jacobie Masuchu w 1805 roku posługę rozpoczął Christian Gottlieb Frank. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
+24 czerwca 1735 roku do gimnazjum w Neustettin, dzisiejszym Szczecinku, zapisano Michaela Christopha Grützmachera „aus Breitenfelde”. Wydawca szkolnej metryki uznał go za syna tutejszego pastora Jacoba, który objął parafię w 1727 roku. Ojciec zmarł 15 maja 1736 roku na udar, podczas pogrzebu innego duchownego. Czy chłopiec urodził się w Sierpowie i co się z nim później stało, nie wiemy. [121](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up)
+
 Siedzibą parafii było Sierpowo, a kościoły filialne miały Krzemieniewo, Ostrza i Gockowo. Frank obsługiwał też Lędyczek. Zmarł 12 stycznia 1827 roku. Sześć dni później połączono Lędyczek, Sierpowo, Krzemieniewo i Ostrzę. Gockowo trafiło do parafii w Olszanowie. Dlaczego pastor nie został na miejscu? Plebania w Sierpowie popadła w ruinę, a ówczesny właściciel dóbr, który był patronem kościoła, odmówił pieniędzy na odbudowę. W Lędyczku plebanię nabyto za pieniądze ze sprzedaży ziemi plebańskiej w Sierpowie. Nowy pastor Gustav Adolph Henkel sprawował urząd do 1866 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 W 1871 roku do kościoła w Sierpowie przypisano ewangelików z Domisławia, Bockriege i Eggebrechtsmühle. Dekret znamy na razie tylko ze skorowidza dziennika urzędowego. [95](https://archive.org/details/pbc.gda.pl.Register_76513/page/n9/mode/1up)
@@ -645,6 +647,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1717** — Zajazd na siedzibę Borna. [3](https://czarne.pl/solectwo-sierpowo.html)
 
+**24 VI 1735** — Michael Christoph Grützmacher w gimnazjum w Szczecinku. [121](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up)
+
 **1772/73** — Nazwiska w pruskim katastrze. [9](https://www.odessa3.org/collections/land/wprussia/)
 
 **1778** — Dział B przechodzi do Grabowskiego. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
@@ -827,6 +831,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Benedykt Otton** — Ratowanie dokumentów
 
 **Michael Zabel** — Duchowny wymieniony w 1714 r.
+
+**Michael Christoph Grützmacher** — Uczeń gimnazjum w Szczecinku od 1735 roku
 
 **Jacob Grützmacher** — Dzieje parafii
 
@@ -1303,6 +1309,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen) · DE  
    Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 614 (obraz 699), wykaz rolników: „Breitenfelde b. Hammerstein. (R.) Wilhelm Böse” i „Eggebrechtsmühle b. Landeck. Theodor Raddatz”. — Sprawdzono na obrazie strony · XII 2026
+
+121. [Jahresbericht des Königlichen Fürstin-Hedwig-Gymnasiums zu Neustettin, 1897/98](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up) · DE  
+   Metryka uczniów z objaśnieniami, s. 40, nr 88. Michael Christoph Grützmacher aus Breitenfelde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
