@@ -32,7 +32,9 @@ Pół wieku później nie miał kto płacić. W 1433 roku kraj niszczyli husyci
 
 Pustki wracają w zapisie z 1504 roku. Król Aleksander był wtedy w Malborku i 16 czerwca wystawił przywilej dla szlachcica Zygmunta Chwałkowskiego. Za służbę dał mu na zawsze jedenaście opuszczonych łanów „w naszej wsi *Breythenfelth*”. Dostał je z kmieciami i zagrodnikami, tymi, którzy już tam siedzieli, i tymi, których dopiero osadzi. Mógł ziemię sprzedać albo zamienić. W zamian miał stawać na wyprawy wojenne jak inna szlachta w Prusach. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html)
 
-Tego samego dnia Chwałkowski otrzymał też osiem wolnych łanów w Debrznie. Co się stało z jego działem w Sierpowie, nie wiemy. W 1570 roku ziemię mieli tu już Bornowie i Doręgowski. Chwałkowskiego wśród nich nie ma. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html) [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
+Tego samego dnia Chwałkowski otrzymał też osiem wolnych łanów w Debrznie, na podobnych warunkach. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html) W 1554 roku przywilej na łany w Debrznie pokazała Zygmuntowi Augustowi Barbara, mieszczka z Tucholi, wdowa po Jakubie Vostku. Król go potwierdził. Jak dokument do niej trafił, wpis nie mówi. O Sierpowie też nie wspomina. [153](http://agadd2.home.net.pl/metrykalia/MK/0086/PL_1_4_1-086_0234.html)
+
+Kto przejął jedenaście łanów w Sierpowie, nie wiemy. W 1570 roku ziemię mieli tu Bornowie i Doręgowski. Żadna z ich części nie liczyła jedenastu łanów. Najbliżej był Tomasz Born, który miał jedenaście i pół. To może być przypadek, bo żaden znany nam zapis nie łączy go z Chwałkowskim. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
 
 ![Jedenaście łanów w 1504 roku](assets/mk1504.webp)
 
@@ -1555,6 +1557,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 152. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1848, nr 14](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n290/mode/1up) · DE  
    S. 73, wykaz pożarów z 1847 roku w rejencji kwidzyńskiej, dla których przyznano odszkodowania: „Johann Marunde, Breitenfelde”, 200 talarów, jeden dom. — Odczyt ze skanu · XII 2026
+
+153. [Metryka Koronna, księga MK 86, k. 118–119v](http://agadd2.home.net.pl/metrykalia/MK/0086/PL_1_4_1-086_0234.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Potwierdzenie przywileju na osiem łanów w Debrznie dla Barbary, wdowy po Jakubie Vostku, mieszczki z Tucholi. Lublin, 3 kwietnia 1554 r. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 5, poz. 6583. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
