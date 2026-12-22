@@ -122,6 +122,8 @@ Ignacego znajdziemy też na pruskiej liście właścicieli z 1775 roku. Hrabia 
 
 W indeksie katastru Prus Zachodnich pod hasłem *Breitenfeld*, bez końcowego „e”, znajdują się dwie serie wpisów. Obie mają oznaczenie Hammerstein, Schlochau, 18113044. W pierwszej serii, 6041, strona 28, rejestr 3, jest 21 pozycji przy nazwie Gotzendorff i 10 przy Borne. W drugiej, 6039, strona 113, rejestr 3, trzydzieści jeden pozycji biegnie pod wspólną nazwą. Nie sumujemy ich jako sześćdziesięciu dwóch rodzin. [9](https://www.odessa3.org/collections/land/wprussia/) [10](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [13](https://www.odessa3.org/collections/land/wprussia/link/kk-h.txt) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [78](https://www.odessa3.org/collections/land/wprussia/link/kk-x.txt)
 
+Dopiski przy nazwiskach wyjaśnia praca Georga Dabinnusa. Według niej wieś miała w 1772 roku dwóch właścicieli. Hrabia Ignacy Götzendorff-Grabowski trzymał 18 włók, a Moritz Lorenz von Born, dawny polski rotmistrz, trzy. Z odpisów katastru autor policzył też wszystkich mieszkańców obu części. Było ich 129. [186](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
 W obu seriach można szukać nazwisk Bartz, Berend, Ditmer, Griemacher, Hoppa i Hutt. Przy rodzinie Hutt porównaj wpisy Hans i Hans Jacob. Przy Martinie Korthalsie zajrzyj do pliku K, część druga. Zwróć też uwagę na zapisy Krull, Kroll i Krus. Podobieństwo brzmienia nie wystarcza do połączenia osób. [10](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt) [11](https://www.odessa3.org/collections/land/wprussia/link/kk-c.txt) [12](https://www.odessa3.org/collections/land/wprussia/link/kk-g.txt) [13](https://www.odessa3.org/collections/land/wprussia/link/kk-h.txt) [14](https://www.odessa3.org/collections/land/wprussia/link/kk-k2.txt)
 
 Zachowaliśmy pisownię indeksu w przykładach Gotfrid Meier, Peter Roeglien, Jerge Stark, Franc. Sztark, Fridrich Szulc, Gotlieb Tym, Gerge Wachtman i Ertman Zart. Pozycje Christian i Jerge Schulz wyróżniają wykaz 6039, a Jerge Berent i Christian Broh wykaz 6041. Do ustalenia pokrewieństwa potrzebne byłyby inne akta. [15](https://www.odessa3.org/collections/land/wprussia/link/kk-m.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [18](https://www.odessa3.org/collections/land/wprussia/link/kk-s2.txt) [19](https://www.odessa3.org/collections/land/wprussia/link/kk-t.txt) [20](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [10](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt)
@@ -993,6 +995,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
+| 1772 | 129 | Obie części wsi. Policzone z odpisów katastru. [186](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) |
 | 1821 | 159 | Rok wydania. Majątek główny 141, folwark 13, młyn 5. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) Atlas podaje tę sumę pod rokiem 1818. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
 | 1848 | 266 | Rok wydania leksykonu Huhna. Majątek 227, folwark 32, młyn 7. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up) |
 | 1858 | 301 | Rok wydania książki adresowej. Dobra i wieś z folwarkiem, bez młyna. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
@@ -1732,6 +1735,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 185. [Wilhelm Ludwig Viktor Henckel von Donnersmarck, Erinnerungen aus meinem Leben, 1846](https://www.digitale-sammlungen.de/de/view/bsb11414840?page=85) · DE  
    S. 71, marsz w styczniu 1809 r.: „über Hammerstein nach Vorwerk Breitenfelde”. — Odczyt ze skanu · XII 2026
+
+186. [Georg Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
+   S. 128, poz. 473: „Breitenfelde”, hrabia Götzendorff-Grabowski 18 włók, M. L. v. Born 3 włóki, razem 129 mieszkańców. S. 22 i 24: właściciele. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
