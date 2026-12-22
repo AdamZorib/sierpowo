@@ -220,6 +220,8 @@ Dziesięć lat wcześniej był tu inny właściciel. Wiosną lub na początku la
 
 Kim był Berndt? Wykaz dóbr rycerskich Prus, wydany w 1857 roku, nazywa go radcą sądu powiatowego. Nazwiska zebrano według stanu z początku 1856 roku, a dla dużej części dóbr uzupełniono późniejsze zmiany. Wien nie był więc właścicielem Breitenfelde już najpóźniej w 1857 roku. Przy Eggebrechtsmühle, w grupie dóbr na prawie chełmińskim, stoi pan Eggebrecht. Imienia Berndta ani daty kupna nie podano. [154](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
+Znamy też właściciela z wcześniejszych lat. We wrześniu 1833 roku rejencja w Kwidzynie publicznie podziękowała panu Güterbockowi, właścicielowi dóbr Breitenfelde w powiecie człuchowskim. Podarował kościołowi 20 mórg ziemi i obrus na ołtarz. Dzieciom szkolnym kupił książki, a na przelanie dzwonu dał znaczną sumę. Kazał też zbudować dobry budynek szkoły. Imienia dziennik nie podaje. Kiedy Güterbock kupił dobra i kiedy przejął je po nim Wien, nie wiemy. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
+
 Później dobra miał baron Wilhelm von Ledebur. Podaje go almanach rodów baronowskich na 1871 rok. Urodził się 17 września 1807 roku i był emerytowanym radcą rejencyjnym. W 1841 roku ożenił się z Hermine von Kleist. Almanach wymienia siedmioro ich dzieci, urodzonych w latach 1842–1852. Kiedy kupił Sierpowo, nie podaje. W 1858 roku właścicielem był jeszcze Berndt. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
 
 ![Breitenfelde ma nowego właściciela](assets/gold284.webp)
@@ -772,6 +774,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1827** — Połączenie parafii z Lędyczkiem. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 **6 IV 1829** — Dekret parafialny dla kościoła filialnego w Breitenfelde. [137](https://archive.org/details/bub_gb_Z90AAAAAcAAJ/page/n44/mode/1up)
+
+**25 IX 1833** — Rejencja dziękuje Güterbockowi za ziemię dla kościoła i nową szkołę. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
 
 **VI 1841** — Trwa wykup powinności wobec dworu. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
 
@@ -1577,6 +1581,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 156. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
    Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 15 i 27, budowa i wyposażenie świetlicy w Sierpowie. — Odczyt ze skanu · XII 2026
+
+157. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1833](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up) · DE  
+   S. 236. Podziękowanie rejencji z 25 września 1833 r. dla właściciela dóbr Breitenfelde „im Schlochauer Kreise”, pana Güterbocka. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
