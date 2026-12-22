@@ -681,6 +681,8 @@ Do 28 lutego 2022 roku wyznaczono odbiór kanalizacji dla Kijna, Sokola i Sierp
 
 W grudniu 2021 roku gmina wystawiła na sprzedaż budynek świetlicy wiejskiej na działkach 14 i 15. Miał 158,55 metra kwadratowego powierzchni użytkowej. W styczniu 2025 roku ogłoszono już dziewiąty przetarg. Jego wyniku nie znamy. Nie wiadomo też, czy to ta sama świetlica, do której zapraszano dzieci w 1999 i 2001 roku. [90](https://bip.czarne.pl/dokumenty/6284) [91](https://bip.czarne.pl/dokumenty/8026)
 
+W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia części dachu. Później centrum kultury zbudowało i wyposażyło nową. Kosztowała 831 916,22 zł, z czego 484 475 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia ją wśród zrealizowanych projektów. Na sprzedaż trafił więc najpewniej starszy budynek. [155](https://bip.czarne.pl/dokumenty/2096) [156](https://bip.czarne.pl/dokumenty/2813)
+
 ### Dokąd jadą dzieci?
 
 W czerwcu 1987 roku mieszkańcy Sierpowa, Domisławia i Krzemieniewa zadeklarowali pomoc w rozbudowie szkoły w Krzemieniewie. Według stanu na 30 września 2024 roku dowożono do niej z Sierpowa siedmioro dzieci, a rok później sześcioro. Czworo innych jeździło wtedy z Sierpowa do szkoły w Czarnem. W ciągu 2025 roku liczba osób zameldowanych we wsi zmieniła się ze 166 do 156. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8) [63](https://bip.czarne.pl/pobierz/13669#page=14)
@@ -912,6 +914,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **2003** — Urodzinowa prośba rodziny Gerdy. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
 **31 III 2011** — Spis powszechny: 202 mieszkańców. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
+**przed II 2016** — Budowa nowej świetlicy w Sierpowie. [156](https://bip.czarne.pl/dokumenty/2813)
 
 **28 II 2022** — Termin odbioru kanalizacji w trzech wsiach. [88](https://bip.czarne.pl/pobierz/9964)
 
@@ -1567,6 +1571,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 154. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
    Berlin 1857, s. 53, powiat Schlochau, nr 2: „Breitenfelde. Hr. Berndt, Kreisgerichts-Rath.” S. 54: „Eggebrechts-Mühle. Hr. Eggebrecht.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
+
+155. [Strategia rozwoju społeczno-gospodarczego miasta i gminy Czarne na lata 2005–2015](https://bip.czarne.pl/dokumenty/2096) · PL  
+   Wrzesień 2005 r. Pkt 9.4, stan świetlic. — Tekst cyfrowy · XII 2026
+
+156. [Strategia Rozwoju Miasta i Gminy Czarne na lata 2016–2022](https://bip.czarne.pl/dokumenty/2813) · PL  
+   Załącznik do uchwały nr 0007.16.2016 Rady Miejskiej w Czarnem z 24 II 2016 r. S. 15 i 27, budowa i wyposażenie świetlicy w Sierpowie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
