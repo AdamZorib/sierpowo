@@ -218,6 +218,8 @@ Leksykon Huhna, w tomie z 1848 roku, rozdziela te same trzy miejsca. W majątku 
 
 Dziesięć lat wcześniej był tu inny właściciel. Wiosną lub na początku lata 1848 roku czterej właściciele dóbr z powiatu człuchowskiego ogłosili protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. Jeden z podpisów brzmi: „Carl Wien auf Breitenfelde”. [140](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
+Kim był Berndt? Wykaz dóbr rycerskich Prus, wydany w 1857 roku, nazywa go radcą sądu powiatowego. Nazwiska w wykazie pochodzą w większości z początku 1856 roku. Wien stracił więc Breitenfelde, zanim minęło osiem lat od protestu. Przy Eggebrechtsmühle, w grupie dóbr na prawie chełmińskim, stoi pan Eggebrecht. Imienia Berndta ani daty kupna nie podano. [154](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
+
 Później dobra miał baron Wilhelm von Ledebur. Podaje go almanach rodów baronowskich na 1871 rok. Urodził się 17 września 1807 roku i był emerytowanym radcą rejencyjnym. W 1841 roku ożenił się z Hermine von Kleist. Almanach wymienia siedmioro ich dzieci, urodzonych w latach 1842–1852. Kiedy kupił Sierpowo, nie podaje. W 1858 roku właścicielem był jeszcze Berndt. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
 
 ![Breitenfelde ma nowego właściciela](assets/gold284.webp)
@@ -786,6 +788,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 II 1850** — W Eggebrechtsmühle rodzi się pisarka Maria Albrecht. [108](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up)
 
 **1856** — Parcelacja części gruntów. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+**ok. 1856** — Breitenfelde należy do Berndta, radcy sądu powiatowego. [154](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg)
 
 **1858** — Książka adresowa: 301 mieszkańców, właściciel Berndt, dzierżawca Otto. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
@@ -1560,6 +1564,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 153. [Metryka Koronna, księga MK 86, k. 118–119v](http://agadd2.home.net.pl/metrykalia/MK/0086/PL_1_4_1-086_0234.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Potwierdzenie przywileju na osiem łanów w Debrznie dla Barbary, wdowy po Jakubie Vostku, mieszczki z Tucholi. Lublin, 3 kwietnia 1554 r. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 5, poz. 6583. — Odczyt ze skanu · XII 2026
+
+154. [Karl Friedrich Rauer, Hand-Matrikel der in sämmtlichen Kreisen des Preussischen Staats auf Kreis- und Landtagen vertretenen Rittergüter](https://iiif.onb.ac.at/images/ABO/Z22511040X/00000067/full/full/0/native.jpg) · DE  
+   Berlin 1857, s. 53, powiat Schlochau, nr 2: „Breitenfelde. Hr. Berndt, Kreisgerichts-Rath.” S. 54: „Eggebrechts-Mühle. Hr. Eggebrecht.” Stan z początku 1856 roku, częściowo uzupełniony później (przedmowa, s. V). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
