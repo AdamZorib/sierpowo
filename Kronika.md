@@ -687,9 +687,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1778** — Dział B przechodzi do Grabowskiego. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
-**1789** — Breitenfelde u Goldbecka: 29 dymów. Wieś kupuje radca wojenny von Fahrenheid. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
+**25 II 1785** — Potwierdzenie szlachectwa rodziny Girt, zwanej von Gerhard. Herbarz przypisuje jej Breitenfelde, ale nie podaje, w których latach. [131](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n272/mode/1up)
 
-**Bez daty** — Majątek należy do rodziny Girt, zwanej von Gerhard. Znamy ją z herbarza. [131](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n272/mode/1up)
+**1789** — Breitenfelde u Goldbecka: 29 dymów. Wieś kupuje radca wojenny von Fahrenheid. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
 **1821** — Breitenfelde w słowniku Mützella: 159 mieszkańców razem z młynem i folwarkiem. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up)
 
