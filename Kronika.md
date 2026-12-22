@@ -192,6 +192,8 @@ Rozporządzeniem królewskim z 26 lutego 1880 roku młyn i Breitenfelder Remme
 
 Eggebrechtsmühle też miało swój ruch. We wrześniu 1846 roku właściciel Moses Steinert chciał przebudować śluzę między młynem zbożowym a tartakiem i poszerzyć ją o dwie stopy. Landrat dał sąsiadom cztery tygodnie na sprzeciw. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
+W Eggebrechtsmühle urodziła się 14 lutego 1850 roku pisarka Maria Albrecht. Podpisywała się Maria Hellmuth. W 1913 roku mieszkała w Görlitz i miała w dorobku dziewięć tytułów, między innymi powieść „Arme Mädchen” z 1905 roku. Autor przewodnika po literaturze chwalił jej humor. Młyn nie należał jeszcze wtedy do Sierpowa. [108](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+
 ![Śluza Mosesa Steinerta](assets/sluza46.jpg)
 
 Sąsiedzi mieli cztery tygodnie na zgłoszenie sprzeciwu. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
@@ -274,6 +276,28 @@ Cena 550 tysięcy marek za około 3500 mórg. [92](https://archive.org/details/j
 
 Oskar Pauly był znany także w Gdańsku. W 1914 roku stanął na czele rady nadzorczej nowo założonego spółdzielczego Banku Rolników. Na początku bank miał jedenastu członków i 39 tysięcy marek kapitału. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_082_168631/page/n1/mode/1up)
 
+### Kogo szukał dwór
+
+W latach dziewięćdziesiątych XIX wieku majątek ogłaszał się w „Der Gesellige”, gazecie z Grudziądza. W sierpniu 1891 roku szukał gospodyni, która umie hodować cielęta i drób, gotować i piec. Płacił 180 marek. Inspektorowi w październiku 1892 roku proponował 360 marek. Pod koniec 1897 roku potrzebował rodzin robotniczych, żonatego stangreta i oborowego. Podobnych ogłoszeń jest więcej. Samo ich powtarzanie nie dowodzi, że ludzie stąd odchodzili. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_178_245747/page/n6/mode/1up) [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_245_246001/page/n6/mode/1up) [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_304_264845/page/n6/mode/1up)
+
+W sierpniu 1896 roku dwór szukał młocarni parowej z elewatorem do słomy. Chciał wymłócić zboże ustawione w stertach. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_194_257757/page/n9/mode/1up)
+
+![Dwór szuka młocarni](assets/mlocarnia96.webp)
+
+Ogłoszenie z 19 sierpnia 1896 r. Dom. to skrót od Dominium, majątek. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_194_257757/page/n9/mode/1up)
+
+### Prąd znad Gwdy
+
+Przy Breitenfelder Mühle stała elektrownia, która zasilała majątki i wsie po obu stronach Gwdy. Na planie z 1907 roku oznacza ją czarny kwadrat z podpisem „Centrale”, tuż pod nazwą młyna. Zakład nazywał się wtedy Überlandzentrale Vangerow-Breitenfelde. Miał dwie turbiny po 150 koni mechanicznych. Linie przesyłały prąd o napięciu 7650 woltów, a do odbiorców docierało 220. [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
+
+![Elektrownia przy sierpowskim młynie](assets/siec07.webp)
+
+Fragment planu z 1907 r. Czarny kwadrat to elektrownia, gruba linia to przewody wysokiego napięcia, czarne koło to transformator. [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
+
+Elektrownia ruszyła 1 stycznia 1904 roku. W marcu 1908 roku nosiła już nazwę Lottin, od dzisiejszego Lotynia, i była spółdzielnią. W inwestycję włożono 690 tysięcy marek. Statystyka wymienia Breitenfelde wśród miejscowości, które dostawały stąd prąd. Nie wiemy, czy chodziło o wieś, dwór, czy sam młyn. Na planie z 1907 roku linia omija wieś od zachodu i północy, a przy zabudowaniach Breitenfelde nie ma transformatora. [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
+
+W 1908 roku inżynier Kurt Krohne podał, że 137 kilometrów linii obsługuje 61 gospodarstw i pięć miejscowości. Woda dawała 200 kilowatów, para 120. Za kilowatogodzinę płacono średnio 12 fenigów, gdy prąd napędzał maszyny, i 27 fenigów, gdy służył do oświetlenia. Do elektrycznej orki mocy starczało tylko chwilami. [99](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n1004/mode/1up)
+
 ### Dwie jednostki w 1910 roku
 
 Spis z 1 grudnia 1910 roku daje 226 osób w gminie oraz 169 na obszarze dworskim. Zmieniły się także powierzchnie obu jednostek. W 1885 roku było to odpowiednio 666 i 1116 ha, a w 1910 roku 472,8 i 680,5 ha. Różnicy liczby ludności nie można wprost utożsamić z liczbą wyjazdów. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
@@ -314,11 +338,17 @@ W czasie pierwszej wojny światowej w majątku Breitenfelde w powiecie człuc
 
 Według gazety w niedzielę 17 października jeńcy śpiewali w parku. Uwagę pomocniczego strażnika, miejscowego robotnika, zwróciła na to żona innego robotnika. Mężczyzna był podpity. Odpowiedział, że zaraz „pośle im jednego”. Pierwszy raz strzelił w powietrze. Jeńcy się roześmiali, a dwaj podeszli bliżej. Za drugim razem trzymał rewolwer niżej i trafił jednego z nich. Pozostali przenieśli rannego. Trafił do obozu w Hammerstein, dzisiejszym Czarnem. Mimo operacji zmarł następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
+W „Der Gesellige” z tej samej niedzieli jest ogłoszenie Pauly’ego. Od zaraz szukał pługa motorowego albo parowego, żeby zaorać 400 mórg, czyli około stu hektarów. W listopadzie pani Pauly szukała dyplomowanej wychowawczyni, ewangeliczki, do dwojga dzieci w wieku od pięciu do siedmiu lat. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up) [105](https://archive.org/details/dlibra.bibliotekaelblaska.pl.277.17363070/page/n7/mode/1up)
+
 Sąd w Chojnicach uznał czyn za bardzo ciężki, niemal graniczący z zabójstwem, i skazał strażnika na rok więzienia. W relacji znamienne jest to, czyje dane zachowały się w druku. Wymieniono oskarżonego, zawód i miejsce zamieszkania. O zabitym napisano tylko, że był rosyjskim jeńcem. Jego nazwiska nadal brakuje. W ustaleniu tożsamości mogłaby pomóc księga zgonów obejmująca obóz w Czarnem z 18 października 1915 roku. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
 ![Sprawa z majątku Breitenfelde](assets/sad1915.jpg)
 
 „Ostdeutsche Presse”, 11 grudnia 1915 r. W relacji sądowej obok nazwy wsi podano Kreis Schlochau. To pozwala odróżnić ją od innych Breitenfelde. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+
+![Pług na czterysta mórg](assets/plug15.webp)
+
+Ogłoszenie z 17 października 1915 r. Tego dnia w parku śpiewali jeńcy. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up) [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
 Wojskowy obóz z tej wiadomości działał podczas pierwszej wojny światowej. Użycie późniejszej nazwy Stalag II B przeniosłoby historię o całe pokolenie. Gazeta mówi o parku majątku. Z zachowanego opisu zieleni nie sposób wskazać konkretnej alei, przy której wydarzyła się tragedia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
@@ -338,13 +368,19 @@ S. 18, nr 10. W 47 domach żyło 70 gospodarstw domowych. 353 ewangelików i 1
 
 Fragment arkusza Hammerstein. Na końcu kroniki można przejść od znaku do znaku. [65](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
-### Trzy telefony w książce z 1942 roku
+### Cztery telefony w książce z 1942 roku
 
-Abonentów z Breitenfelde wydrukowano pod centralą Domslaff. Numer 22 miała Margarete Ziegenhagen, 23 Erwin Kropp mieszkający na wybudowaniu, a 36 Friedrich Panknin. Na piętnaście pozycji w całej liście trzy były więc z Sierpowa. [83](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
+W październiku 1914 roku telefon miał w Breitenfelde właściciel majątku Pauly. Był to numer 42 w centrali Hammerstein. [106](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up)
+
+W 1942 roku abonentów z Breitenfelde trzeba szukać pod dwiema centralami. Trzech wydrukowano pod Domslaff. Numer 22 miała Margarete Ziegenhagen, 23 Erwin Kropp mieszkający na wybudowaniu, a 36 Friedrich Panknin. Na piętnaście pozycji w tej liście trzy były więc z Sierpowa. Czwarty, rolnik Christoph Steffen, należał do centrali Hammerstein i miał numer 242. [83](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
 ## 1945–1972 · Od Breitenfelde do siedziby gromady
 
 W zestawieniu na 1 stycznia 1945 roku wieś figuruje jeszcze jako Breitenfelde w okręgu Krummensee, w powiecie Schlochau. Po wojnie miejscowość znalazła się w granicach Polski. Zmiana ludności, w tym przymusowe wyjazdy Niemców i przyjazd polskich osadników, pozostawiła w rodzinnych archiwach dwie różne perspektywy. Brakuje tu wciąż datowanych relacji z pierwszych tygodni w samej wsi. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html) [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+### Majątek w planie natarcia
+
+Radzieckie studium wojskowe z 1960 roku wymienia majątek Breitenfelde tylko w planie operacji z lutego 1945 roku. Gdy 19. Armia dojdzie do linii Elsenau, Ruthenberg i majątek Breitenfelde, do walki miał wejść 3. Gwardyjski Korpus Pancerny. To opis zamiaru. O zajęciu Breitenfelde studium nie mówi. Pod koniec 25 lutego linia armii przebiegała przez sąsiednie Krummensee, dzisiejsze Krzemieniewo. O mieszkańcach i zniszczeniach nie ma tam ani słowa. [109](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
 
 ### Dwie listy, jeden plan i urodziny Gerdy
 
@@ -498,7 +534,7 @@ W grudniu 2021 roku gmina wystawiła na sprzedaż budynek świetlicy wiejskiej 
 
 ### Dokąd jadą dzieci?
 
-W czerwcu 1987 roku mieszkańcy Sierpowa, Domisławia i Krzemieniewa zadeklarowali pomoc w rozbudowie szkoły w Krzemieniewie. Według stanu na 30 września 2024 roku dowożono do niej z Sierpowa siedmioro dzieci, a rok później sześcioro. W ciągu 2025 roku liczba osób zameldowanych we wsi zmieniła się ze 166 do 156. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8) [63](https://bip.czarne.pl/pobierz/13669#page=14)
+W czerwcu 1987 roku mieszkańcy Sierpowa, Domisławia i Krzemieniewa zadeklarowali pomoc w rozbudowie szkoły w Krzemieniewie. Według stanu na 30 września 2024 roku dowożono do niej z Sierpowa siedmioro dzieci, a rok później sześcioro. Czworo innych jeździło wtedy z Sierpowa do szkoły w Czarnem. W ciągu 2025 roku liczba osób zameldowanych we wsi zmieniła się ze 166 do 156. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8) [63](https://bip.czarne.pl/pobierz/13669#page=14)
 
 ![Zameldowani według miejscowości](assets/gmina14.jpg)
 
@@ -516,7 +552,7 @@ Uchwała nr 0007.20.2026. Termin likwidacji i organizacja dalszej nauki. [64](h
 
 ### Widok, który ma pozostać
 
-W miejscowym planie z 2025 roku określono dwa kierunki, z których ma pozostać niezakłócony widok na kościół. Jeden prowadzi z drogi powiatowej 2539, drugi z gminnej 232107. Na niebieskiej tabliczce sfotografowanej w 2016 roku dwie linie wystarczyły, żeby zapisać adres. [55](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=9) [30](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(13).JPG)
+1 sierpnia 2025 roku rada uchwaliła miejscowy plan dla obszaru farmy wiatrowej w gminie Czarne. Dla Sierpowa określono w nim dwa kierunki, z których ma pozostać niezakłócony widok na kościół. Jeden prowadzi z drogi powiatowej 2539, drugi z gminnej 232107. Na niebieskiej tabliczce sfotografowanej w 2016 roku dwie linie wystarczyły, żeby zapisać adres. [55](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=9) [30](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(13).JPG)
 
 ![Dwa widoki na wieżę](assets/in09.jpg)
 
@@ -556,6 +592,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **IX 1846** — Moses Steinert chce przebudować śluzę w Eggebrechtsmühle. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
+**14 II 1850** — W Eggebrechtsmühle rodzi się pisarka Maria Albrecht. [108](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up)
+
 **1856** — Parcelacja części gruntów. [3](https://czarne.pl/solectwo-sierpowo.html)
 
 **21 III 1871** — Pięćdziesięciolecie pracy Orthmanna. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
@@ -570,7 +608,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1889** — Von Benda sprzedaje dobra Bösemu. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
 
+**VIII 1891** — Dwór szuka gospodyni za 180 marek. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_178_245747/page/n6/mode/1up)
+
 **1893** — Nowy budynek szkolny. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+**1 I 1904** — Rusza elektrownia przy sierpowskim młynie. [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up)
 
 **1 XII 1910** — Spis wymienia dwie jednostki o łącznej ludności 395 osób. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -581,6 +623,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 VI 1925** — Spis ludności, którego wyniki przedstawiono później według granic z 1930 r. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **1927** — 72 dzieci w trzech klasach. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**1942** — Cztery telefony w dwóch centralach. [83](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
 **1945** — Ostatni rok niemieckiej administracji. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html)
 
@@ -803,7 +847,7 @@ Im Katasterindex von 1772/73 findet man den Ort unter Breitenfeld, zum Teil mit 
 
 Die evangelische Pfarrstelle wurde 1827 nach Landeck verlegt. 1887 unterrichtete Hermann Hinz in Breitenfelde hundert Schulkinder. Die Fachwerkkirche wurde am 21. September 1947 katholisch geweiht und gehört heute zur Pfarrei Krzemieniewo. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
-Der Lehrer und Kantor Samuel Orthmann wirkte seit 1824 in Breitenfelde und feierte am 21. März 1871 sein fünfzigjähriges Dienstjubiläum. 1889 verkaufte der Rittergutsbesitzer von Benda das Gut für 444 000 Mark an einen Herrn Böse. Das Reichstelefonbuch von 1942 nennt unter Domslaff drei Anschlüsse aus Breitenfelde, nämlich Ziegenhagen, Kropp und Panknin. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up) [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [83](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
+Der Lehrer und Kantor Samuel Orthmann wirkte seit 1824 in Breitenfelde und feierte am 21. März 1871 sein fünfzigjähriges Dienstjubiläum. 1889 verkaufte der Rittergutsbesitzer von Benda das Gut für 444 000 Mark an einen Herrn Böse. Das Reichstelefonbuch von 1942 nennt vier Anschlüsse aus Breitenfelde. Ziegenhagen, Kropp und Panknin stehen unter Domslaff, Christoph Steffen unter Hammerstein. [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up) An der Breitenfelder Mühle arbeitete seit 1904 ein Wasserkraftwerk, die Überlandzentrale Vangerow-Breitenfelde, später Lottin. [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up) [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [83](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up)
 
 Im alten Gästebuch des Kreises suchte eine Familie 2003 nach Geburtstagsgrüßen für die hier geborene Gerda Flehmer. Zwei polnische Reportagen von 1982 und 1992 erzählen von der Arbeit in der Obstplantage und vom späteren Niedergang des Betriebs. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4) [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
 
@@ -976,7 +1020,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Głos Pomorza, 11 III 1992, s. 5. Relacja o dzierżawie i stanie zabudowań. Nie jest orzeczeniem w opisywanym sporze. — Prasa regionalna · XII 2026
 
 55. [Rada Miejska w Czarnem, uchwała nr 0007.57.2025](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=9) · PL  
-   Plan miejscowy, s. 9 i 11. Ochrona widoku na kościół oraz wpis A-168. — Odczyt uchwały · XII 2026
+   Miejscowy plan dla obszaru farmy wiatrowej, 1 VIII 2025, s. 1, 9 i 11. Ochrona widoku na kościół oraz wpis A-168. — Odczyt uchwały · XII 2026
 
 56. [Archiwum Państwowe w Koszalinie, Oddział w Słupsku, USC Krzemieniewo](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/164121) · AKTA  
    Zespół 27/917/0. Rok 1939, dwie jednostki. — Opis zespołu · XII 2026
@@ -1100,6 +1144,45 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [Westpreussisches Güter-Adressbuch, Paul Niekammer, Stettin 1903](https://archive.org/details/WestPrussia-AddressBooks) · DE  
    S. 140–141, Breitenfelde i Eggebrechtsmühle. W zbiorze plik „Westpreussisches Gueter-Adressbuch- 1903”, strony pliku 176–177. — Odczyt ze skanu · XII 2026
+
+97. [Elektrotechnische Zeitschrift, z. 43, 24 X 1907](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) · DE  
+   E. W. Lehmann-Richter o prądzie w rolnictwie. S. 1028, plan linii, s. 1031 (obraz 1057), opis turbin. — Odczyt ze skanu · XII 2026
+
+98. [Elektrotechnische Zeitschrift, z. 11, 12 III 1908](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) · DE  
+   Statystyka elektrowni. S. 261, wiersz Lottin, s. 297 (obraz 320), Breitenfelde w spisie zasilanych miejscowości. — Odczyt ze skanu · XII 2026
+
+99. [Elektrotechnische Zeitschrift, z. 41, 1908, s. 980–981](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n1004/mode/1up) · DE  
+   Kurt Krohne o prądzie w rolnictwie. Dane elektrowni Lottin, dawniej Vangerow-Breitenfelde. — Odczyt ze skanu · XII 2026
+
+100. [Der Gesellige (Graudenzer Zeitung), 2 VIII 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_178_245747/page/n6/mode/1up) · DE  
+   Nr 178. Majątek Breitenfelde koło Hammerstein szuka gospodyni. — Odczyt ze skanu · XII 2026
+
+101. [Der Gesellige (Graudenzer Zeitung), 19 X 1892](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_245_246001/page/n6/mode/1up) · DE  
+   Nr 245. Majątek szuka inspektora. — Odczyt ze skanu · XII 2026
+
+102. [Der Gesellige (Graudenzer Zeitung), 19 VIII 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_194_257757/page/n9/mode/1up) · DE  
+   Nr 194, ogłoszenie 6353. Majątek szuka młocarni parowej. — Odczyt ze skanu · XII 2026
+
+103. [Der Gesellige (Graudenzer Zeitung), 29 XII 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_304_264845/page/n6/mode/1up) · DE  
+   Nr 304. Majątek szuka robotników, stangreta i oborowego. — Odczyt ze skanu · XII 2026
+
+104. [Der Gesellige (Graudenzer Zeitung), 17 X 1915](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up) · DE  
+   Nr 244, ogłoszenie 5611. Pauly szuka pługa motorowego lub parowego. — Odczyt ze skanu · XII 2026
+
+105. [Der Gesellige (Graudenzer Zeitung), 26 XI 1915](https://archive.org/details/dlibra.bibliotekaelblaska.pl.277.17363070/page/n7/mode/1up) · DE  
+   Nr 277, ogłoszenie 9169. Pani Pauly szuka wychowawczyni. — Odczyt ze skanu · XII 2026
+
+106. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, X 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) · DE  
+   Książka telefoniczna okręgów Bromberg, Danzig, Gumbinnen, Königsberg i Köslin, s. 87. Centrala Hammerstein. — Odczyt ze skanu · XII 2026
+
+107. [Reichs-Telefonbuch 1942, t. III, s. 1044](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up) · DE  
+   Abonenci centrali Hammerstein. — Odczyt ze skanu · XII 2026
+
+108. [Max Geißler, Führer durch die deutsche Literatur des zwanzigsten Jahrhunderts](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up) · DE  
+   Weimar 1913. Hasło Hellmuth, Maria. — Odczyt ze skanu · XII 2026
+
+109. [A. S. Zawjałow, T. J. Kaladin, Wostoczno-pomieranskaja nastupatielnaja opieracyja, Moskwa 1960](http://militera.lib.ru/h/zavialov_kalyadin/04.html) · RU  
+   Rozdział 4, s. 98 i 116. Radziecki opis operacji, po rosyjsku. Zapis „г. дв. Брайтенфельде”. — Odczyt tekstu cyfrowego · XII 2026
 
 ## O opracowaniu
 
