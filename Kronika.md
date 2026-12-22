@@ -707,7 +707,7 @@ W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia
 
 W czerwcu 1987 roku mieszkańcy Sierpowa, Domisławia i Krzemieniewa zadeklarowali pomoc w rozbudowie szkoły w Krzemieniewie. Według stanu na 30 września 2024 roku dowożono do niej z Sierpowa siedmioro dzieci, a rok później sześcioro. Czworo innych jeździło wtedy z Sierpowa do szkoły w Czarnem. W ciągu 2025 roku liczba osób zameldowanych we wsi zmieniła się ze 166 do 156. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8) [63](https://bip.czarne.pl/pobierz/13669#page=14)
 
-Spis powszechny z marca 2011 roku wykazał w Sierpowie 202 osoby: 104 mężczyzn i 98 kobiet. Spis liczy mieszkańców, a nie meldunki. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+Spis powszechny z marca 2011 roku wykazał w Sierpowie 202 osoby: 104 mężczyzn i 98 kobiet. Spis liczy mieszkańców, a nie meldunki. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) W 1988 roku spisano 199 osób, w 2002 roku 167, a w 2021 roku 187. [172](https://bdl.stat.gov.pl/bdl/start)
 
 ![Zameldowani według miejscowości](assets/gmina14.jpg)
 
@@ -981,6 +981,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1933 | 363 | Gmina Breitenfelde. [39](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1939 | 346 | Gmina Breitenfelde. [39](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1970 | 280 | Miejscowość według gminnego zarysu. [3](https://czarne.pl/solectwo-sierpowo.html) |
+| 1988 | 199 | Spis powszechny. W banku danych GUS pod rokiem 1998. [172](https://bdl.stat.gov.pl/bdl/start) |
+| 2002 | 167 | Spis powszechny. [172](https://bdl.stat.gov.pl/bdl/start) |
+| 2011 | 202 | Spis powszechny, stan na 31 marca. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) |
+| 2021 | 187 | Spis powszechny. [172](https://bdl.stat.gov.pl/bdl/start) |
 | 1 I 2025 | 166 | Zameldowani na pobyt stały i czasowy. [63](https://bip.czarne.pl/pobierz/13669#page=14) |
 | 31 XII 2025 | 156 | Zameldowani na pobyt stały i czasowy. [63](https://bip.czarne.pl/pobierz/13669#page=14) |
 
@@ -1662,6 +1666,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 171. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 30 XI 1964 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up) · PL  
    Poz. 70, s. 1. Uchwała nr XXVII/438 z 11 XI 1964 r. z wykazem gromad. — Odczyt ze skanu · XII 2026
+
+172. [Główny Urząd Statystyczny, Bank Danych Lokalnych, ludność miejscowości w spisach z 1988, 2002 i 2021 r.](https://bdl.stat.gov.pl/bdl/start) · PL  
+   Sierpowo, identyfikator 0742658: 199 osób w 1988 r., 167 w 2002 r. i 187 w 2021 r. Tematy P2883, P2867 i P4182. Bank podaje pierwszą liczbę pod rokiem 1998, ale temat nosi tytuł „Ludność wg faktycznego miejsca zamieszkania i płci (dane NSP - 1988)”. Odczytano przez interfejs programistyczny banku. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
