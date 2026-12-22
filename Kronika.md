@@ -128,6 +128,8 @@ Fotografia MOs810 z 8 marca 2016 roku, Wikimedia Commons, CC BY-SA 4.0. Na pods
 
 Narodowy Instytut Dziedzictwa datuje dzisiejszy budynek na 1668 rok. Tę datę podał także Agathon Harnoch. W inwentarzu zabytków z 1887 roku pojawia się 1768. Za starszą datą przemawia również gminny wykaz. Odróżniamy wiek ścian od dużo wcześniejszej historii parafii. [21](https://zabytek.pl/pl/obiekty/sierpowo-kosciol-fil-pw-sw-judy-tadeusza) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [23](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo-cmentarz-2.html)
 
+Konserwator, który w 1960 roku ogłosił wpis kościoła do rejestru, uznał go za budowlę ryglową z XVII wieku. To kolejny głos za starszą datą, choć ogłoszenie nie mówi, na czym go oparto. Orzeczenie nosi numer 273. Kościół należał wtedy do parafii w Uniechowie. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up)
+
 Raport gminy za 2018 rok wymienia remont sierpowskiego kościoła wśród prac przeprowadzonych lub rozpoczętych. Zakresu nie podaje. [87](https://bip.czarne.pl/pobierz/7072)
 
 ![Wpis do rejestru zabytków](assets/plan23.jpg)
@@ -571,6 +573,10 @@ Uchwała nr 45/54 z 5 października 1954 roku. Porównaj § 1 z punktem 20 uch
 
 Przed radą stawały sprawy przekraczające granice jednej wsi. Opublikowany w prasie projekt organizacji zespołu rolnego przewidywał współpracę między innymi agronoma, zootechnika i specjalisty od melioracji. Dla rolnika pole, stan rowu i pasza dla zwierząt spotykały się w jednym gospodarstwie. W urzędzie wiedzę o tych sprawach mieli połączyć ludzie różnych zawodów. [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
 
+W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać szkoły, ośrodki zdrowia i sklepy dla całej okolicy. Pod Czarnem wskazano Wyczechy i Domisław. Sierpowa na liście nie ma, chociaż to ono było siedzibą gromadzkiej rady. [143](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
+
+Śluby i narodziny zgłaszano w mieście. Według ogłoszenia z maja 1968 roku urząd stanu cywilnego w Czarnem obejmował miasto oraz gromady Sierpowo i Wyczechy. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
+
 W słupskim oddziale Archiwum Państwowego w Koszalinie pozostał po tym urzędzie zespół o nazwie *Prezydium Gromadzkiej Rady Narodowej w Sierpowie*. Sygnatura 27/769/0 obejmuje 115 jednostek z lat 1955–1972. Daty w katalogu dotyczą materiałów zachowanych w zespole. O utworzeniu gromady rozstrzyga wcześniejsza uchwała. W 1971 roku podjęto następną, łączącą gromady Sierpowo i Wyczechy w gromadę Czarne. [71](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 Jakich śladów szukać w aktach? Dla Domisławia i Sokola ważne byłyby wzmianki o drogach i budynkach szkolnych. Dla samego Sierpowa szczególnie cenne byłyby zapisy z 1966 roku, kiedy powstawał pomysł urządzenia sadu. Katalog zespołu pozwala podać adres poszukiwań. Nie zawiera cyfrowych kopii protokołów ani dowodu, że rada omawiała założenie sadu na konkretnym posiedzeniu. [71](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
@@ -814,6 +820,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1966** — Pomysł utworzenia dużego sadu. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
 **X 1966** — Wzorcowy regulamin zespołu rolnego dla gromady. [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
+
+**19 IV 1967** — Sierpowa nie ma wśród wsi wybranych do rozbudowy usług. [143](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
+
+**V 1968** — Gromada Sierpowo pod urzędem stanu cywilnego w Czarnem. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
 **1971–72** — Koniec gromady, następnie utworzenie gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -1468,6 +1478,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 141. [Gothaisches Genealogisches Taschenbuch der Freiherrlichen Häuser auf das Jahr 1871](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up) · DE  
    Gotha, rocznik 21, s. 389, hasło Ledebur: „Wilhelm, geb. 17. Sept. 1807, Herr zu Breitenfelde im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
+
+142. [Dziennik Urzędowy WRN w Koszalinie, nr 7 z 15 VII 1960 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up) · PL  
+   Poz. 22, ogłoszenie o wpisach do rejestru zabytków, pkt 31: kościół w Sierpowie, orzeczenie nr 273 z 26 III 1960 r. — Odczyt ze skanu · XII 2026
+
+143. [Dziennik Urzędowy WRN w Koszalinie, nr 6 z 1 VII 1967 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up) · PL  
+   Poz. 27, uchwała Prezydium WRN nr 65/965/67 z 19 IV 1967 r. o sieci osadniczej. Załącznik 1 z wykazem miejscowości na s. 2, załącznik 2 z wykazem urządzeń na s. 4–5. — Odczyt ze skanu · XII 2026
+
+144. [Dziennik Urzędowy WRN w Koszalinie, nr 5 z 31 V 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up) · PL  
+   Poz. 29, rejonowe urzędy stanu cywilnego w powiecie człuchowskim. Urząd w Czarnem dla miasta oraz gromad Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
