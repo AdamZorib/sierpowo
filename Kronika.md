@@ -1407,7 +1407,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Wiadomość z powiatu Flatow z 12 sierpnia: „Vorgestern brannte die Breitenfelder Wassermühle bei Hammerstein nieder”. — Odczyt ze skanu · XII 2026
 
 129. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 1](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up) · DE  
-   Hildburghausen 1848, s. 691. „Breitenfelde”, powiat Schlochau, majątek główny z kościołem parafialnym, 28 domów i 227 mieszkańców; folwark, 3 domy i 32 osoby; młyn, 7 osób. Na tej samej stronie dwie inne miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. — Odczyt ze skanu · XII 2026
+   Hildburghausen 1848, s. 691. „Breitenfelde”, powiat Schlochau, majątek główny z kościołem parafialnym, 28 domów i 227 mieszkańców; folwark, 3 domy i 32 osoby; młyn, 7 osób. Na tej samej stronie dwie inne miejscowości o tej nazwie. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. Egzemplarz pochodzi z taniego wydania z 1848 roku. Drugi tom ma datę 1845, więc tekst pierwszego jest najpewniej starszy. — Odczyt ze skanu · XII 2026
 
 130. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858 r.](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) · DE  
    S. 197. „Breitenfelde, Ritterg. u. Df. (nebst Vw.), 301 E., Besitzer Berndt, Pächter Otto”. Parafia ewangelicka na miejscu, katolicka Heinrichswalde, poczta Hammerstein. Młyn, właściciel Steffen. Egebrechtsmühle, 19 osób. — Odczyt ze skanu · XII 2026
