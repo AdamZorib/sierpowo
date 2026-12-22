@@ -30,6 +30,14 @@ Od tej pory zamiast ziarna przypadało po 16 skojców od włóki, a obowiązek 
 
 Pół wieku później nie miał kto płacić. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Kiedy w 1437 roku komisja zakonna objechała komturię człuchowską, w Breitenfelde wszystkie gospodarstwa stały puste. Pisze o tym historyk Karl Kasiske. Kiedy ludzie wrócili, nie wiemy. [138](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
+Pustki wracają w zapisie z 1504 roku. Król Aleksander był wtedy w Malborku i 16 czerwca wystawił przywilej dla szlachcica Zygmunta Chwałkowskiego. Za służbę dał mu na zawsze jedenaście opuszczonych łanów „w naszej wsi *Breythenfelth*”. Dostał je z kmieciami i zagrodnikami, tymi, którzy już tam siedzieli, i tymi, których dopiero osadzi. Mógł ziemię sprzedać albo zamienić. W zamian miał stawać na wyprawy wojenne jak inna szlachta w Prusach. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html)
+
+Tego samego dnia Chwałkowski otrzymał też osiem wolnych łanów w Debrznie. Co się stało z jego działem w Sierpowie, nie wiemy. W 1570 roku ziemię mieli tu już Bornowie i Doręgowski. Chwałkowskiego wśród nich nie ma. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html) [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
+
+![Jedenaście łanów w 1504 roku](assets/mk1504.webp)
+
+Nad dokumentem pisarz zapisał: „Sigismundo Chwalkowski undecim mansi deserti in villa Breytenfelth”. Metryka Koronna, księga 21, k. 2. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html)
+
 ### Skąd dwie daty założenia?
 
 W gminnym zarysie i programie opieki nad zabytkami występuje rok 1352, a imiona i nazwiska stron mają różne brzmienie. Panske podaje rok 1350 na podstawie odnowienia z 1381 roku. Tę datę spotykamy także u Friedricha Lorentza i w słowniku Instytutu Języka Polskiego PAN. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [3](https://czarne.pl/solectwo-sierpowo.html) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=60) [6](https://rcin.org.pl/ijp/Content/236241/NMPol_XIII%20%E2%80%93%20ostateczny%20pdf.pdf#page=186)
@@ -714,6 +722,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1413** — Granica Sierpowa przy opisie Mokrzenicy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 **1437** — Komisja zakonna zastaje wszystkie gospodarstwa puste. [138](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
+
+**16 VI 1504** — Jedenaście opuszczonych łanów dla Zygmunta Chwałkowskiego. [150](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html)
 
 **1552** — Brzozowe Błota dla Melchiora Borna. [7](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50)
 
@@ -1528,6 +1538,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 149. [Geschichte der Organisation der Landwehr in Pommern und Westpreußen im Jahre 1813](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up) · DE  
    Beiheft zum Militair-Wochenblatt, Berlin 1858. S. 87, 92, 105, 143 i 162–163, powiat chojnicki. — Odczyt ze skanu · XII 2026
+
+150. [Metryka Koronna, księga MK 21, k. 2](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html) · PL  
+   Archiwum Główne Akt Dawnych w Warszawie. Przywilej króla Aleksandra dla Zygmunta Chwałkowskiego, Malbork, 16 czerwca 1504 r. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 3, poz. 1551 i 1552. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
