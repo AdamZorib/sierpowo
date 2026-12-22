@@ -296,6 +296,8 @@ Ogłoszenie z 20 maja 1824 r. W czwartym wierszu „Walkmühle”, dawny folus
 
 Rozporządzeniem królewskim z 26 lutego 1880 roku młyn i Breitenfelder Remmen przyłączono do okręgu sądu w Czarnem, choć nadal należały do okręgu urzędowego Lędyczka. Tą samą drogą trafiły tam Eggebrechtsmühle i młyn lędycki. W zachodniopruskim wykazie urządzeń na rzece młyn Sierpowa zajmuje ósmą pozycję. Wzmianka o metrowym piętrzeniu obok dotyczy już kolejnej miejscowości. [32](https://digi.bib.uni-mannheim.de/reichsanzeiger/ocr/film/tesseract-4.0.0-20181201/038-7957/0544.hocr) [33](https://dlibra.bibliotekaelblaska.pl/Content/69141/PDF%20czarno-bia%C5%82y/B3czb.pdf#page=42)
 
+16 sierpnia 1887 roku rośliny w Gwdzie poniżej tego młyna oglądał Robert Caspary, profesor botaniki z Królewca. Zanotował w rzece włosienicznika rzecznego, wodną roślinę o białych kwiatach. [180](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
 W listopadzie 1898 roku działka „Breitenfelder Mühle” należała do Hermanna Allersa, kupca ze Szczecinka. Według gazety odkrył tam duże złoże ziemi okrzemkowej, po niemiecku Kieselguhr. Gazeta pisała o niej jako o rodzaju piasku potrzebnym w hutach szkła. Na co dzień sprowadzano ją z daleka, głównie ze Szwecji. Czy Allers zaczął wydobycie, nie wiemy. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up)
 
 Eggebrechtsmühle też miało swój ruch. We wrześniu 1846 roku właściciel Moses Steinert chciał przebudować śluzę między młynem zbożowym a tartakiem i poszerzyć ją o dwie stopy. Landrat dał sąsiadom cztery tygodnie na sprzeciw. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
@@ -345,6 +347,8 @@ Przed Hinzem uczył tu Samuel Orthmann. Urodził się 27 marca 1798 roku w Bald
 21 marca 1871 roku obchodzono jego pięćdziesięciolecie. Pochód ruszył ze szkoły do kościoła ze śpiewem i przy biciu dzwonów. Kazanie wygłosił pastor Hartwich z Lędyczka. Wręczył też jubilatowi przyznanego przez króla Orła Orderu Domowego Hohenzollernów. Nauczyciele podarowali mu fotel. Przy stole wznoszono toasty, jeden za syna, który nie wrócił jeszcze z wojny z Francją. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 Gustav Daniel Natango Hartwich był pastorem w Lędyczku od niedawna. Powołano go jesienią 1866 roku, także do kościołów w Breitenfelde i Crummensee. Wcześniej był rektorem w Mewe, dzisiejszym Gniewie. [166](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338)
+
+Wiosną 1886 roku pastorem tych samych kościołów został na stałe Heinrich Louis Paul Müller, który wcześniej tylko zastępował proboszcza. To najpewniej ten sam pastor Müller z Lędyczka, którego szkolny wykaz z 1887 roku wymienia przy szkole Hinza. [181](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
 ![Jubileusz Samuela Orthmanna](assets/orthmann71.jpg)
 
@@ -1704,6 +1708,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 179. [Albert Berndt, Dr. Friedrich August Gottlob Berndt. Eine biographische Skizze, Greifswald und Leipzig 1856](https://www.digitale-sammlungen.de/de/view/bsb10061695?page=227) · DE  
    S. 217–221 i 225. Kupno dóbr Breitenfelde w powiecie człuchowskim w 1849 r., srebrne wesele, chrzest wnuka w 1850 r., dzierżawca od 1852 r. Autor jest synem profesora. — Odczyt ze skanu · XII 2026
+
+180. [Bericht über die botanische Untersuchung der Gewässer des Kreises Schlochau durch Professor Caspary](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+   Schriften der Physikalisch-Ökonomischen Gesellschaft zu Königsberg, XXIX, 1888, s. 89, dzień 16 VIII: „Küddowfluss unterhalb Breitenfeld’er Mühle”, przy rzece Ranunculus fluitans. — Odczyt ze skanu · XII 2026
+
+181. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886 r., s. 90](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) · DE  
+   Personal-Chronik, poz. 14: Heinrich Louis Paul Müller, dotąd „Pfarrverweser”, pastorem kościołów w Landeck, Breitenfelde, Crummensee i Wusters. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
