@@ -202,6 +202,8 @@ Leksykon Huhna, w tomie z 1848 roku, rozdziela te same trzy miejsca. W majątku 
 
 Dziesięć lat wcześniej był tu inny właściciel. Wiosną lub na początku lata 1848 roku czterej właściciele dóbr z powiatu człuchowskiego ogłosili protest przeciw trasie wielkiej Kolei Wschodniej, którą rząd chciał poprowadzić doliną Noteci na Bydgoszcz. Żądali, żeby o trasie zdecydowało Zgromadzenie Narodowe, a roboty wstrzymano. Druga możliwa trasa biegła bliżej, przez Jastrowie i Chojnice. Jeden z podpisów brzmi: „Carl Wien auf Breitenfelde”. [140](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up)
 
+Później dobra miał baron Wilhelm von Ledebur. Podaje go almanach rodów baronowskich na 1871 rok. Urodził się 17 września 1807 roku i był emerytowanym radcą rejencyjnym. W 1841 roku ożenił się z Hermine von Kleist. Almanach wymienia siedmioro ich dzieci, urodzonych w latach 1842–1852. Kiedy kupił Sierpowo, nie podaje. W 1858 roku właścicielem był jeszcze Berndt. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
+
 ![Breitenfelde ma nowego właściciela](assets/gold284.webp)
 
 Goldbeck, uzupełnienia, s. 284. Poprawka do strony 77, wiersz 14. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
@@ -742,6 +744,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1858** — Książka adresowa: 301 mieszkańców, właściciel Berndt, dzierżawca Otto. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
 **VI 1869** — Zatwierdzona część projektu spółki drenarskiej Breitenfelde-Domslaw. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
+
+**1871** — Almanach wymienia barona Wilhelma von Ledebura jako pana na Breitenfelde. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
 
 **21 III 1871** — Pięćdziesięciolecie pracy Orthmanna. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
@@ -1461,6 +1465,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 140. [Berliner Revolutions-Chronik: Darstellung der Berliner Bewegungen im Jahre 1848](https://archive.org/details/bub_gb_Wo8CAAAAcAAJ/page/n571/mode/1up) · DE  
    Rozdział z 20–26 czerwca, s. 559. „Offener Protest” z powiatu człuchowskiego w sprawie trasy Ostbahn. Podpisy: „v. Rohr auf Brummensee. v. Versen auf Schönwerder. Carl Wien auf Breitenfelde. v. Zitzewitz auf Bärenwalde”. — Odczyt ze skanu · XII 2026
+
+141. [Gothaisches Genealogisches Taschenbuch der Freiherrlichen Häuser auf das Jahr 1871](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up) · DE  
+   Gotha, rocznik 21, s. 389, hasło Ledebur: „Wilhelm, geb. 17. Sept. 1807, Herr zu Breitenfelde im Kreise Schlochau”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
