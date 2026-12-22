@@ -679,6 +679,8 @@ W grudniu 2021 roku gmina wystawiła na sprzedaż budynek świetlicy wiejskiej 
 
 W czerwcu 1987 roku mieszkańcy Sierpowa, Domisławia i Krzemieniewa zadeklarowali pomoc w rozbudowie szkoły w Krzemieniewie. Według stanu na 30 września 2024 roku dowożono do niej z Sierpowa siedmioro dzieci, a rok później sześcioro. Czworo innych jeździło wtedy z Sierpowa do szkoły w Czarnem. W ciągu 2025 roku liczba osób zameldowanych we wsi zmieniła się ze 166 do 156. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8) [63](https://bip.czarne.pl/pobierz/13669#page=14)
 
+Spis powszechny z marca 2011 roku wykazał w Sierpowie 202 osoby: 104 mężczyzn i 98 kobiet. Spis liczy mieszkańców, a nie meldunki. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
+
 ![Zameldowani według miejscowości](assets/gmina14.jpg)
 
 Raport o stanie gminy za 2025 rok. Wiersz Sierpowa warto porównać z sąsiednimi wsiami. [63](https://bip.czarne.pl/pobierz/13669#page=14)
@@ -898,6 +900,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 VIII 2001** — Program wakacyjny dla dzieci w świetlicy. [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
 **2003** — Urodzinowa prośba rodziny Gerdy. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+**31 III 2011** — Spis powszechny: 202 mieszkańców. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
 **28 II 2022** — Termin odbioru kanalizacji w trzech wsiach. [88](https://bip.czarne.pl/pobierz/9964)
 
@@ -1541,6 +1545,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 150. [Metryka Koronna, księga MK 21, k. 2](http://agadd2.home.net.pl/metrykalia/MK/0021/PL_1_4_1-021_0012.html) · PL  
    Archiwum Główne Akt Dawnych w Warszawie. Przywilej króla Aleksandra dla Zygmunta Chwałkowskiego, Malbork, 16 czerwca 1504 r. Tekst łaciński. Streszczenie: „Matricularum Regni Poloniae summaria”, cz. 3, poz. 1551 i 1552. — Odczyt ze skanu · XII 2026
+
+151. [Ludność w miejscowościach statystycznych, spis powszechny 2011](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) · PL  
+   Arkusz GUS, stan na 31 III 2011 r. Sierpowo, symbol 0742658: 202 osób, w tym 104 mężczyzn i 98 kobiet. — Odczyt danych · XII 2026
 
 ## O opracowaniu
 
