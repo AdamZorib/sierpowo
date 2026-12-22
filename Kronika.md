@@ -248,6 +248,8 @@ W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii 
 
 Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Sierpowie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
 
+Dwa lata później nocował tu najpewniej pruski oficer, hrabia Henckel von Donnersmarck. W styczniu 1809 roku prowadził kompanię spod Królewca na Pomorze. We wspomnieniach zapisał, że 21 stycznia doszedł spod Człuchowa „przez Hammerstein do folwarku Breitenfelde”, a następnego dnia ruszył na Szczecinek. Więcej o tym postoju nie napisał. [185](https://www.digitale-sammlungen.de/de/view/bsb11414840?page=85)
+
 Sześć lat później Prusy powołały obronę krajową, Landwehrę. Sierpowo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [149](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o wsiach polskojęzycznych. W niemieckich częściach powiatu ludzie stawili się przeważnie bez przymusu. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Sierpowa trafił do Landwehry, nie wiemy. [149](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
@@ -381,6 +383,10 @@ S. 82, nr 4. Przy szkole wymieniono również pastora Müllera z Lędyczka. [35
 ### 444 tysiące marek
 
 Von Benda był tu właścicielem już w czerwcu 1878 roku. Przejął wtedy obowiązki urzędnika stanu cywilnego okręgu Krummensee po baronie von Ledebur, również z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) Baron von Ledebur miał ten urząd od 1874 roku. Wykaz nazywa go właścicielem dóbr, ale imienia nie podaje. [162](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Nie mógł to być Wilhelm, bo zmarł trzy lata wcześniej. Najpewniej był to ktoś z jego rodziny, syn albo zięć. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492) W listopadzie 1883 roku von Bendę zastąpił nauczyciel Steinhaus z Krummensee. Zastępcą urzędnika został nauczyciel Hinz z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) [113](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
+
+Żona Kurta von Bendy trafiła do tekstu Theodora Fontanego, jednego z najbardziej znanych niemieckich pisarzy XIX wieku. W 1890 roku Fontane opisał życie berlińskiego malarza Wilhelma Gentza. Dodał, że jego córka Mirjam wyszła w 1883 albo 1884 roku za właściciela dóbr Breitenfelde. Teść Mirjam był posłem do Reichstagu i miał dobra Rudow pod Berlinem. Rzeźbiarz Klein wykonał popiersie Mirjam, które Fontane uznał za znakomite. [182](https://www.digitale-sammlungen.de/de/view/bsb11521086?page=97) 28 marca 1884 roku Mirjam urodziła córkę, więc ślub był najpewniej w 1883 roku. [183](https://www.digitale-sammlungen.de/de/view/bsb11500046?page=115)
+
+Von Benda zasiadał też w sejmiku powiatowym. W 1883 roku z dwoma innymi członkami, Zieroldem i Honigiem, zaskarżył wybór landrata Scheffera do sejmu prowincji. Twierdzili, że landrat za krótko mieszka w Prusach Zachodnich. 31 maja sąd oddalił skargę i obciążył ich kosztami. [184](https://www.digitale-sammlungen.de/de/view/bsb11480786?page=127)
 
 Von Benda miał na imię Kurt Robert. We wrześniu 1887 roku ogłoszono zgodę, by nazywał się von Lambrecht-Benda. Niecałe dwa lata później sprzedał Breitenfelde. [178](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202860/page/n0/mode/1up)
 
@@ -1714,6 +1720,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 181. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1886 r., s. 90](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) · DE  
    Personal-Chronik, poz. 14: Heinrich Louis Paul Müller, dotąd „Pfarrverweser”, pastorem kościołów w Landeck, Breitenfelde, Crummensee i Wusters. — Odczyt ze skanu · XII 2026
+
+182. [Theodor Fontane, Wilhelm Gentz. Ein Lebensbild, „Deutschland. Wochenschrift”, rocznik 2, 1890](https://www.digitale-sammlungen.de/de/view/bsb11521086?page=97) · DE  
+   Odcinek z wiadomością o ślubie Mirjam Gentz z właścicielem dóbr „von Lambrecht Benda auf Breitenfelde”. — Odczyt ze skanu · XII 2026
+
+183. [Der deutsche Herold, rocznik 15, 1884](https://www.digitale-sammlungen.de/de/view/bsb11500046?page=115) · DE  
+   S. 75, urodzenia, „1 Tochter”: „v. Benda, Kurt, Rittergutsbes.; Gentz, Mirjam. Breitenfelde”, 28 III. — Odczyt ze skanu · XII 2026
+
+184. [Verhandlungen des Westpreußischen Provinzial-Landtages, nr 7, 1884](https://www.digitale-sammlungen.de/de/view/bsb11480786?page=127) · DE  
+   Załącznik A: wyrok najwyższego sądu administracyjnego z 31 V 1883 r. w sprawie Zierolda, Honiga i von Bendy. — Odczyt ze skanu · XII 2026
+
+185. [Wilhelm Ludwig Viktor Henckel von Donnersmarck, Erinnerungen aus meinem Leben, 1846](https://www.digitale-sammlungen.de/de/view/bsb11414840?page=85) · DE  
+   S. 71, marsz w styczniu 1809 r.: „über Hammerstein nach Vorwerk Breitenfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
