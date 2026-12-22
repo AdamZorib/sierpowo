@@ -244,6 +244,8 @@ Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, 
 
 W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. Ile z planu wykonano, nie wiemy. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
 
+Ziemię z Breitenfelde koło Hammersteinu badali w tamtych latach chemicy rolni z Lipska. Wyniki ogłoszono w 1872 roku. Porównano 23 gleby i próbka stąd trafiła do dwóch najsłabszych. Opisano ją jako luźną ziemię z piasku kwarcowego, poczerniałą od próchnicy. Profesor Knop uznał, że sama z siebie nigdy nie będzie lepsza. Była to jedna próbka, więc nie mówi o wszystkich polach we wsi. Skąd ją wzięto i kto ją posłał, w artykule nie podano. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up)
+
 ### Breitenfelder Mühle
 
 W maju 1824 roku młyn należał do Steffena. Koło napędzała woda płynąca pod spodem, a wewnątrz pracowały dwa złożenia kamieni. Steffen chciał przenieść młyn zbożowy obok pobliskiej śluzy, gdzie dawniej stał folusz. Na starym miejscu miał powstać tartak. Poziom wody miał się nie zmienić. Landratura dała sąsiadom osiem tygodni na sprzeciw. Czy przebudowę wykonano, nie wiemy. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
@@ -754,6 +756,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1871** — Almanach wymienia barona Wilhelma von Ledebura jako pana na Breitenfelde. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
 
 **21 III 1871** — Pięćdziesięciolecie pracy Orthmanna. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
+
+**1872** — Chemicy rolni ogłaszają wynik badania ziemi z Breitenfelde. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up)
 
 **30 VI 1878** — Von Benda zostaje urzędnikiem stanu cywilnego. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up)
 
@@ -1487,6 +1491,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 144. [Dziennik Urzędowy WRN w Koszalinie, nr 5 z 31 V 1968 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up) · PL  
    Poz. 29, rejonowe urzędy stanu cywilnego w powiecie człuchowskim. Urząd w Czarnem dla miasta oraz gromad Sierpowo i Wyczechy. — Odczyt ze skanu · XII 2026
+
+145. [Die landwirthschaftlichen Versuchs-Stationen, t. 15](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up) · DE  
+   Chemnitz 1872, s. 21–37, R. Biedermann o żyzności gleb. Na s. 26 „Boden von Breitenfelde bei Hammerstein”, na s. 37 ocena próbki nr 1. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
