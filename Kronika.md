@@ -248,6 +248,8 @@ W listopadzie 1898 roku działka „Breitenfelder Mühle” należała do Herma
 
 Eggebrechtsmühle też miało swój ruch. We wrześniu 1846 roku właściciel Moses Steinert chciał przebudować śluzę między młynem zbożowym a tartakiem i poszerzyć ją o dwie stopy. Landrat dał sąsiadom cztery tygodnie na sprzeciw. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
+Steinert był tu najpewniej od niedawna. W lutym 1845 roku sąd w Czarnem wystawił Eggebrechtsmühle na licytację po zmarłym młynarzu Johannie Steffenie. Młyn z gruntem wyceniono na 5483 talary, a termin wyznaczono na 23 października. Wyniku licytacji nie znamy. Nie wiemy też, czy Johann był krewnym Steffena z Breitenfelder Mühle. [136](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up)
+
 W Eggebrechtsmühle urodziła się 14 lutego 1850 roku pisarka Maria Albrecht. Podpisywała się Maria Hellmuth. W 1913 roku mieszkała w Görlitz i miała w dorobku dziewięć tytułów, między innymi powieść „Arme Mädchen” z 1905 roku. Autor przewodnika po literaturze chwalił jej humor. Młyn nie należał jeszcze wtedy do Sierpowa. [108](https://archive.org/details/fuhrerdurchdiede0000maxg/page/n208/mode/1up) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 ![Śluza Mosesa Steinerta](assets/sluza46.jpg)
@@ -710,6 +712,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1827** — Połączenie parafii z Lędyczkiem. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 **VI 1841** — Trwa wykup powinności wobec dworu. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
+
+**23 X 1845** — Termin licytacji Eggebrechtsmühle po młynarzu Johannie Steffenie. [136](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up)
 
 **IX 1846** — Moses Steinert chce przebudować śluzę w Eggebrechtsmühle. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
@@ -1426,6 +1430,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 135. [Dziennik Urzędowy WRN w Koszalinie, nr 3 z 9 IV 1957 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038477_106109916/page/n2/mode/1up) · PL  
    Ogłoszenie o rozwiązaniu spółdzielni produkcyjnych: RZS „Nowy Rolnik”, Sierpowo. — Odczyt ze skanu · XII 2026
+
+136. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1845, dodatek z ogłoszeniami](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up) · DE  
+   Poz. 11, „Subhastations-Patent” sądu w Hammerstein z 12 II 1845 r. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
