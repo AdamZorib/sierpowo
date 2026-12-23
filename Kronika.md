@@ -376,6 +376,14 @@ Początkowo szkoła mieściła się w starej chacie. Przed jesienią 1833 roku 
 
 Nowy budynek opisano w gazecie w czerwcu 1894 roku. Był przestronny, miał dwie klasy i działał od roku. Dlatego wybudowanie Landeck I, odległe o niecałe dwa kilometry, postanowiono przenieść z okręgu szkolnego Remmen do sierpowskiego. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4/mode/1up)
 
+Szkołę budowano w latach 1892–1893 pod nadzorem państwowego inspektora Collmanna von Schatteburga z Człuchowa. Fundamenty były z kamieni polnych, ściany z nieotynkowanej cegły, a dach kryty podwójną dachówką. Piwnica miała sklepienie. Po jednej stronie sieni leżały dwie klasy, po drugiej mieszkanie nauczyciela. Przewidziano miejsce dla 120 dzieci i mieszkania dla dwóch nauczycieli, żonatego i kawalera. Klasy ogrzewały piece kaflowe. Budowa miała kosztować 13 200 marek, a wyniosła 12 321. W tej kwocie 2137 marek to praca i przewozy, które wykonano w naturze, najpewniej siłami mieszkańców. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378)
+
+![Rzut szkoły z 1893 roku](assets/szkola93.webp)
+
+Szkoła w Breitenfelde ma numer 112. Rysunek jest wspólny dla numerów 110–119. „Kl” to klasa, „st” izba, „ka” komora, „k” kuchnia, a „s” spiżarnia. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378)
+
+W lipcu 1900 roku nauczyciel Hinz z Breitenfelde został urzędnikiem stanu cywilnego okręgu Krummensee. Zastąpił Steinhausa, który wyjechał. Siedemnaście lat wcześniej był jego zastępcą, jeśli to ten sam Hinz. [193](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
+
 W 1911 roku gdański almanach umieścił Breitenfelde wśród szkół z dwiema siłami nauczycielskimi. Szkoła w Remmen miała jedną. [118](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
 1 maja 1927 roku szkoła miała trzy klasy i 72 dzieci, 35 chłopców i 37 dziewcząt. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
@@ -883,9 +891,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1893** — Nowy budynek szkolny. [3](https://czarne.pl/solectwo-sierpowo.html)
 
+**1892–1893** — Budowa szkoły za 12 321 marek. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378)
+
 **10 VIII 1895** — Płonie młyn wodny Breitenfelder Mühle. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up)
 
 **XI 1898** — Wiadomość o złożu ziemi okrzemkowej przy Breitenfelder Mühle. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up)
+
+**VII 1900** — Nauczyciel Hinz zostaje urzędnikiem stanu cywilnego. [193](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
 
 **23 V 1902** — Powstaje spółdzielnia elektryczna Wangerow-Breitenfelde. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up)
 
@@ -1763,6 +1775,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 191. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII, lista zamawiających: „Die Dorfschule zu Breitenfelde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+192. [Zeitschrift für Bauwesen, t. 46 (1896), wykaz budynków ukończonych w 1894 roku](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378) · DE  
+   S. 72–73, nr 112: szkoła w Breitenfelde, budowa 1892–1893, rzut, wymiary, materiały i koszty. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+193. [Amtsblatt der Königlichen Regierung zu Marienwerder, lipiec 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301) · DE  
+   Ogłoszenie z 13 VII 1900 roku: nauczyciel Hinz z Breitenfelde urzędnikiem stanu cywilnego okręgu Krummensee. Odczyt z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
