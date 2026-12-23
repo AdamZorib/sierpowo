@@ -551,6 +551,8 @@ W 1942 roku abonentów z Breitenfelde trzeba szukać pod dwiema centralami. Tr
 
 W zestawieniu na 1 stycznia 1945 roku wieś figuruje jeszcze jako Breitenfelde w okręgu Krummensee, w powiecie Schlochau. Po wojnie miejscowość znalazła się w granicach Polski. Zmiana ludności, w tym przymusowe wyjazdy Niemców i przyjazd polskich osadników, pozostawiła w rodzinnych archiwach dwie różne perspektywy. Brakuje tu wciąż datowanych relacji z pierwszych tygodni w samej wsi. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html) [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
+Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [189](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [190](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
 ### Majątek w planie natarcia
 
 Radzieckie studium wojskowe z 1960 roku wymienia majątek Breitenfelde tylko w planie operacji z lutego 1945 roku. Gdy 19. Armia dojdzie do linii Elsenau, Ruthenberg i majątek Breitenfelde, do walki miał wejść 3. Gwardyjski Korpus Pancerny. To opis zamiaru. O zajęciu Breitenfelde studium nie mówi. Pod koniec 25 lutego linia armii przebiegała przez sąsiednie Krummensee, dzisiejsze Krzemieniewo. O mieszkańcach i zniszczeniach nie ma tam ani słowa. [109](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
@@ -1748,6 +1750,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 188. [Wilhelm Henckel von Donnersmarck, Erinnerungen aus meinem Leben, 1846](https://www.digitale-sammlungen.de/de/view/bsb10063749?page=89) · DE  
    S. 71: marsz z Królewca na Pomorze w styczniu 1809 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+189. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+190. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
