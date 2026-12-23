@@ -286,6 +286,8 @@ Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, 
 
 ### Jedna spółka, dwie wsie
 
+W 1864 roku gdańska gazeta opisała proces oszusta z Hammersteinu. Handlarz Laaser Lazarus obiecał gospodyni Gehrke z Breitenfelde uleczyć chore dziecko. Rozbijał w misce rozżarzone węgle, mówił niezrozumiałe słowa i znaczył łóżko krzyżami z kredy. Wziął talara, cztery koszule, prześcieradło, chusty i worek. Kazał jej milczeć, bo inaczej lek nie zadziała. Gehrke powiedziała jednak mężowi, a rzeczy odebrała policja. Lazarus dostał trzy miesiące więzienia i sto talarów grzywny, także za podobne oszustwo we wsi Brenzig. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/2up)
+
 W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) Prace najpewniej ruszyły. Budżety na 1871 i 1872 rok wymieniają drenaż dóbr Breitenfelde i Crummensee wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono i ile z planu wykonano, nie wiemy. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [164](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
 W 1873 roku granica między dworem a wsią się przesunęła. 30 lipca ogłoszono, że szesnaście działek odłączono od obszaru dworskiego, czyli majątku Breitenfelde, i przyłączono do gminy wiejskiej. Razem miały 39 hektarów i 32 ary. Największą, około 96 mórg przy granicy Lędyczka, miał Lorenz Kurzhals. Franz Pankonin miał około 19 mórg we wsi, karczmarz Schimmelpfennig około 6. Pozostałe były małe, zwykle po dwa, trzy morgi. Wymieniono przy nich Friedricha Volza, Friedricha Reinickego, Augusta Fischera, Carla Hardtkego, Ferdinanda Pöplo, Michaela Gehrkego, Johanna Drewsa, Alberta Berndta, Erdmanna i Wilhelma Pankoninów, Carla Mielkego i Franza Buchholza. Szesnastą pozycją była wiejska kuźnia. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
@@ -355,6 +357,8 @@ Rok przed przyjściem Orthmanna szkoła zamówiła niezwykłą książkę. W 182
 21 marca 1871 roku obchodzono pięćdziesięciolecie pracy Orthmanna. Pochód ruszył ze szkoły do kościoła ze śpiewem i przy biciu dzwonów. Kazanie wygłosił pastor Hartwich z Lędyczka. Wręczył też jubilatowi przyznanego przez króla Orła Orderu Domowego Hohenzollernów. Nauczyciele podarowali mu fotel. Przy stole wznoszono toasty, jeden za syna, który nie wrócił jeszcze z wojny z Francją. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 Gustav Daniel Natango Hartwich był pastorem w Lędyczku od niedawna. Powołano go jesienią 1866 roku, także do kościołów w Breitenfelde i Crummensee. Wcześniej był rektorem w Mewe, dzisiejszym Gniewie. [166](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338)
+
+Na 22 czerwca 1888 roku zapowiedziano w Breitenfelde i Krummensee wielką wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Zasiadał w niej także właściciel tutejszych dóbr i patron kościoła, von Lamprecht-Benda. Sprawozdania z wizyty nie znamy. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
 Wiosną 1886 roku pastorem tych samych kościołów został na stałe Heinrich Louis Paul Müller, który wcześniej tylko zastępował proboszcza. To najpewniej ten sam pastor Müller z Lędyczka, którego szkolny wykaz z 1887 roku wymienia przy szkole Hinza. [181](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
@@ -528,6 +532,8 @@ Zostaje 60 wpisów: 38 o rannych, 12 o zaginionych i 10 o śmierci. To nie j
 Arthur Bölz z tabeli to najpewniej Arthur Völz. W księdze 265. rezerwowego pułku piechoty zapisano, że urodził się 15 listopada 1893 roku w Breitenfelde w powiecie człuchowskim i zginął 27 kwietnia 1918 roku. Na liście strat pojawił się dwa miesiące później. [122](https://archive.org/details/rir265_rir267/page/n1081/mode/1up) [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 Gustav Orthmann nosił nazwisko dawnego nauczyciela i kantora Samuela Orthmanna. Czy byli rodziną, nie wiemy. [116](https://des.genealogy.net/eingabe-verlustlisten/search) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
+
+Nazwisko pojawia się też w 1891 roku. Na 29 maja wyznaczono wtedy licytację gospodarstwa Orthmanna w Breitenfelde. Miało 436 mórg, czyli około 110 hektarów. Imienia gazeta nie podała. [197](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_097_155429/page/n2/mode/2up)
 
 Najdłużej można śledzić Gustava Wollermanna. We wrześniu 1914 roku był podoficerem 5. pułku grenadierów i zaginął. W listopadzie dopisano, że leży w lazarecie. W sierpniu 1916 roku miał już stopień wicefeldfebla i był lekko ranny. W grudniu 1917 roku znów był lekko ranny, ale został przy oddziale. Na liście z 15 maja 1918 roku jest podporucznikiem rezerwy. Zaginął po raz drugi. Dalszego losu nie znamy. Dwa ostatnie wpisy łączy data urodzenia, 25 stycznia, wcześniejsze tylko nazwisko, imię i wieś. To najpewniej jeden człowiek. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
@@ -863,6 +869,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1858** — Książka adresowa: 301 mieszkańców, właściciel Berndt, dzierżawca Otto. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
+**1864** — Wyrok na oszusta, który udawał, że leczy dziecko gospodyni Gehrke. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/2up)
+
 **VI 1869** — Zatwierdzona część projektu spółki drenarskiej Breitenfelde-Domslaw. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
 
 **1871** — Almanach wymienia barona Wilhelma von Ledebura jako pana na Breitenfelde. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
@@ -886,6 +894,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1885** — Spis wykazuje 244 mieszkańców w gminie i 276 w dobrach. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **1887** — Szkoła Hermanna Hinza. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+
+**22 VI 1888** — Zapowiedziana wizytacja kościoła i szkoły. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
 **VI 1889** — Von Benda sprzedaje dobra Bösemu. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
 
@@ -1786,6 +1796,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 194. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
    S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
+
+195. [„Danziger Dampfboot” nr 203, 31 VIII 1864 · kronika sądowa](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/2up) · DE  
+   Korespondencja z Kwidzyna o wyroku. Poszkodowani: Albrechtowie z Brenzig i gospodyni Gehrke z Breitenfelde. — Odczyt ze skanu · XII 2026
+
+196. [„Danziger Zeitung” nr 17043, 28 IV 1888, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up) · DE  
+   Zapowiedź generalnej wizytacji kościołów i szkół w diecezji chojnickiej, 12–25 VI: „22. in Krummensee und Breitenfelde”. — Odczyt ze skanu · XII 2026
+
+197. [„Thorner Presse” nr 97, 28 IV 1891](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_097_155429/page/n2/mode/2up) · DE  
+   „das 436 Morgen große Orthmann’sche Grundstück in Breitenfelde bei Hammerstein am 29. Mai”. Zapowiedź licytacji. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
