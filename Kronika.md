@@ -372,6 +372,8 @@ Kandydaci mieli zgłaszać się do właściciela dóbr. [80](https://archive.org
 
 Początkowo szkoła mieściła się w starej chacie. Przed jesienią 1833 roku właściciel dóbr Güterbock kazał postawić we wsi dobry budynek szkolny. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up) Gmina datuje początki szkoły na okres przed 1772 rokiem, a nowy budynek na 1893. Z wykazu z 1887 roku znamy nauczyciela. Hermann Hinz urodził się 8 listopada 1860 roku. Przy jego nazwisku wskazano seminarium w Debrznie i rok 1880. Jeden nauczyciel, jedna klasa, stu uczniów i nauka w systemie półdniowym. [3](https://czarne.pl/solectwo-sierpowo.html) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
+W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Breitenfelde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [191](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
+
 Nowy budynek opisano w gazecie w czerwcu 1894 roku. Był przestronny, miał dwie klasy i działał od roku. Dlatego wybudowanie Landeck I, odległe o niecałe dwa kilometry, postanowiono przenieść z okręgu szkolnego Remmen do sierpowskiego. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4/mode/1up)
 
 W 1911 roku gdański almanach umieścił Breitenfelde wśród szkół z dwiema siłami nauczycielskimi. Szkoła w Remmen miała jedną. [118](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
@@ -812,6 +814,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 V 1813** — W Hammersteinie zbiera się pięć kompanii Landwehry powiatu chojnickiego. [149](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 **1821** — Breitenfelde w słowniku Mützella: 159 mieszkańców razem z młynem i folwarkiem. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up)
+
+**1823** — Wiejska szkoła zamawia drukowaną kronikę Prus. [191](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **1 IV 1824** — Samuel Orthmann obejmuje szkołę i kantorat. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
@@ -1756,6 +1760,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 190. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
    S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+
+191. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII, lista zamawiających: „Die Dorfschule zu Breitenfelde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
