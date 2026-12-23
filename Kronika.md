@@ -352,6 +352,8 @@ Wydany dwa lata po spisie schematyzm wymienia jednego nauczyciela, stu uczniów 
 
 Przed Hinzem uczył tu Samuel Orthmann. Urodził się 27 marca 1798 roku w Baldenburgu, dzisiejszym Białym Borze. Po służbie wojskowej, 11 listopada 1820 roku, zaczął uczyć w Darsen. Szkołę i kantorat w Breitenfelde objął 1 kwietnia 1824 roku. Kiedy w 1871 roku pisała o nim gazeta ze Szczecina, wciąż pracował. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
+Rok przed przyjściem Orthmanna szkoła zamówiła niezwykłą książkę. W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Breitenfelde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [191](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
+
 21 marca 1871 roku obchodzono jego pięćdziesięciolecie. Pochód ruszył ze szkoły do kościoła ze śpiewem i przy biciu dzwonów. Kazanie wygłosił pastor Hartwich z Lędyczka. Wręczył też jubilatowi przyznanego przez króla Orła Orderu Domowego Hohenzollernów. Nauczyciele podarowali mu fotel. Przy stole wznoszono toasty, jeden za syna, który nie wrócił jeszcze z wojny z Francją. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 Gustav Daniel Natango Hartwich był pastorem w Lędyczku od niedawna. Powołano go jesienią 1866 roku, także do kościołów w Breitenfelde i Crummensee. Wcześniej był rektorem w Mewe, dzisiejszym Gniewie. [166](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338)
@@ -371,8 +373,6 @@ Kandydaci mieli zgłaszać się do właściciela dóbr. [80](https://archive.org
 ### Szkoła Hermanna Hinza
 
 Początkowo szkoła mieściła się w starej chacie. Przed jesienią 1833 roku właściciel dóbr Güterbock kazał postawić we wsi dobry budynek szkolny. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up) Gmina datuje początki szkoły na okres przed 1772 rokiem, a nowy budynek na 1893. Z wykazu z 1887 roku znamy nauczyciela. Hermann Hinz urodził się 8 listopada 1860 roku. Przy jego nazwisku wskazano seminarium w Debrznie i rok 1880. Jeden nauczyciel, jedna klasa, stu uczniów i nauka w systemie półdniowym. [3](https://czarne.pl/solectwo-sierpowo.html) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
-
-W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Breitenfelde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [191](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 Nowy budynek opisano w gazecie w czerwcu 1894 roku. Był przestronny, miał dwie klasy i działał od roku. Dlatego wybudowanie Landeck I, odległe o niecałe dwa kilometry, postanowiono przenieść z okręgu szkolnego Remmen do sierpowskiego. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4/mode/1up)
 
