@@ -26,7 +26,7 @@ Gospodarze wielokrotnie skarżyli się na niedobór gruntów i przewóz ziarna.
 
 Nr 132, s. 143. Dokument przytacza wcześniejsze nadanie i wyjaśnia zmianę powinności. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Od tej pory zamiast ziarna przypadało po 16 skojców, czyli drobnych jednostek pieniądza, od włóki, a obowiązek jego transportu zniesiono. Gdyby następny pomiar wykazał więcej ziemi, nadwyżka miała zostać przy mieszkańcach. Niedoboru zakon nie zamierzał wyrównywać. Przy stałej stawce rachunek dawałby 792 skojce. To wyliczenie, nie pokwitowanie wpłaty. Zniesiono obowiązek wożenia ziarna. Nie znaczy to, że zniknęły wszystkie inne powinności. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Od tej pory zamiast ziarna przypadało po 16 skojców, czyli drobnych jednostek pieniądza, od włóki, a obowiązek jego transportu zniesiono. Gdyby następny pomiar wykazał więcej ziemi, nadwyżka miała zostać przy mieszkańcach. Niedoboru zakon nie zamierzał wyrównywać. Przy stałej stawce rachunek dawałby 792 skojce. To wyliczenie, nie pokwitowanie wpłaty. Zniesienie przewozu nie znaczy, że zniknęły wszystkie inne powinności. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Pół wieku później nie miał kto płacić. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Kiedy w 1437 roku komisja zakonna objechała komturię człuchowską, w Breitenfelde wszystkie gospodarstwa stały puste. Pisze o tym historyk Karl Kasiske. Kiedy ludzie wrócili, nie wiemy. [138](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
@@ -56,7 +56,7 @@ Punkt 6 opisuje ulicowy układ Sierpowa. Datę warto porównać z dokumentem nr
 
 Autor wymienia Jakuba i podaje rok 1350, odsyłając do strony 44 u Panskego. [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=60)
 
-Gminna historia wspomina także znaleziska kultury pomorskiej z drugiej połowy VI wieku przed naszą erą. Świadczą o obecności ludzi w okolicy. Na ich podstawie nie da się wykazać ciągłości osadnictwa aż po czasy lokacji. [3](https://czarne.pl/solectwo-sierpowo.html)
+Gminna historia wspomina także znaleziska kultury pomorskiej z drugiej połowy VI wieku przed naszą erą. Świadczą o obecności ludzi w okolicy. Na ich podstawie nie da się wykazać ciągłości osadnictwa aż po założenie wsi. [3](https://czarne.pl/solectwo-sierpowo.html)
 
 ![Ślady średniowiecza i nowożytności](assets/plan50.jpg)
 
@@ -88,7 +88,7 @@ U góry lewej kolumny widać kolejne wersje nazwy i jej objaśnienie. [6](http
 
 ## 1552–1778 · Po obu stronach granicy majątku
 
-5 września 1552 roku Zygmunt August wystawił w Malborku przywilej dla Melchiora Borna na Brzozowe Błota. Trzynaście lat później lustratorzy odnotowali tam mokradła, wypas, sosny z barciami i jeziora, w których się nie łowi. Roczna należność sięgała 20 florenów. Gminny zarys zalicza do majątku bagna na wschód od Gwdy. Czy chodzi o to samo miejsce, nie wiadomo. [7](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [3](https://czarne.pl/solectwo-sierpowo.html)
+5 września 1552 roku Zygmunt August wystawił w Malborku przywilej dla Melchiora Borna na Brzozowe Błota. Trzynaście lat później lustratorzy, czyli królewscy kontrolerzy dóbr, odnotowali tam mokradła, wypas, sosny z barciami i jeziora, w których się nie łowi. Roczna należność sięgała 20 florenów. Gminny zarys zalicza do majątku bagna na wschód od Gwdy. Czy chodzi o to samo miejsce, nie wiadomo. [7](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [3](https://czarne.pl/solectwo-sierpowo.html)
 
 ### Cztery tygodnie zajazdu
 
@@ -162,7 +162,7 @@ Jacob Hoffmann jest wymieniony w 1682 roku, Michael Zabel w 1714. Pośród nas
 
 Siedzibą parafii było Sierpowo, a kościoły filialne miały Krzemieniewo, Ostrza i Gockowo. Frank obsługiwał też Lędyczek. Zmarł 12 stycznia 1827 roku. Sześć dni później połączono Lędyczek, Sierpowo, Krzemieniewo i Ostrzę. Gockowo trafiło do parafii w Olszanowie. Dlaczego pastor nie został na miejscu? Plebania w Sierpowie popadła w ruinę, a ówczesny właściciel dóbr, który był patronem kościoła, odmówił pieniędzy na odbudowę. W Lędyczku plebanię nabyto za pieniądze ze sprzedaży ziemi plebańskiej w Sierpowie. Nowy pastor Gustav Adolph Henkel sprawował urząd do 1866 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
-Dwa lata po połączeniu, 6 kwietnia 1829 roku, rejencja w Kwidzynie spisała zasady nowej parafii. Kościołem macierzystym był Lędyczek. Sierpowo, Krzemieniewo i Ostrza miały kościoły filialne. W każdą niedzielę pastor odprawiał nabożeństwa w dwóch z nich. Do Sierpowa przypisano jako gości Domshoff, młyn Egbrechts-Mühle i leśniczówkę Barkriege. Wcześniej nie należały do żadnej parafii. Dekret podaje też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub 2 talary. Właściciele większych gospodarstw, rzemieślnicy, młynarze i dzierżawcy płacili więcej: 1 talar i 3 talary. Za dodatkowy wyjazd pastor dostawał szefel owsa albo 15 groszy. Do budów kościelnych w Lędyczku właściciel Sierpowa dokładał 6 procent kosztów. [137](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
+Dwa lata po połączeniu, 6 kwietnia 1829 roku, rejencja, czyli urząd okręgu w Kwidzynie, spisała zasady nowej parafii. Kościołem macierzystym był Lędyczek. Sierpowo, Krzemieniewo i Ostrza miały kościoły filialne. W każdą niedzielę pastor odprawiał nabożeństwa w dwóch z nich. Do Sierpowa przypisano jako gości Domshoff, młyn Egbrechts-Mühle i leśniczówkę Barkriege. Wcześniej nie należały do żadnej parafii. Dekret podaje też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub 2 talary. Właściciele większych gospodarstw, rzemieślnicy, młynarze i dzierżawcy płacili więcej: 1 talar i 3 talary. Za dodatkowy wyjazd pastor dostawał szefel owsa (około 55 litrów) albo 15 groszy. Do budów kościelnych w Lędyczku właściciel Sierpowa dokładał 6 procent kosztów. [137](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
 
 W 1871 roku ewangelików z Domslaff, Barkriege i Eggebrechtsmühle przypisano do kościoła w Sierpowie na stałe. Dotąd należeli do niego jako goście. Odtąd mieli płacić za obrzędy i ponosić ciężary parafii tak jak miejscowi. Posługę nadal pełnił pastor z Lędyczka. [95](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638)
 
@@ -288,13 +288,13 @@ Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, 
 
 W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) Prace najpewniej ruszyły. Budżety na 1871 i 1872 rok wymieniają drenaż dóbr Breitenfelde i Crummensee wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono i ile z planu wykonano, nie wiemy. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [164](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
-W 1873 roku granica między dworem a wsią się przesunęła. 30 lipca ogłoszono, że szesnaście działek odłączono od obszaru dworskiego Breitenfelde i przyłączono do gminy wiejskiej. Razem miały 39 hektarów i 32 ary. Największą, około 96 mórg przy granicy Lędyczka, miał Lorenz Kurzhals. Franz Pankonin miał około 19 mórg we wsi, karczmarz Schimmelpfennig około 6. Pozostałe były małe, zwykle po dwa, trzy morgi. Wymieniono przy nich Friedricha Volza, Friedricha Reinickego, Augusta Fischera, Carla Hardtkego, Ferdinanda Pöplo, Michaela Gehrkego, Johanna Drewsa, Alberta Berndta, Erdmanna i Wilhelma Pankoninów, Carla Mielkego i Franza Buchholza. Szesnastą pozycją była wiejska kuźnia. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
+W 1873 roku granica między dworem a wsią się przesunęła. 30 lipca ogłoszono, że szesnaście działek odłączono od obszaru dworskiego, czyli majątku Breitenfelde, i przyłączono do gminy wiejskiej. Razem miały 39 hektarów i 32 ary. Największą, około 96 mórg przy granicy Lędyczka, miał Lorenz Kurzhals. Franz Pankonin miał około 19 mórg we wsi, karczmarz Schimmelpfennig około 6. Pozostałe były małe, zwykle po dwa, trzy morgi. Wymieniono przy nich Friedricha Volza, Friedricha Reinickego, Augusta Fischera, Carla Hardtkego, Ferdinanda Pöplo, Michaela Gehrkego, Johanna Drewsa, Alberta Berndta, Erdmanna i Wilhelma Pankoninów, Carla Mielkego i Franza Buchholza. Szesnastą pozycją była wiejska kuźnia. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
 
 Ziemię z Breitenfelde koło Hammersteinu badali w tamtych latach chemicy rolni z Lipska. Wyniki ogłoszono w 1872 roku. Porównano 23 gleby i próbka stąd trafiła do dwóch najsłabszych. Opisano ją jako luźną ziemię z piasku kwarcowego, poczerniałą od próchnicy. Profesor Knop uznał, że sama z siebie nigdy nie będzie lepsza. Była to jedna próbka, więc nie mówi o wszystkich polach we wsi. Skąd dokładnie ją wzięto i kto ją posłał, w artykule nie podano. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up) W książce Knopa z 1871 roku przy podobnym opisie ziemi z Breitenfelde stoi nazwisko von Ledebur. Próbkę dostarczył więc najpewniej dwór. [167](https://www.digitale-sammlungen.de/de/view/bsb11011976?page=119)
 
 ### Breitenfelder Mühle
 
-W maju 1824 roku młyn należał do Steffena. Koło napędzała woda płynąca pod spodem, a wewnątrz pracowały dwa złożenia kamieni. Steffen chciał przenieść młyn zbożowy obok pobliskiej śluzy, gdzie dawniej stał folusz. Na starym miejscu miał powstać tartak. Poziom wody miał się nie zmienić. Landratura dała sąsiadom osiem tygodni na sprzeciw. Czy przebudowę wykonano, nie wiemy. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
+W maju 1824 roku młyn należał do Steffena. Koło napędzała woda płynąca pod spodem, a wewnątrz pracowały dwa złożenia kamieni. Steffen chciał przenieść młyn zbożowy obok pobliskiej śluzy, gdzie dawniej stał folusz, czyli młyn do zagęszczania sukna. Na starym miejscu miał powstać tartak. Poziom wody miał się nie zmienić. Landratura dała sąsiadom osiem tygodni na sprzeciw. Czy przebudowę wykonano, nie wiemy. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
 
 ![Steffen chce przenieść młyn](assets/mlyn24.webp)
 
@@ -344,7 +344,7 @@ Nr 88. Przypis uwzględnia mniejsze skupiska zabudowy, w tym Marienfelder Remme
 
 Dwa wpisy z jednego dnia dają obraz, którego nie widać w dzisiejszym krajobrazie. W 1885 roku na terenie dóbr mieszkały o 32 osoby więcej niż w gminie wiejskiej. Na każdych stu mieszkańców obu jednostek przypadało zatem około 53 związanych adresem z obszarem dworskim. Nie wszyscy musieli pracować bezpośrednio u właściciela. W rubrykach ludności mieszczą się także dzieci i pozostali domownicy. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-Wydany dwa lata po spisie schematyzm wymienia jednego nauczyciela, stu uczniów i półdniową organizację zajęć. Jedna klasa w rubryce urzędowej nie oznacza zatem, że setka dzieci siedziała naraz przed jednym nauczycielem. Nie znamy podziału grup ani listy dzieci przychodzących z każdej części miejscowości. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+Wydany dwa lata po spisie wykaz szkół wymienia jednego nauczyciela, stu uczniów i półdniową organizację zajęć. Jedna klasa w rubryce urzędowej nie oznacza zatem, że setka dzieci siedziała naraz przed jednym nauczycielem. Nie znamy podziału grup ani listy dzieci przychodzących z każdej części miejscowości. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
 ### Czterdzieści siedem lat w jednej szkole
 
@@ -601,7 +601,7 @@ S. 181. Wiersz poniżej Mokrzenicy podaje przedwojenną nazwę Breitenfelde. [46
 
 ### Data poświęcenia
 
-Diecezja wskazuje 21 września 1947 roku. Przemawia za tym również wiadomość z lipca 1948 roku od administratora parafii w Uniechowie, ks. Kriegera. Już wtedy wymieniał Sierpowo pośród poświęconych kościołów. Dlatego nie przyjmujemy roku 1954 podanego w gminnym zarysie. Dziś świątynia św. Judy Tadeusza Apostoła jest filią parafii w Krzemieniewie, erygowanej 4 sierpnia 1989 roku. [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
+Diecezja wskazuje 21 września 1947 roku. Przemawia za tym również wiadomość z lipca 1948 roku od administratora parafii w Uniechowie, ks. Kriegera. Już wtedy wymieniał Sierpowo pośród poświęconych kościołów. Dlatego nie przyjmujemy roku 1954 podanego w gminnym zarysie. Dziś świątynia św. Judy Tadeusza Apostoła jest filią parafii w Krzemieniewie, ustanowionej 4 sierpnia 1989 roku. [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
 
 ### Jak odczytać kartę numer dwa
 
@@ -651,7 +651,7 @@ Uchwała z 9 grudnia wymienia sołectwa nowej gminy. [60](https://archive.org/d
 
 Przy ustalaniu, kto od 1954 roku miał załatwiać sprawy w Sierpowie, przydają się dwie uchwały z tego samego numeru dziennika urzędowego. Pierwsza, o numerze 43/54, wylicza cztery dawne gromady gminy Cierznie. Były to Sierpowo, Sokole, Domisław i Krzemieniewo. Dalej wymienia Lędyczek Leśny z wybudowaniami. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
-Druga uchwała, nr 45/54, pokazuje tę samą zmianę od strony Lędyczka. W jednym akapicie odczytamy Śródborze, Sierpówko, Borówno, Brzozówkę, Smużek, Lestnicę, Rębno, Buszkowo i Ostrza. W pierwszej uchwale ta sama osada nazywa się Leśnica, a w wyliczeniu występują jeszcze Prądy. Różni się nawet powiat, do którego zaliczono Lędyczek. Raz jest to złotowski, raz człuchowski. Obie uchwały mają tę samą datę, 5 października 1954 roku. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
+Druga uchwała, nr 45/54, pokazuje tę samą zmianę od strony Lędyczka. W jednym akapicie odczytamy Śródborze, Sierpówko, Borówno, Brzozówkę, Smużek, Lestnicę, Rębno, Buszkowo i Ostrza. W pierwszej uchwale Lestnica nazywa się Leśnica, a w wyliczeniu występują jeszcze Prądy. Różni się nawet powiat, do którego zaliczono Lędyczek. Raz jest to złotowski, raz człuchowski. Obie uchwały mają tę samą datę, 5 października 1954 roku. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
 
 ![Miejscowości wyłączone z Lędyczka](assets/ledyczek.jpg)
 
