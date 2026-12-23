@@ -1762,25 +1762,25 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 128, poz. 473: „Breitenfelde”, hrabia Götzendorff-Grabowski 18 włók, M. L. v. Born 3 włóki, razem 129 mieszkańców. S. 22 i 24: właściciele. Praca na podstawie odpisów katastru z lat 1772–1773, bo oryginałów autor nie miał. — Odczyt ze skanu · XII 2026
 
 187. [Program progimnazjum w Pr. Friedland (Debrzno), 1885/86](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26) · DE  
-   S. 22 i 26: zeznania zapisane w Chojnicach 16 XII 1740 r., punkt 16. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 22 i 26: zeznania zapisane w Chojnicach 16 XII 1740 r., punkt 16. — Odczyt ze skanu · XII 2026
 
 188. [Wilhelm Henckel von Donnersmarck, Erinnerungen aus meinem Leben, 1846](https://www.digitale-sammlungen.de/de/view/bsb10063749?page=89) · DE  
-   S. 71: marsz z Królewca na Pomorze w styczniu 1809 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 71: marsz z Królewca na Pomorze w styczniu 1809 r. — Odczyt ze skanu · XII 2026
 
 189. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 4, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) · DE  
-   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 189, dokument 61b: Niemcy przeznaczeni do wysiedlenia w powiecie, 15 I 1946 r. S. 138, przypis 3: raport Jana Krupińskiego z września 1945 r. — Odczyt ze skanu · XII 2026
 
 190. [Die Deutschen östlich von Oder und Neiße 1945–1950, t. 3, 2004](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520) · DE  
-   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 512, dokument 232: plan wysiedleń z 12 marca 1947 r. — Odczyt ze skanu · XII 2026
 
 191. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, Königsberg 1823](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
-   S. XXVIII, lista zamawiających: „Die Dorfschule zu Breitenfelde”. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. XXVIII, lista zamawiających: „Die Dorfschule zu Breitenfelde”. — Odczyt ze skanu · XII 2026
 
 192. [Zeitschrift für Bauwesen, t. 46 (1896), wykaz budynków ukończonych w 1894 roku](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378) · DE  
-   S. 72–73, nr 112: szkoła w Breitenfelde, budowa 1892–1893, rzut, wymiary, materiały i koszty. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 72–73, nr 112: szkoła w Breitenfelde, budowa 1892–1893, rzut, wymiary, materiały i koszty. — Odczyt ze skanu · XII 2026
 
 193. [Amtsblatt der Königlichen Regierung zu Marienwerder, lipiec 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301) · DE  
-   S. 281: ogłoszenie z 21 VII 1900 roku, nauczyciel Hinz z Breitenfelde urzędnikiem stanu cywilnego okręgu Krummensee. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
+   S. 281: ogłoszenie z 21 VII 1900 roku, nauczyciel Hinz z Breitenfelde urzędnikiem stanu cywilnego okręgu Krummensee. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
