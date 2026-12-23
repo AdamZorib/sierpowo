@@ -508,6 +508,8 @@ W ciągu ćwierćwiecza suma z dwóch wierszy spadła z 520 do 395. Niemal ca
 
 Spis z 1890 roku podaje też wyznania. We wsi było 235 ewangelików i siedmioro Żydów, a katolika ani jednego. Przy dworze mieszkało 212 ewangelików i dwunastu katolików. [204](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
+Następny spis, z 2 grudnia 1895 roku, dużo wyjaśnia. We wsi były nadal 244 osoby, tyle co dziesięć lat wcześniej. Przy dworze zostało ich 171. Przez dziesięć lat ubyło stamtąd 105 osób, choć granice się nie zmieniły. Majątek miał wciąż 1116 hektarów, a wieś 666. [240](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) Ludzie naprawdę więc odeszli z dworu. Majątek w 1889 roku zmienił właściciela, ale czy ma to związek, nie wiemy.
+
 *Wieś i dobra w dwóch spisach. Powierzchnie w hektarach*
 
 | Jednostka | 1885 | 1910 |
@@ -1019,6 +1021,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 VIII 1895** — Płonie młyn wodny Breitenfelder Mühle. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up)
 
+**2 XII 1895** — Spis: 244 osoby we wsi i 171 przy dworze. W dziesięć lat z dworu ubyło 105 osób. [240](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172)
+
 **XI 1898** — Wiadomość o złożu ziemi okrzemkowej przy Breitenfelder Mühle. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up)
 
 **VII 1900** — Nauczyciel Hinz zostaje urzędnikiem stanu cywilnego. [193](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
@@ -1170,6 +1174,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1868 | 462 | Suma trzech pozycji w podręczniku. Rok wydania. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
 | 1885 | 520 | Gmina 244 i obszar dworski 276. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 466 | Gmina 242 i obszar dworski 224. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
+| 1895 | 415 | Gmina 244 i obszar dworski 171. [240](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 393 | Gmina 224 i obszar dworski 169. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
 | 1910 | 395 | Gmina 226 i obszar dworski 169. Zmieniły się granice. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 369 | Granice z 1930 r. Rademacher podaje 362. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [39](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
@@ -2067,6 +2072,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 239. [„Konitzer Tageblatt”, Böse z Landsberga kupuje Breitenfelde](https://bibliotekacyfrowa.eu/Content/85067/91984.pdf#page=3) · DE  
    19 VI 1889, nr 140, s. 3. Wiadomość z Czarnego o sprzedaży majątku. — Odczyt ze skanu · XII 2026
+
+240. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+   Berlin 1898, powiat Schlochau. Gmina nr 10 na s. 156–157, obszar dworski nr 88 na s. 160–161 i przypis. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
