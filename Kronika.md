@@ -284,9 +284,9 @@ Suma trzech pozycji wynosi 462. W popularnym opisie gminy liczbę 413 podano ja
 
 Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, w tym jeden dom, i jedenastu mieszkańców. Z nimi byłoby 473. Eggebrechtsmühle zapisano osobno, pod numerem 59, jako dobra na prawie chełmińskim. Na 1503 morgach stało piętnaście budynków, w tym dwa domy. Mieszkało tam dziewiętnaście osób, osiemnaścioro ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Vangerow, już w powiecie szczecineckim. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
-### Jedna spółka, dwie wsie
-
 W 1864 roku gdańska gazeta opisała proces oszusta z Hammersteinu. Handlarz Laaser Lazarus obiecał gospodyni Gehrke z Breitenfelde uleczyć chore dziecko. Rozbijał w misce rozżarzone węgle, mówił niezrozumiałe słowa i znaczył łóżko krzyżami z kredy. Wziął talara, cztery koszule, prześcieradło, chusty i worek. Kazał jej milczeć, bo inaczej lek nie zadziała. Gehrke powiedziała jednak mężowi, a rzeczy odebrała policja. Lazarus dostał trzy miesiące więzienia i sto talarów grzywny, także za podobne oszustwo we wsi Brenzig. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/2up)
+
+### Jedna spółka, dwie wsie
 
 W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) Prace najpewniej ruszyły. Budżety na 1871 i 1872 rok wymieniają drenaż dóbr Breitenfelde i Crummensee wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono i ile z planu wykonano, nie wiemy. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [164](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
@@ -358,9 +358,9 @@ Rok przed przyjściem Orthmanna szkoła zamówiła niezwykłą książkę. W 182
 
 Gustav Daniel Natango Hartwich był pastorem w Lędyczku od niedawna. Powołano go jesienią 1866 roku, także do kościołów w Breitenfelde i Crummensee. Wcześniej był rektorem w Mewe, dzisiejszym Gniewie. [166](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338)
 
-Na 22 czerwca 1888 roku zapowiedziano w Breitenfelde i Krummensee wielką wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Zasiadał w niej także właściciel tutejszych dóbr i patron kościoła, von Lamprecht-Benda. Sprawozdania z wizyty nie znamy. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
-
 Wiosną 1886 roku pastorem tych samych kościołów został na stałe Heinrich Louis Paul Müller, który wcześniej tylko zastępował proboszcza. To najpewniej ten sam pastor Müller z Lędyczka, którego szkolny wykaz z 1887 roku wymienia przy szkole Hinza. [181](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+
+Na 22 czerwca 1888 roku zapowiedziano w Breitenfelde i Krummensee wielką wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Zasiadał w niej także właściciel tutejszych dóbr i patron kościoła, von Lamprecht-Benda. Sprawozdania z wizyty nie znamy. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
 ![Jubileusz Samuela Orthmanna](assets/orthmann71.jpg)
 
@@ -1131,6 +1131,8 @@ Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po 
 
 Księgi ewangelickie prowadzono od 1683 roku. Według katalogu Westpreussen.de prawdopodobnie zostały zniszczone. Zachowała się wzmianka o karcie ze stycznia do kwietnia 1683 roku w dawnym archiwum w Gdańsku. Dla późniejszych lat warto sprawdzić także Lędyczek. [42](https://www.westpreussen.de/pages/forschungshilfen/kirchenbuecher/quellen.php?ID=604) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
+W 1909 roku stare księgi jeszcze istniały. W spisie ułożonym na podstawie doniesień parafii zapisano, że dla Breitenfelde sięgają 1685 roku. Należały do parafii w Landeck, czyli Lędyczku. [198](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808/page/n15/mode/2up)
+
 ### Urząd w Krzemieniewie
 
 Akta stanu cywilnego wyszukuj pod nazwą *Standesamt Krummensee*. Porównaj lata i rodzaje akt w archiwach niemieckich ze słupskim zespołem 27/917/0. Jego opis obejmuje dwie jednostki z roku 1939. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [57](https://westpreussen.de/pages/forschungshilfen/standesamtsregister/quellen.php?ID=304) [56](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/164121)
@@ -1805,6 +1807,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 197. [„Thorner Presse” nr 97, 28 IV 1891](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_097_155429/page/n2/mode/2up) · DE  
    „das 436 Morgen große Orthmann’sche Grundstück in Breitenfelde bei Hammerstein am 29. Mai”. Zapowiedź licytacji. — Odczyt ze skanu · XII 2026
+
+198. [Richard Rose, Die Kirchenbücher der evangelischen Kirchen Ost- und West-Preussens, 1909](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808/page/n15/mode/2up) · DE  
+   Spis według urzędowych doniesień parafii, diecezja Pr.-Friedland, przypis 9: „Für Breitenfelde und Wochers reichen die Register bis 1685 zurück”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
