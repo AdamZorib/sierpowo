@@ -366,6 +366,10 @@ Wydany dwa lata po spisie wykaz szkół wymienia jednego nauczyciela, stu uczni�
 
 Trzy osoby z Sierpowa wyjeżdżały na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Dwie były z gminy, jedna z majątku. Liczby pochodzą z książki Karla Kaergera, wydanej w 1890 roku. Imion nie podaje. [201](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
+3 lipca 1887 roku po południu w Sierpowie wybuchł wielki pożar. Zaczął się w stajni Orthmanna. Był upał i silny wiatr. W krótkim czasie spłonęły zagrody Orthmanna, Gehrkego i Raddatza. Gehrke stracił trzy cenne konie i inne zwierzęta, Orthmann świnie, cielęta i owce. Sam poparzył się przy ratowaniu i leczył go lekarz. Budynki były ubezpieczone nisko, a dobytek wcale. [235](https://bibliotekacyfrowa.eu/Content/84148/90116.pdf#page=3)
+
+Orthmann stanął na nogi. W listopadzie 1889 roku wylosowano go na ławnika sądu w Czarnem. W następnym roku miał sądzić cztery razy, razem z Klamrothem z Domisławia. [236](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Jeśli to ten sam gospodarz, niedługo potem i tak stracił ziemię. Na maj 1891 roku wyznaczono licytację gospodarstwa Orthmanna.
+
 ### Czterdzieści siedem lat w jednej szkole
 
 Przed Hinzem uczył tu Samuel Orthmann. Urodził się 27 marca 1798 roku w Baldenburgu, dzisiejszym Białym Borze. Po służbie wojskowej, 11 listopada 1820 roku, zaczął uczyć w Darsen. Szkołę i kantorat w Breitenfelde objął 1 kwietnia 1824 roku. Kiedy w 1871 roku pisała o nim gazeta ze Szczecina, wciąż pracował. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
@@ -426,7 +430,13 @@ Von Benda zasiadał też w sejmiku powiatowym. W 1883 roku z dwoma innymi człon
 
 Von Benda miał na imię Kurt Robert. We wrześniu 1887 roku ogłoszono zgodę, by nazywał się von Lambrecht-Benda. Niecałe dwa lata później sprzedał Breitenfelde. [178](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202860/page/n0/mode/1up)
 
+Jeszcze za jego czasów do dworu trafiła poczta. Od 24 października 1887 roku działał tu punkt pomocniczy. Przesyłki woził wóz pocztowy, który jeździł z Czarnego do Krzemieniewa. [237](https://bibliotekacyfrowa.eu/Content/84409/90215.pdf#page=3)
+
+Cztery dni później w majątku się paliło. 28 października ogień zniszczył część budynku, w którym były piekarnia i kuźnia. Dwór miał własną sikawkę i to nią ugaszono pożar. Szkodę oceniono na około 100 marek. [238](https://bibliotekacyfrowa.eu/Content/84421/90218.pdf#page=2)
+
 W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Breitenfelde za 444 tysiące marek. Nabywcę nazwano „einem Herrn Böse”. Jeśli transakcja objęła całe 1116 hektarów znane ze spisu z 1885 roku, wypada niecałe czterysta marek za hektar. Notatka powierzchni nie podaje. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+
+Gazeta z Chojnic wiedziała o nim więcej. Böse żył dotąd z kapitału w Landsbergu nad Wartą, dzisiejszym Gorzowie Wielkopolskim, i miał przejąć majątek już na początku następnego miesiąca. Cenę podała trochę niższą, 440 tysięcy marek. [239](https://bibliotekacyfrowa.eu/Content/85067/91984.pdf#page=3) Która liczba jest właściwa, nie wiemy.
 
 ![Majątek za 444 000 marek](assets/benda89.jpg)
 
@@ -617,6 +627,12 @@ Gminny zarys historii przytacza nazwę przejściową Dobrepole i datuje używan
 
 Monitor Polski, nr 111, poz. 719, prawa kolumna. Powiat człuchowski odróżnia wieś od miejsc o podobnej nazwie. [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2)
 
+### Wieś, której już nie ma
+
+W lesie niedaleko Sierpowa stała kiedyś długa wieś, Lędyczek III. W 2001 roku reporterzy znaleźli tam fundamenty, zalaną piwnicę, zdziczały sad, resztki obory i cmentarz ogrodzony przez nadleśnictwo. Na jednej z płyt odczytali nazwisko Mathilde Hörnke z domu Schmidt. [213](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
+
+Sołtys Sierpowa, który osiadł tu z rodzicami po wojnie, zapamiętał, że nikt już tam nie mieszkał i nie było całych budynków. Kto spalił wieś, nie wiedział. Pamiętał za to, że w latach 1948–1949 cegły ze spalonych domów wywożono na budowę osiedla wojskowego w Czarnem. [213](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
+
 ### Czterdzieści cztery rodziny
 
 W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Sierpowie było 41 rodzin polskich i 3 ukraińskie. Liczby osób tabela nie podaje. [168](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
@@ -628,6 +644,8 @@ S. 181. Wiersz poniżej Mokrzenicy podaje przedwojenną nazwę Breitenfelde. [46
 ### Data poświęcenia
 
 Diecezja wskazuje 21 września 1947 roku. Przemawia za tym również wiadomość z lipca 1948 roku od administratora parafii w Uniechowie, ks. Kriegera. Już wtedy wymieniał Sierpowo pośród poświęconych kościołów. Dlatego nie przyjmujemy roku 1954 podanego w gminnym zarysie. Dziś świątynia św. Judy Tadeusza Apostoła jest filią parafii w Krzemieniewie, ustanowionej 4 sierpnia 1989 roku. [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
+
+Na początku 2010 roku proboszcz Józef Klażyński opowiadał, co zrobiono w sierpowskim kościele. Były nowe okna, droga krzyżowa i ogrodzenie, odnowiono wnętrze, część dachu i niektóre elementy wieży. To wszystko nie wystarczało. Kościół trzeba by zdaniem proboszcza rozebrać i zbudować od nowa, tak jak w Krzemieniewie, ale nie było na to pieniędzy. Msza w niedzielę zaczynała się o dwunastej, a odpust przypadał 28 października. [218](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
 
 ### Jak odczytać kartę numer dwa
 
@@ -657,13 +675,21 @@ W 1954 roku ustalono, że rada w Sierpowie ma liczyć trzynastu członków. W�
 
 W latach sześćdziesiątych rolnicy musieli sprzedawać państwu wyznaczone ilości zboża, ziemniaków i zwierząt rzeźnych. Nazywało się to obowiązkowymi dostawami. Od listopada 1964 roku urząd gromadzki w Sierpowie sam decydował o nadzwyczajnych ulgach. W powiecie człuchowskim takie prawo dostało osiem urzędów. W pozostałych gromadach decydował powiat. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up)
 
+W grudniu 1965 roku w Człuchowie świętowano siedemdziesięciolecie ruchu ludowego. Dyplomy uznania dostało 35 wieloletnich działaczy Zjednoczonego Stronnictwa Ludowego, partii zrzeszającej głównie rolników. Był wśród nich Kazimierz Firmanty z Sierpowa. [206](https://bibliotekacyfrowa.eu/Content/66077/PDF/72209.pdf#page=3)
+
 Pod koniec października 1966 roku gazeta opisała wzorcowy regulamin zespołu rolnego przygotowany dla gromady Sierpowo. Podobne zespoły miały do końca roku powstać w całym powiecie i służyć radom fachową pomocą. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
 
 ![Siedziba gromadzkiej rady](assets/gr3.jpg)
 
 Punkt 20 zawiera pełny wykaz miejscowości i wybudowań. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
+Na 7 października 1969 roku zapowiedziano przerwę w prądzie, od siódmej do piętnastej. Podłączano nową stację transformatorową. Wyłączenie objęło też Nadziejewo, Domisław, Krzemieniewo, Malinowo i Sokole. [212](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
+
+Na początku 1970 roku podano, jakie premie za wzrost skupu dostali agronomowie i przewodniczący gromad. Sierpowo było w grupie z najniższymi, od 3 do 5 tysięcy złotych na całą gromadę. W Darłowie i Sławnie wypłacono ponad 60 tysięcy. [220](https://bibliotekacyfrowa.eu/Content/70153/PDF/74981.pdf#page=3)
+
 W 1970 roku Sierpowo liczyło 280 osób. Rok później na 655 hektarów gruntów 364 użytkowało Państwowe Gospodarstwo Rolne, a 291 rolnicy indywidualni. We wsi działały szkoła, biblioteka, klub „Ruch”, sklep i Międzykółkowa Baza Maszynowa. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+W czerwcu 1972 roku na wniosek rolników z powiatu człuchowskiego przeznaczono ponad 2 miliony złotych na wiejskie wodociągi. Sierpowo było wśród sześciu wsi, w których miały powstać, obok Nadziejewa. [225](https://bibliotekacyfrowa.eu/Content/71817/PDF/77754.pdf#page=5)
 
 ![Dwie gromady w jedną](assets/gromada71.webp)
 
@@ -672,6 +698,18 @@ Paragraf 2 pkt 5 uchwały z 29 września łączy obszary Sierpowa i Wyczech w�
 ![Sierpowo w gminie Czarne](assets/gmina72.webp)
 
 Uchwała z 9 grudnia wymienia sołectwa nowej gminy. [60](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
+
+### Pustaki i kombajn
+
+Kółko rolnicze z Sierpowa uprawiało ziemię państwową, której nikt nie objął. Latem 1967 roku siało na niej rośliny na paszę i sprzedawało je rolnikom po kosztach. W powiecie najwięcej takich pól było w Sierpowie, Uniechowie i Pieniężnicy. Rolnicy chwalili również pastwiska urządzone przez kółka w okolicy Sierpowa, Domisławia i Nadziejewa. [207](https://bibliotekacyfrowa.eu/Content/66693/PDF/72705.pdf#page=5)
+
+W listopadzie 1967 roku kółko miało już nowe, obszerne pomieszczenia na maszyny. Kółka w całym powiecie wydały w 1967 roku na budowy około trzech milionów złotych. Garaże i szopy stawiały brygady z Bytowa. [208](https://bibliotekacyfrowa.eu/Content/66983/PDF/72796.pdf#page=3)
+
+Wiosną 1969 roku młodzi ze Związku Młodzieży Wiejskiej urządzili w Sierpowie boisko do piłki nożnej i siatkówki. [209](https://bibliotekacyfrowa.eu/Content/69878/PDF/74970.pdf#page=5)
+
+Latem 1969 roku kółko miało też własną wytwórnię. Zakład w Sierpowie specjalizował się w pustakach, z których rolnicy stawiali budynki. Takim wytwórniom brakowało maszyn, form i cementu. [210](https://bibliotekacyfrowa.eu/Content/69984/PDF/74846.pdf#page=4)
+
+W żniwa 1969 roku kombajn z Międzykółkowej Bazy Maszynowej w Sierpowie zebrał zboże ze 167 hektarów. Kombajny innych kółek w województwie kosiły średnio od 140 do 150 hektarów. Usługa była jednak droga. Baza w Sierpowie brała ponad 700 złotych za hektar, a baza w Turowie około 450. Rolnicy skarżyli się na takie różnice. [211](https://bibliotekacyfrowa.eu/Content/70036/PDF/74895-0001.pdf#page=5)
 
 ### Dziewięć nazw po drugiej stronie granicy
 
@@ -703,6 +741,10 @@ W 1966 roku Jan Micyk i Mieczysław Wojtaszek zamierzali urządzić tu duży s
 
 O pierwszych latach zakładu wiadomo niewiele. W marcu 1969 roku na wojewódzkiej liście biegłych od upraw ogrodniczych znalazła się osoba z tytułem magistra inżyniera mieszkająca „w Sierpowie (RSOP)”. Skrótu nie rozwinięto. Prawdopodobnie chodzi o spółdzielnię, która prowadziła sad. [86](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038527_106116520/page/n6/mode/1up)
 
+W lutym 1969 roku gospodarstwo prowadziło już szkółki drzewek owocowych i szukało do nich ogrodnika z trzyletnim stażem. Dawało mieszkanie. [219](https://bibliotekacyfrowa.eu/Content/69660/PDF/74689-0001.pdf#page=6)
+
+W czerwcu 1971 roku gospodarstwo szukało dwóch rodzin do pracy w polu. Dawało mieszkanie z centralnym ogrzewaniem. [224](https://bibliotekacyfrowa.eu/Content/70993/PDF/77232-0001.pdf#page=6)
+
 ### W sadzie brakowało czternastu pracowników
 
 Jesienią 1982 roku, w czasie zbiorów, po sadzie oprowadzali Leonardę Uljanicką inżynierowie Roman Fischer i Andrzej Gogołek. Reportaż ukazał się 7 października. Pokazywali kwatery odmian Wealthy, McIntosh, Spartan i Malinowa. Zatrudniali 36 stałych pracowników, potrzebowali już 50, a docelowo 70. Zakład planował dwa domy dla 36 rodzin i przechowalnię na tysiąc ton. Reportaż pozwala poznać zamiary, dalsze losy inwestycji wymagają sprawdzenia. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
@@ -713,15 +755,29 @@ Podczas tego spaceru uwagę reporterki kierowano także na przyszłoroczny zbió
 
 Mieszkania i chłodne miejsce na owoce trafiły dlatego do jednego planu. Bez mieszkań trudno było powiększyć stałą załogę. Bez przechowalni o terminie sprzedaży decydowało to, jak długo uda się utrzymać jakość jabłek po zbiorze. Na papierze zakład miał w przyszłości pomieścić tysiąc ton. W sezonie pomagali robotnicy sezonowi, a część owoców sprzedawano bezpośrednio zakładom pracy. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
+### Granica przez sad
+
+Trzy tygodnie po tym reportażu gazeta napisała o sadzie znacznie ostrzej. W połowie października pod drzewami leżały tony dobrych jabłek, a między rzędami rósł perz do pół metra. Autor winił nowy podział na województwa z 1975 roku. Sad sadziła spółdzielnia ze Szczecinka i tam zbudowała dla niego magazyny. Potem między Sierpowem a Szczecinkiem przeszła granica województw. Sad dostał gospodarza w Słupsku, a przechowalnie zostały po drugiej stronie. [227](https://bibliotekacyfrowa.eu/Content/3683/Image001.pdf#page=9)
+
+Sadu bronili uczniowie klasy maturalnej technikum ogrodniczego ze Słupska. Pracowali w Sierpowie przy zbiorach. Pisali, że rzadko widzieli sad tak dobrze utrzymany, a ludzi do pracy jest zdecydowanie za mało. Ratunkiem byłaby przechowalnia. Autor pozostał przy swoim zdaniu. [228](https://bibliotekacyfrowa.eu/Content/3737/Image001.pdf#page=6)
+
 ### Ile kosztowało dwadzieścia kilo jabłek
 
 We wrześniu 1983 roku w gazecie ukazała się instrukcja, jak kupować owoce i warzywa na zimę. Wśród możliwości znalazło się zamówienie jabłek bezpośrednio w Sierpowie. Za kilogram pierwszej klasy podawano dwadzieścia złotych. Tańsze jabłka można było kupić nawet po dziesięć. Gazeta wspominała również o możliwości samodzielnego zbioru. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
+
+Stocznia w Ustce wolała tej jesieni jabłka z Sierpowa niż spod Warszawy, gdzie kupowała je wcześniej. Dla załogi zamawiano 25 ton zimowych odmian. [229](https://bibliotekacyfrowa.eu/Content/3827/outimg-0001.pdf#page=7)
+
+Załogi zakładów przyjeżdżały też same zbierać owoce. Do początku października 1983 roku kupiono w Sierpowie ponad 400 ton. [230](https://bibliotekacyfrowa.eu/Content/3832/Image001.pdf#page=7)
 
 Gdyby ktoś zamówił po dwadzieścia kilogramów w każdej z tych cen, za jedną partię zapłaciłby czterysta, za drugą dwieście ówczesnych złotych. Waga dwudziestu kilogramów służy tu tylko do porównania. Oddzielnie gazeta opisywała bezpłatny dowóz przy dużych zakupach na kiermaszach w miastach. Tego udogodnienia nie przypisujemy sprzedaży na miejscu w sadzie. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
 
 ### Sklep, świetlica i turniej wsi
 
 W sierpniu 1975 roku, w środku żniw, gazeta wytknęła, że jedyny sklep w Sierpowie zamyka się o piętnastej „dla wygody sprzedawczyń”. W grudniu 1985 roku pisano o przejęciu opieki nad klubami w gminie przez koła gospodyń wiejskich. Latem 1988 roku drużyna z Sierpowa wystąpiła na boisku Skry w Bińczu w turnieju dziewięciu wsi. W ferie 1999 roku świetlica zapraszała dzieci od trzynastej do piętnastej. [49](https://bibliotekacyfrowa.eu/Content/7143/Image001.pdf#page=8) [50](https://bibliotekacyfrowa.eu/Content/79187/PDF/80729-0001.pdf#page=5) [51](https://bibliotekacyfrowa.eu/Content/7844/8091-0001.pdf#page=14) [52](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+
+Jesienią 1981 roku gazeta pokazała na zdjęciu drwala z Sierpowa, który szykował opał na zimę. Robotnicy leśni nie dostawali przydziałów węgla. Przerobił więc piece na drewno i drewnem gotował też ziemniaki dla świń. [226](https://bibliotekacyfrowa.eu/Content/3617/Image001.pdf#page=4)
+
+Zimą 1986 roku w Sierpowie można było wypożyczać książki. Biblioteka z Czarnego co miesiąc przywoziła do wiejskich punktów nowy zestaw, po 200 książek. Punkty prowadzono społecznie, a biblioteka szczególnie chwaliła Halinę Górak z Sierpowa. [232](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
 
 ### Droga, która miała w nazwie sad
 
@@ -747,25 +803,49 @@ Ten szczegół zmienia też sposób czytania planu z 1982 roku. Dekadę wcześn
 
 Sprzeciw budziła też wycinka w pałacowym parku. Sołtys Irena Zdyb interweniowała w urzędzie w Czarnem. Odpowiedziano jej, że to cięcia sanitarne, na które wydano zezwolenia. Mieszkańcy mówili co innego. Według nich wycięto okazy zdrowe, a drzewa naznaczone przez leśnika stały nadal. Bez zgody spółdzielni zniknęło też 540 topoli. Sprawa trafiła do prokuratora, który nie dopatrzył się przestępstwa. Tak przedstawia to reportaż z 1992 roku, jedyne znane nam źródło. [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
 
+### Pałac do rozbiórki, stolarnia do pracy
+
+W 2000 roku pałac miał już nowego właściciela. Zniszczony budynek długo nie znajdował nabywcy. Gmina przejęła go od Agencji Własności Rolnej Skarbu Państwa i sprzedała w trzecim przetargu. Kupił go Marek Ambroszkiewicz, który miał tu stolarnię. Jesienią 2000 roku robiono w niej galanterię ogrodową, a pracowały 43 osoby. [214](https://bibliotekacyfrowa.eu/Content/59940/66543.pdf#page=12)
+
+Pałacu nie zamierzał ratować. Projektant uznał, że przez zagrzybienie i pęknięcia ścian budynek trzeba zburzyć. W jego miejscu miało stanąć biuro z pomieszczeniami dla załogi. Pałacu nie chroniły przepisy o zabytkach, choć trzyhektarowy park tak. [214](https://bibliotekacyfrowa.eu/Content/59940/66543.pdf#page=12) Dziś dworu już nie ma. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
 ### Jeszcze raz praca w sadzie?
 
 W maju 2001 roku nazwa Sierpowo wróciła na łamy prasy przy okazji projektu Powiatowego Urzędu Pracy w Człuchowie. Wśród proponowanych zajęć dla osób bez zatrudnienia znalazła się rekultywacja sadu. W tym samym programie wymieniono remont w Człuchowie i prace w Wandzinie. Podane w artykule liczby, 400 osób do przeszkolenia i 40 pożyczek na własną działalność, dotyczą całego powiatu. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5)
 
 W chwili publikacji trwały starania o pieniądze. Projekt pokazuje, że dziewięć lat po wizycie komisji myślano o przywróceniu wartości użytkowej terenu. Pozostają do odnalezienia umowy lub sprawozdanie z wykonanych robót. Dopiero one pozwoliłyby ustalić, czy do sadu wrócili ludzie i które kwatery objęto pracami. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5) [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
 
+Jesienią 2002 roku powiat miał inny pomysł. Na kilkuset hektarach w okolicy Sierpowa chciano posadzić róże i przerabiać je na opał. Pierwsze sadzonki zapowiedziano na wiosnę 2003 roku. Starosta Aleksander Gappa mówił, że przy sadzeniu znajdzie pracę kilkudziesięciu bezrobotnych, a w przyszłym zakładzie nawet kilkaset osób. Róże miały być nawożone osadem z człuchowskiej oczyszczalni. [215](https://bibliotekacyfrowa.eu/Content/67432/PDF/74152.pdf#page=1) Czy coś posadzono, nie wiemy.
+
 ### Ostatnie roczniki miejscowej szkoły
+
+W czerwcu 1985 roku szkolna kasa oszczędności z Sierpowa była druga w województwie wśród 39 małych szkół. Wygrał Domisław. [231](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8)
 
 W zapowiedzi roku szkolnego 1986/87 Sierpowo, Bińcze i Domisław znalazły się w prasowym wykazie szkół czteroklasowych. Starsze dzieci z Sierpowa uczyły się również w Krzemieniewie. Rok później mieszkańcom trzech wsi przedstawiono nowy termin ukończenia rozbudowy szkoły w Krzemieniewie. Na zebraniach zadeklarowano wspólną pomoc przy pracach. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
 W czerwcu 1996 roku w zestawieniu dla gminy znalazły się już tylko dwie czteroklasowe filie, w Domisławiu i Bińczu. Sierpowa tam nie wymieniono. Te dwie gazety pozwalają zawęzić poszukiwania ostatniego miejscowego rocznika. Do podania roku zamknięcia szkoły potrzebny byłby jeszcze dokument gminy lub dziennik ostatniej klasy. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [74](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
 
+W sierpniu 2002 roku gazeta podsumowała cztery lata pracy rady w Czarnem. Wśród zmian w sieci szkół wymieniła likwidację szkoły w Sierpowie. Nie podała roku, a w spisie z 1996 roku tej szkoły już nie było. Może chodziło o budynek albo o formalne zamknięcie. [216](https://bibliotekacyfrowa.eu/Content/67415/PDF/74143.pdf#page=6)
+
 Latem 2001 roku dzieci ze wsi miały miejsce spotkań w świetlicy. W sierpniu zapraszano je w środy, czwartki i piątki między czternastą a szesnastą. Identyczny rozkład podano dla sąsiedniego Sokola. [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
 ### Kanalizacja, droga i dawna świetlica
 
+Wiosną 2009 roku powiat chciał przebudować całą drogę z Czarnego przez Sierpowo do Buszkowa. [222](https://bibliotekacyfrowa.eu/Content/82356/89570.pdf#page=4)
+
+Jesienią złożono wniosek o pieniądze tylko na odcinek z Czarnego do Kijna, cztery i pół kilometra. Dalsza część, przez Sierpowo, do niego nie weszła. [234](https://bibliotekacyfrowa.eu/Content/82459/89589.pdf#page=4)
+
+Na początku lutego 2010 roku droga z Krzemieniewa do Sierpowa była nieprzejezdna. Kierowca szkolnego autobusu nie chciał jechać przez zaspy i kilkanaścioro dzieci nie dotarło na lekcje w Krzemieniewie. Burmistrz uznał, że kierowca miał rację. [221](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1)
+
 Do 28 lutego 2022 roku wyznaczono odbiór kanalizacji dla Kijna, Sokola i Sierpowa. Trzy wsie dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Rok później przebudowano 860 metrów drogi z Sierpowa do Domyśla. Kosztowała 1 784 404,94 zł, z czego 1,2 miliona wyłożyło Nadleśnictwo Czarne Człuchowskie. [88](https://bip.czarne.pl/pobierz/9964) [89](https://bip.czarne.pl/pobierz/11687)
 
 W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia części dachu. Później centrum kultury zbudowało i wyposażyło nową. Kosztowała 831 916,22 zł, z czego 484 475 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia ją wśród zrealizowanych projektów. [155](https://bip.czarne.pl/dokumenty/2096) [156](https://bip.czarne.pl/dokumenty/2813)
+
+We wrześniu 2009 roku na gminnych dożynkach w Wyczechach Sierpowo wygrało konkurs na potrawy i rękodzieło. [217](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
+
+W 2010 roku Koło Gospodyń Wiejskich w Sierpowie dostało na swój projekt 1800 złotych z ogólnopolskiego programu dla małych miejscowości. [223](https://bibliotekacyfrowa.eu/Content/82634/89805.pdf#page=2)
+
+W grudniu 2010 roku, zaraz po wyborach, burmistrz zapowiadał, że w nowej kadencji będzie chciał doprowadzić do remontu świetlicy. [233](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7)
 
 W grudniu 2021 roku gmina wystawiła na sprzedaż budynek świetlicy, najpewniej tej starszej, na działkach 14 i 15. Miał 158,55 metra kwadratowego powierzchni użytkowej. W styczniu 2025 roku ogłoszono już dziewiąty przetarg. Jego wyniku nie znamy. Nie wiadomo też, czy to ta sama świetlica, do której zapraszano dzieci w 1999 i 2001 roku. [90](https://bip.czarne.pl/dokumenty/6284) [91](https://bip.czarne.pl/dokumenty/8026)
 
@@ -919,9 +999,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1887** — Szkoła Hermanna Hinza. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
+**3 VII 1887** — Pożar niszczy gospodarstwa Orthmanna, Gehrkego i Raddatza. [235](https://bibliotekacyfrowa.eu/Content/84148/90116.pdf#page=3)
+
+**24 X 1887** — We dworze rusza pomocniczy punkt pocztowy. [237](https://bibliotekacyfrowa.eu/Content/84409/90215.pdf#page=3)
+
 **22 VI 1888** — Zapowiedziana wizytacja kościoła i szkoły. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
 **VI 1889** — Von Benda sprzedaje dobra Bösemu. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
+
+**VI 1889** — Kupcem majątku jest Böse z Landsberga, dzisiejszego Gorzowa. [239](https://bibliotekacyfrowa.eu/Content/85067/91984.pdf#page=3)
 
 **1890** — Książka o robotnikach sezonowych: z Sierpowa trzy osoby wyjeżdżają „na saksy”. [201](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
@@ -967,6 +1053,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 VIII 1948** — Ósma gromada w wykazie gminy Cierznie. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
+**1948–1949** — Cegły ze spalonej wsi Lędyczek III jadą na budowę osiedla wojskowego w Czarnem. [213](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
+
 **VIII 1952** — Lokal wyborczy dla Sierpowa w Cierzniach. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
 **22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu 17. [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
@@ -997,19 +1085,31 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1968** — Gromada Sierpowo pod urzędem stanu cywilnego w Czarnem. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
+**25 IX 1969** — Gazeta podaje wynik kombajnu z bazy w Sierpowie: 167 hektarów w jedne żniwa. [211](https://bibliotekacyfrowa.eu/Content/70036/PDF/74895-0001.pdf#page=5)
+
 **1971–72** — Koniec gromady, następnie utworzenie gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 **1972** — Zmiana pokrycia dachu kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 **4 VIII 1975** — Gazeta krytykuje godziny otwarcia jedynego sklepu. [50](https://bibliotekacyfrowa.eu/Content/79187/PDF/80729-0001.pdf#page=5)
 
+**X 1981** — Robotnicy leśni nie dostają węgla. Drwal z Sierpowa pali w piecach drewnem. [226](https://bibliotekacyfrowa.eu/Content/3617/Image001.pdf#page=4)
+
 **7 X 1982** — Reportaż ze zbiorów. W sadzie rośnie ponad 60 tysięcy drzew. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
+**27 X 1982** — Gazeta krytykuje stan sadu. Magazyny na jabłka zostały w innym województwie. [227](https://bibliotekacyfrowa.eu/Content/3683/Image001.pdf#page=9)
+
+**XII 1982** — Uczniowie technikum ogrodniczego ze Słupska bronią w gazecie załogi sadu. [228](https://bibliotekacyfrowa.eu/Content/3737/Image001.pdf#page=6)
+
 **21 IX 1983** — Gazeta podaje ceny jabłek i możliwość zamawiania ich w Sierpowie. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
+
+**X 1983** — Zakłady pracy kupują w sadzie ponad 400 ton owoców. [230](https://bibliotekacyfrowa.eu/Content/3832/Image001.pdf#page=7)
 
 **XII 1985** — Prasa opisuje rolę kół gospodyń w opiece nad klubami. [49](https://bibliotekacyfrowa.eu/Content/7143/Image001.pdf#page=8)
 
 **1986** — Sierpowo w wykazie szkół czteroklasowych. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
+
+**II 1986** — We wsi działa punkt biblioteczny. Prowadzi go społecznie Halina Górak. [232](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
 
 **1987** — Trzy wsie wspierają rozbudowę szkoły. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
@@ -1029,11 +1129,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 I 1999** — Zapowiedź zajęć w świetlicy podczas ferii. [51](https://bibliotekacyfrowa.eu/Content/7844/8091-0001.pdf#page=14)
 
+**24 XI 2000** — Pałac ma nowego właściciela i jest przeznaczony do rozbiórki. Stolarnia zatrudnia 43 osoby. [214](https://bibliotekacyfrowa.eu/Content/59940/66543.pdf#page=12)
+
 **18 V 2001** — Powiatowy projekt przewiduje rekultywację sadu. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5)
 
 **10 VIII 2001** — Program wakacyjny dla dzieci w świetlicy. [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
+**31 X 2002** — Powiat zapowiada uprawę róż na opał na kilkuset hektarach koło Sierpowa. [215](https://bibliotekacyfrowa.eu/Content/67432/PDF/74152.pdf#page=1)
+
 **2003** — Urodzinowa prośba rodziny Gerdy. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+**8 I 2010** — Kościół ma nowe okna i ogrodzenie. Proboszcz mówi, że trzeba by go odbudować od podstaw. [218](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
+
+**II 2010** — Śnieg zasypuje drogę do Krzemieniewa. Dzieci nie dojeżdżają do szkoły. [221](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1)
 
 **31 III 2011** — Spis powszechny: 202 mieszkańców. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
@@ -1857,6 +1965,108 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 205. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
    1925, s. 22–23. — Odczyt ze skanu · XII 2026
+
+206. [„Głos Słupski”, Uroczyste spotkania i wieczornice](https://bibliotekacyfrowa.eu/Content/66077/PDF/72209.pdf#page=3) · PL  
+   8 XII 1965, nr 293, s. 3. Dyplomy dla działaczy ZSL w Człuchowie. — Odczyt ze skanu · XII 2026
+
+207. [„Głos Słupski”, Z życia kółek rolniczych](https://bibliotekacyfrowa.eu/Content/66693/PDF/72705.pdf#page=5) · PL  
+   27 VII 1967, nr 179, s. 5. Kółka uprawiają ziemię, której nikt nie wziął. — Odczyt ze skanu · XII 2026
+
+208. [„Głos Słupski”, Z życia kółek rolniczych](https://bibliotekacyfrowa.eu/Content/66983/PDF/72796.pdf#page=3) · PL  
+   9 XI 1967, nr 269, s. 3. Nowe pomieszczenia na maszyny kółek w powiecie. — Odczyt ze skanu · XII 2026
+
+209. [„Głos Słupski”, Młodzież melduje](https://bibliotekacyfrowa.eu/Content/69878/PDF/74970.pdf#page=5) · PL  
+   5 VI 1969, nr 142, s. 5. Co zrobiły wiejskie koła młodzieży. — Odczyt ze skanu · XII 2026
+
+210. [„Głos Słupski”, Kółkowe wytwórnie materiałów budowlanych](https://bibliotekacyfrowa.eu/Content/69984/PDF/74846.pdf#page=4) · PL  
+   7 VIII 1969, nr 205, s. 4. Zakłady kółek rolniczych, które robią pustaki. — Odczyt ze skanu · XII 2026
+
+211. [„Głos Słupski”, W kolejce po kombajn](https://bibliotekacyfrowa.eu/Content/70036/PDF/74895-0001.pdf#page=5) · PL  
+   25 IX 1969, nr 254, s. 5. Żniwa z kombajnami kółek rolniczych, wyniki i ceny. — Odczyt ze skanu · XII 2026
+
+212. [„Głos Słupski”, ogłoszenie Zakładu Energetycznego](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4) · PL  
+   6 X 1969, nr 265, s. 4. Przerwa w dostawie prądu z powodu nowej stacji transformatorowej. — Odczyt ze skanu · XII 2026
+
+213. [„Dziennik Człuchowski”, Miejscowość z przeszłością](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4) · PL  
+   2 III 2001, nr 9, s. 4. Reportaż Piotra Furtaka i Doroty Fudali o spalonej wsi Lędyczek III. — Odczyt ze skanu · XII 2026
+
+214. [„Dziennik Człuchowski”, Zabytkowy zakład pracy](https://bibliotekacyfrowa.eu/Content/59940/66543.pdf#page=12) · PL  
+   24 XI 2000, nr 47, s. 12. Pałac w Sierpowie po sprzedaży i plany stolarni. — Odczyt ze skanu · XII 2026
+
+215. [„Dziennik Człuchowski”, Różany interes](https://bibliotekacyfrowa.eu/Content/67432/PDF/74152.pdf#page=1) · PL  
+   31 X 2002, nr 44, s. 1. Plan uprawy róż na opał koło Sierpowa. — Odczyt ze skanu · XII 2026
+
+216. [„Dziennik Człuchowski”, Zrobili dużo, choć bieda](https://bibliotekacyfrowa.eu/Content/67415/PDF/74143.pdf#page=6) · PL  
+   30 VIII 2002, nr 35, s. 6. Podsumowanie kadencji rady w Czarnem. — Odczyt ze skanu · XII 2026
+
+217. [„Dziennik Człuchowski”, Dożynki z pierogiem w tle](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8) · PL  
+   18 IX 2009, nr 38, s. 8. Konkursy na wieniec, potrawy i rękodzieło. — Odczyt ze skanu · XII 2026
+
+218. [„Dziennik Człuchowski”, Nasze parafie: Krzemieniewo](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11) · PL  
+   8 I 2010, nr 1, s. 11. Rozmowa z ks. Józefem Klażyńskim o kościołach parafii. — Odczyt ze skanu · XII 2026
+
+219. [„Głos Słupski”, ogłoszenie gospodarstwa RSOP Sierpowo](https://bibliotekacyfrowa.eu/Content/69660/PDF/74689-0001.pdf#page=6) · PL  
+   11 II 1969, nr 36, s. 6. Praca przy szkółkach drzewek owocowych. — Odczyt ze skanu · XII 2026
+
+220. [„Głos Słupski”, o premiach dla rolniczej służby gromad](https://bibliotekacyfrowa.eu/Content/70153/PDF/74981.pdf#page=3) · PL  
+   2 I 1970, nr 2, s. 3. Kto dostał najwięcej, a kto najmniej. — Odczyt ze skanu · XII 2026
+
+221. [„Dziennik Człuchowski”, o śnieżycach i odwołanych lekcjach](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1) · PL  
+   5 II 2010, nr 5, s. 1. Zasypane drogi w powiecie. — Odczyt ze skanu · XII 2026
+
+222. [„Dziennik Człuchowski”, W kolejce po schetynówki](https://bibliotekacyfrowa.eu/Content/82356/89570.pdf#page=4) · PL  
+   29 V 2009, nr 22, s. 4. Które drogi powiat i gminy chcą przebudować. — Odczyt ze skanu · XII 2026
+
+223. [„Dziennik Człuchowski”, o grantach na dziewiętnaście projektów](https://bibliotekacyfrowa.eu/Content/82634/89805.pdf#page=2) · PL  
+   9 VII 2010, nr 27, s. 2. Kto dostał pieniądze z programu „Działaj lokalnie”. — Odczyt ze skanu · XII 2026
+
+224. [„Głos Słupski”, ogłoszenie Gospodarstwa Rolno-Ogrodniczego w Sierpowie](https://bibliotekacyfrowa.eu/Content/70993/PDF/77232-0001.pdf#page=6) · PL  
+   4 VI 1971, nr 155, s. 6. Praca w polu dla dwóch rodzin. Tekst cyfrowy, data według numeru. — Odczyt ze skanu · XII 2026
+
+225. [„Głos Słupski”, o pieniądzach z Funduszu Rozwoju Rolnictwa](https://bibliotekacyfrowa.eu/Content/71817/PDF/77754.pdf#page=5) · PL  
+   7 VI 1972, nr 159, s. 5. Budowa wodociągów w powiecie człuchowskim. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+226. [„Głos Pomorza”, Palą w piecach drewnem](https://bibliotekacyfrowa.eu/Content/3617/Image001.pdf#page=4) · PL  
+   27 X 1981, nr 214, s. 4. Zdjęcie drwala z Sierpowa z zapasem opału na zimę. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+227. [„Głos Pomorza”, Żal serce ściska](https://bibliotekacyfrowa.eu/Content/3683/Image001.pdf#page=9) · PL  
+   27 X 1982, nr 212, s. 9. Krytyka stanu sadu w Sierpowie. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+228. [„Głos Pomorza”, odpowiedź na krytykę sadu w Sierpowie](https://bibliotekacyfrowa.eu/Content/3737/Image001.pdf#page=6) · PL  
+   27 XII 1982, nr 255, s. 6. List uczniów technikum ogrodniczego ze Słupska. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+229. [„Głos Pomorza”, Stoczniowcy kupują w Sierpowie, korabiowcy wolą w Grójcu](https://bibliotekacyfrowa.eu/Content/3827/outimg-0001.pdf#page=7) · PL  
+   28 IX 1983, nr 229, s. 7. Zimowe zapasy dla załóg w Ustce. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+230. [„Głos Pomorza”, Owocowe zagłębie](https://bibliotekacyfrowa.eu/Content/3832/Image001.pdf#page=7) · PL  
+   4 X 1983, nr 234, s. 7. Zaproszenie na zbiory do Sierpowa. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+231. [„Głos Pomorza”, o konkursie szkolnych kas oszczędności](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8) · PL  
+   21 VI 1985, nr 143, s. 8. Wyniki wojewódzkie. Tekst cyfrowy. — Odczyt ze skanu · XII 2026
+
+232. [„Głos Pomorza”, o bibliotece w Czarnem](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8) · PL  
+   6 II 1986, s. 8. Punkty biblioteczne we wsiach gminy. — Odczyt ze skanu · XII 2026
+
+233. [„Dziennik Człuchowski”, Bez zmian u sterów w gminach](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7) · PL  
+   10 XII 2010, nr 49, s. 7. Plany burmistrza Czarnego po wyborach. — Odczyt ze skanu · XII 2026
+
+234. [„Dziennik Człuchowski”, Stają w kolejce po schetynówki](https://bibliotekacyfrowa.eu/Content/82459/89589.pdf#page=4) · PL  
+   9 X 2009, nr 41, s. 4. Wnioski powiatu o pieniądze na drogi. — Odczyt ze skanu · XII 2026
+
+235. [„Konitzer Tageblatt”, Pożar trzech gospodarstw](https://bibliotekacyfrowa.eu/Content/84148/90116.pdf#page=3) · DE  
+   6 VII 1887, nr 154, s. 3. Korespondencja z Czarnego o pożarze w Sierpowie. — Odczyt ze skanu · XII 2026
+
+236. [„Konitzer Tageblatt”, Ławnicy sądu w Czarnem na 1890 rok](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) · DE  
+   13 XI 1889, nr 266, s. 3. Wyniki losowania ławników. — Odczyt ze skanu · XII 2026
+
+237. [„Konitzer Tageblatt”, Punkt pocztowy we dworze](https://bibliotekacyfrowa.eu/Content/84409/90215.pdf#page=3) · DE  
+   29 X 1887, nr 253, s. 3. Otwarcie pomocniczej placówki pocztowej. — Odczyt ze skanu · XII 2026
+
+238. [„Konitzer Tageblatt”, Pożar piekarni i kuźni](https://bibliotekacyfrowa.eu/Content/84421/90218.pdf#page=2) · DE  
+   2 XI 1887, nr 256, s. 2. Wiadomość z Człuchowa o pożarze w majątku. — Odczyt ze skanu · XII 2026
+
+239. [„Konitzer Tageblatt”, Böse z Landsberga kupuje Breitenfelde](https://bibliotekacyfrowa.eu/Content/85067/91984.pdf#page=3) · DE  
+   19 VI 1889, nr 140, s. 3. Wiadomość z Czarnego o sprzedaży majątku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
