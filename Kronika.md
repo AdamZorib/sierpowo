@@ -1780,7 +1780,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 72–73, nr 112: szkoła w Breitenfelde, budowa 1892–1893, rzut, wymiary, materiały i koszty. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 193. [Amtsblatt der Königlichen Regierung zu Marienwerder, lipiec 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301) · DE  
-   Ogłoszenie z 13 VII 1900 roku: nauczyciel Hinz z Breitenfelde urzędnikiem stanu cywilnego okręgu Krummensee. Odczyt z tekstu cyfrowego. — Odczyt ze skanu · XII 2026
+   S. 281: ogłoszenie z 21 VII 1900 roku, nauczyciel Hinz z Breitenfelde urzędnikiem stanu cywilnego okręgu Krummensee. Odczyt ze skanu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
