@@ -26,7 +26,7 @@ Gospodarze wielokrotnie skarżyli się na niedobór gruntów i przewóz ziarna.
 
 Nr 132, s. 143. Dokument przytacza wcześniejsze nadanie i wyjaśnia zmianę powinności. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Od tej pory zamiast ziarna przypadało po 16 skojców od włóki, a obowiązek jego transportu zniesiono. Gdyby następny pomiar wykazał więcej ziemi, nadwyżka miała zostać przy mieszkańcach. Niedoboru zakon nie zamierzał wyrównywać. Przy stałej stawce rachunek dawałby 792 skojce. To wyliczenie, nie pokwitowanie wpłaty. Nie ma podstaw, aby wraz z podwodą skreślić wszystkie pozostałe świadczenia. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Od tej pory zamiast ziarna przypadało po 16 skojców, czyli drobnych jednostek pieniądza, od włóki, a obowiązek jego transportu zniesiono. Gdyby następny pomiar wykazał więcej ziemi, nadwyżka miała zostać przy mieszkańcach. Niedoboru zakon nie zamierzał wyrównywać. Przy stałej stawce rachunek dawałby 792 skojce. To wyliczenie, nie pokwitowanie wpłaty. Zniesiono obowiązek wożenia ziarna. Nie znaczy to, że zniknęły wszystkie inne powinności. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Pół wieku później nie miał kto płacić. W 1433 roku kraj niszczyli husyci, a po nich wpadali Pomorzanie. Kiedy w 1437 roku komisja zakonna objechała komturię człuchowską, w Breitenfelde wszystkie gospodarstwa stały puste. Pisze o tym historyk Karl Kasiske. Kiedy ludzie wrócili, nie wiemy. [138](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35313.24054815/page/n51/mode/1up)
 
@@ -202,6 +202,10 @@ Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [28](https://commons.wikimedia.org
 
 W 1789 roku topografia Goldbecka notowała 29 dymów, czyli domów z paleniskiem. Słownik Mützella z 1821 roku rozdzielał już 141 osób w majątku głównym, 13 w folwarku i pięć przy młynie. Po uwłaszczeniu gospodarze powiększyli swoje grunty w wyniku częściowej parcelacji z 1856 roku. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up) [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) [3](https://czarne.pl/solectwo-sierpowo.html)
 
+Razem Mützell doliczył się 159 mieszkańców. Tyle samo podaje atlas, ale pod rokiem 1818. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
+Leksykon Huhna, w tomie z 1848 roku, rozdziela te same trzy miejsca. W majątku z kościołem jest 28 domów i 227 osób, w folwarku trzy domy i 32 osoby, w młynie siedem osób. Razem 266. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up)
+
 W czerwcu 1841 roku w Breitenfelde trwał wykup powinności wobec dworu. Prowadził go komisarz Märtins z Człuchowa. Kto miał w tej sprawie jakieś prawa, a nie został wezwany, mógł się zgłosić do 27 sierpnia. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
 
 Siedem lat później ten sam komisarz prowadził w Breitenfelde następną sprawę, podział pastwisk. Rejencja ogłosiła to 3 maja 1848 roku. Nie wiedziała jeszcze na pewno, komu przysługują prawa, dlatego pominięci mogli się zgłosić do 1 lipca. Wyniku podziału nie znamy. [146](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n409/mode/1up)
@@ -219,10 +223,6 @@ Zanim książka wyszła, wieś zmieniła pana. Na końcu tomu, wśród poprawek,
 Goldbeck, uzupełnienia, s. 284. Poprawka do strony 77, wiersz 14. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
 W tym samym czasie pojawia się jeszcze jedna rodzina. Herbarz Leopolda von Ledebura przypisuje Breitenfelde Girtom, zwanym von Gerhard. W lutym 1785 roku król potwierdził szlachectwo dwóm braciom: rotmistrzowi huzarów Friedrichowi Wilhelmowi i Heinrichowi Bernhardowi Siegfriedowi. Przy rodzinie stoją cztery majątki, w tym dwa z powiatu człuchowskiego, Breitenfelde i Lanken. Dat przy nich nie ma. Może Girtowie mieli wieś po Fahrenheidzie, ale to tylko domysł. [131](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n272/mode/1up)
-
-Trzy liczby Mützella dają razem 159 mieszkańców. Tyle samo podaje atlas, ale pod rokiem 1818. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
-
-Leksykon Huhna, w tomie z 1848 roku, rozdziela te same trzy miejsca. W majątku z kościołem jest 28 domów i 227 osób, w folwarku trzy domy i 32 osoby, w młynie siedem osób. Razem 266. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up)
 
 Następne pewne nazwisko pochodzi dopiero z 1833 roku. We wrześniu rejencja w Kwidzynie publicznie podziękowała panu Güterbockowi, właścicielowi dóbr Breitenfelde w powiecie człuchowskim. Podarował kościołowi 20 mórg ziemi i obrus na ołtarz. Dzieciom szkolnym kupił książki, a na przelanie dzwonu dał znaczną sumę. Kazał też zbudować dobry budynek szkoły. Imienia dziennik nie podaje. Kiedy Güterbock kupił dobra, nie wiemy. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
 
@@ -250,13 +250,11 @@ Słownik Mützella z 1821 roku, s. 169, poz. 4536–4538. Liczby mieszkańców 
 
 W lutym 1807 roku wojska Napoleona ciągnęły pod Gdańsk. Dywizja z Badenii szła ze Szczecinka przez Człuchów i Chojnice, a przed nią legia złożona z Polaków. Badeński generał von Cloßmann skarżył się na legię. Pisał, że tam, skąd odchodzi, zostają tylko ślady spustoszenia. Na nocleg wojsko schodziło nieraz trzy, cztery godziny w bok od rozjeżdżonej drogi. [148](https://archive.org/details/bub_gb_QuugAAAAMAAJ/page/n46/mode/1up)
 
-Dwa lata później wracało tędy pruskie wojsko. 21 stycznia 1809 roku hrabia Henckel von Donnersmarck przeszedł ze swoją kompanią przez Czarne i stanął na noc w folwarku Breitenfelde, najpewniej w Sierpowie. Następnego dnia ruszył do Szczecinka. [188](https://www.digitale-sammlungen.de/de/view/bsb10063749?page=89)
-
 Czarne leży między Szczecinkiem a Człuchowem, więc dywizja najpewniej przeszła niedaleko. Czy ktoś nocował w Sierpowie, książka nie mówi. Generał pisał o sojusznikach, z którymi szedł. Głosu mieszkańców nie znamy.
 
-Dwa lata później nocował tu najpewniej pruski oficer, hrabia Henckel von Donnersmarck. W styczniu 1809 roku prowadził kompanię spod Królewca na Pomorze. We wspomnieniach zapisał, że 21 stycznia doszedł spod Człuchowa „przez Hammerstein do folwarku Breitenfelde”, a następnego dnia ruszył na Szczecinek. Więcej o tym postoju nie napisał. [185](https://www.digitale-sammlungen.de/de/view/bsb11414840?page=85)
+Dwa lata później nocował tu najpewniej pruski oficer, hrabia Henckel von Donnersmarck. W styczniu 1809 roku prowadził kompanię spod Królewca na Pomorze. We wspomnieniach zapisał, że 21 stycznia doszedł spod Człuchowa „przez Hammerstein do folwarku Breitenfelde”, a następnego dnia ruszył na Szczecinek. [188](https://www.digitale-sammlungen.de/de/view/bsb10063749?page=89) Więcej o tym postoju nie napisał. [185](https://www.digitale-sammlungen.de/de/view/bsb11414840?page=85)
 
-Sześć lat później Prusy powołały obronę krajową, Landwehrę. Sierpowo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [149](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
+W 1813 roku Prusy powołały obronę krajową, Landwehrę. Sierpowo leżało wtedy w powiecie chojnickim. Miał on wystawić 1700 piechurów i 140 jeźdźców. Losowanie zaczęło się 19 kwietnia 1813 roku. 24 maja pięć kompanii zebrało się w Hammersteinie, dzisiejszym Czarnem, i utworzyło batalion kapitana von Czarneckiego. [149](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
 Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o wsiach polskojęzycznych. W niemieckich częściach powiatu ludzie stawili się przeważnie bez przymusu. W nocy z 19 na 20 czerwca urządzono obławę. W całym powiecie zatrzymano 372 Polaków i 62 Niemców, a w następnych dniach jeszcze około 60 osób. Ludzi było już zresztą mniej. W pięciu powiatach na zachód od Wisły od 1811 do marca 1813 roku ubyło ich około 18 tysięcy. Kto z Sierpowa trafił do Landwehry, nie wiemy. [149](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_031_21_252542/page/n155/mode/1up)
 
@@ -264,7 +262,7 @@ Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o
 
 Około 1800 roku na południowy wschód od zabudowy wiejskiej powstał folwark. Drogą od dworu dochodziło się do alei bukowej. Po jednej stronie były lipy tworzące altanę, po drugiej prostokątna polana. Na sad i warzywnik przeznaczono południową część ogrodu. Późniejszy dwór z przełomu XIX i XX wieku został w ostatnich latach rozebrany i zastąpiony współczesnym domem. Z gminnego opracowania znamy jeszcze układ parku. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
-W księgach adresowych i wykazach właścicieli pojawiają się kolejno nazwiska Böse, Pauly i Steffen. Przed nimi był jeszcze ktoś. W szkolnym wykazie z 1887 roku jako właściciel dóbr rycerskich figuruje von Benda. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) Podaje go też książka adresowa z 1885 roku. [119](https://archive.org/details/17524144128888bsb-11654085) Bösego znajdziemy w 1894 roku, przy majątku liczącym 1116 hektarów. W 1906 roku odnotowano Wilhelma Bösego, w 1909 Oskara Pauly’ego, a w 1922 Christopha Steffena. Również w tych zestawieniach zmienia się wielkość majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+W księgach adresowych i wykazach właścicieli pojawiają się kolejno nazwiska Böse, Pauly i Steffen. Przed nimi, w szkolnym wykazie z 1887 roku jako właściciel dóbr rycerskich figuruje von Benda. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) Podaje go też książka adresowa z 1885 roku. [119](https://archive.org/details/17524144128888bsb-11654085) Bösego znajdziemy w 1894 roku, przy majątku liczącym 1116 hektarów. W 1906 roku odnotowano Wilhelma Bösego, w 1909 Oskara Pauly’ego, a w 1922 Christopha Steffena. Również w tych zestawieniach zmienia się wielkość majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 ![Aleje, klomb i warzywnik](assets/plan32.jpg)
 
@@ -354,7 +352,7 @@ Przed Hinzem uczył tu Samuel Orthmann. Urodził się 27 marca 1798 roku w Bald
 
 Rok przed przyjściem Orthmanna szkoła zamówiła niezwykłą książkę. W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Breitenfelde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [191](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
-21 marca 1871 roku obchodzono jego pięćdziesięciolecie. Pochód ruszył ze szkoły do kościoła ze śpiewem i przy biciu dzwonów. Kazanie wygłosił pastor Hartwich z Lędyczka. Wręczył też jubilatowi przyznanego przez króla Orła Orderu Domowego Hohenzollernów. Nauczyciele podarowali mu fotel. Przy stole wznoszono toasty, jeden za syna, który nie wrócił jeszcze z wojny z Francją. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
+21 marca 1871 roku obchodzono pięćdziesięciolecie pracy Orthmanna. Pochód ruszył ze szkoły do kościoła ze śpiewem i przy biciu dzwonów. Kazanie wygłosił pastor Hartwich z Lędyczka. Wręczył też jubilatowi przyznanego przez króla Orła Orderu Domowego Hohenzollernów. Nauczyciele podarowali mu fotel. Przy stole wznoszono toasty, jeden za syna, który nie wrócił jeszcze z wojny z Francją. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 Gustav Daniel Natango Hartwich był pastorem w Lędyczku od niedawna. Powołano go jesienią 1866 roku, także do kościołów w Breitenfelde i Crummensee. Wcześniej był rektorem w Mewe, dzisiejszym Gniewie. [166](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338)
 
@@ -442,7 +440,9 @@ Przy Breitenfelder Mühle stała elektrownia, która zasilała majątki i wsie 
 
 Fragment planu z 1907 r. Czarny kwadrat to elektrownia, gruba linia to przewody wysokiego napięcia, czarne koło to transformator. [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
-Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. Miasto Hammerstein, dzisiejsze Czarne, zobowiązało się brać od niej prąd przez dwadzieścia lat. Elektrownia przejęła siłę wody starego młyna. Młyn był spalony. Autor pracy o spółdzielniach pisze o nim „in einer abgebrannten Mühle an der Küddow”. Kiedy wybuchł pożar, nie podaje. Najpewniej chodzi o ogień z 10 sierpnia 1895 roku. Tego dnia, według gazety z Grudziądza, spaliła się „Breitenfelder Wassermühle” pod Czarnem. Przyczyny gazeta nie podała. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up) Inżynier Adolf Ludin opisał ją w 1913 roku. Dawny jaz piętrzył wodę o 0,9 metra. Nowy stopień zbudowano kilometr niżej i miał 2,6 metra spadu. Z właścicielami łąk toczyły się długie i kosztowne spory. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
+Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. Miasto Hammerstein, dzisiejsze Czarne, zobowiązało się brać od niej prąd przez dwadzieścia lat. Elektrownia przejęła siłę wody starego młyna. Młyn był spalony. Autor pracy o spółdzielniach pisze o nim „in einer abgebrannten Mühle an der Küddow”. Kiedy wybuchł pożar, nie podaje. Najpewniej chodzi o ogień z 10 sierpnia 1895 roku. Tego dnia, według gazety z Grudziądza, spaliła się „Breitenfelder Wassermühle” pod Czarnem. Przyczyny gazeta nie podała. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up)
+
+Elektrownię opisał w 1913 roku inżynier Adolf Ludin. Dawny jaz piętrzył wodę o 0,9 metra. Nowy stopień zbudowano kilometr niżej i miał 2,6 metra spadu. Z właścicielami łąk toczyły się długie i kosztowne spory. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
 
 Elektrownia ruszyła 1 stycznia 1904 roku. W marcu 1908 roku nosiła już nazwę Lottin, od dzisiejszego Lotynia, i była spółdzielnią. W inwestycję włożono 690 tysięcy marek. Statystyka wymienia Breitenfelde wśród miejscowości, które dostawały stąd prąd. Nie wiemy, czy chodziło o wieś, dwór, czy sam młyn. Na planie z 1907 roku linia omija wieś od zachodu i północy, a przy zabudowaniach Breitenfelde nie ma transformatora. Według Ludina ten układ sieci pokazuje stan z 1 lipca 1906 roku. [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up) [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
@@ -502,7 +502,7 @@ Sąd w Chojnicach uznał czyn za bardzo ciężki, niemal graniczący z zabójs
 
 Ogłoszenie z 17 października 1915 r. Tego dnia w parku śpiewali jeńcy. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up) [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
-Wojskowy obóz z tej wiadomości działał podczas pierwszej wojny światowej. Użycie późniejszej nazwy Stalag II B przeniosłoby historię o całe pokolenie. Gazeta mówi o parku majątku. Z zachowanego opisu zieleni nie sposób wskazać konkretnej alei, przy której wydarzyła się tragedia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+Wojskowy obóz z tej wiadomości działał podczas pierwszej wojny światowej. To nie Stalag II B z następnej wojny. Gazeta mówi o parku majątku. Z zachowanego opisu zieleni nie sposób wskazać konkretnej alei, przy której wydarzyła się tragedia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 ### Breitenfelde na listach strat
 
@@ -561,7 +561,7 @@ W 1942 roku abonentów z Breitenfelde trzeba szukać pod dwiema centralami. Tr
 
 W zestawieniu na 1 stycznia 1945 roku wieś figuruje jeszcze jako Breitenfelde w okręgu Krummensee, w powiecie Schlochau. Po wojnie miejscowość znalazła się w granicach Polski. Zmiana ludności, w tym przymusowe wyjazdy Niemców i przyjazd polskich osadników, pozostawiła w rodzinnych archiwach dwie różne perspektywy. Brakuje tu wciąż datowanych relacji z pierwszych tygodni w samej wsi. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html) [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
-Dla samej wsi nie znamy liczb, ale znamy je dla powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [189](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [190](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [189](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [190](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
 ### Majątek w planie natarcia
 
@@ -607,7 +607,7 @@ Diecezja wskazuje 21 września 1947 roku. Przemawia za tym również wiadomość
 
 W rozporządzeniu z 22 sierpnia 1953 roku Sierpowo występuje w jednym szeregu z Sokolem i Krzemieniewem. Przy każdej nazwie stoi liczba. Sierpowo ma numer 17, Sokole 53, Krzemieniewo 117. Są to numery obrębów. Dokument wymienia w tym miejscu tylko południowo-zachodnią część karty 2 tych obrębów, którą włączano do gminy Szczecinek. [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
-To ważne przy lekturze późniejszego opracowania o zmianach granic powiatu. W krótkim streszczeniu łatwo zgubić słowa o części karty. Gdyby przenieść całą wieś na drugą stronę granicy, trudno byłoby zrozumieć, dlaczego w kolejnym roku pojawia się jako siedziba rady w powiecie człuchowskim. [72](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3) [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2) [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+Granica zabrała więc tylko kawałek pól. Sama wieś została w powiecie człuchowskim i rok później była tu siedzibą rady. [72](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf#page=3) [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2) [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 ![Sierpowo nr 17 w punkcie czwartym](assets/granica53.jpg)
 
@@ -615,11 +615,11 @@ Dziennik Ustaw z 1953 roku, s. 312. Słowa o części karty 2 poprzedzają naz
 
 ### Do rady w Sierpowie
 
-W 1954 roku właśnie tu wyznaczono siedzibę gromadzkiej rady narodowej dla Sierpowa, Sokola, Domisławia i Krzemieniewa oraz Lędyczka Leśnego z wybudowaniami. Pod koniec października 1966 roku gazeta opisała wzorcowy regulamin zespołu rolnego przygotowany dla gromady Sierpowo. Podobne zespoły miały do końca roku powstać w całym powiecie i służyć radom fachową pomocą. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
+W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [174](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
 
 W 1952 roku po ważne sprawy jeździło się jeszcze do Cierzni. Tam, w siedzibie gminnej rady, wyznaczono mieszkańcom Sierpowa lokal na wybory do Sejmu. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
-Rok wcześniej, w maju 1951 roku, wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyczku, od 15 do 17 maja. Za używanie w handlu niesprawdzonych groziła grzywna do 1500 złotych, areszt do sześciu tygodni albo obie kary naraz. [174](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up)
+W 1954 roku właśnie tu wyznaczono siedzibę gromadzkiej rady narodowej dla Sierpowa, Sokola, Domisławia i Krzemieniewa oraz Lędyczka Leśnego z wybudowaniami. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 W spisie telefonów na 1954 rok jest sołtys Sierpowa. Miał numer 4 w sieci Domisław. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [170](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
 
@@ -630,6 +630,8 @@ We wsi działała spółdzielnia produkcyjna „Nowy Rolnik”. W kwietniu 1957 
 W 1954 roku ustalono, że rada w Sierpowie ma liczyć trzynastu członków. W grudniu 1957 roku wyznaczono jej piętnaście miejsc. [175](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) [176](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up) Tę samą liczbę podano w 1965 roku. Tyle samo miały wtedy Brzezie i Wyczechy, najmniej w powiecie. Cztery lata później liczbę miejsc w Sierpowie zwiększono do siedemnastu. [84](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116287/page/n1/mode/1up) [85](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038527_106116524/page/n2/mode/1up)
 
 W latach sześćdziesiątych rolnicy musieli sprzedawać państwu wyznaczone ilości zboża, ziemniaków i zwierząt rzeźnych. Nazywało się to obowiązkowymi dostawami. Od listopada 1964 roku urząd gromadzki w Sierpowie sam decydował o nadzwyczajnych ulgach. W powiecie człuchowskim takie prawo dostało osiem urzędów. W pozostałych gromadach decydował powiat. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up)
+
+Pod koniec października 1966 roku gazeta opisała wzorcowy regulamin zespołu rolnego przygotowany dla gromady Sierpowo. Podobne zespoły miały do końca roku powstać w całym powiecie i służyć radom fachową pomocą. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
 
 ![Siedziba gromadzkiej rady](assets/gr3.jpg)
 
@@ -697,7 +699,7 @@ W sierpniu 1975 roku, w środku żniw, gazeta wytknęła, że jedyny sklep w 
 
 ### Droga, która miała w nazwie sad
 
-29 grudnia 1987 roku rada narodowa w Czarnem zaliczyła do dróg zakładowych trasę o numerze 39 06 122 Z. Uchwałę ogłoszono w lipcu 1988 roku. Droga biegła od Sierpowa przez Zakład Sadowniczy do drogi zapisanej w druku jako 49 483, zapewne 39 483, bo tak podano ją w innych pozycjach tego wykazu. Jako zarządcę wpisano sam zakład. To on odpowiadał więc za stan dojazdu. [69](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
+29 grudnia 1987 roku rada narodowa w Czarnem zaliczyła do dróg zakładowych drogę z Sierpowa przez Zakład Sadowniczy. Uchwałę ogłoszono w lipcu 1988 roku. Jako zarządcę wpisano sam zakład. To on odpowiadał więc za stan dojazdu. [69](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
 
 ![Dojazd do Zakładu Sadowniczego](assets/trakt88.jpg)
 
@@ -737,9 +739,9 @@ Latem 2001 roku dzieci ze wsi miały miejsce spotkań w świetlicy. W sierpniu
 
 Do 28 lutego 2022 roku wyznaczono odbiór kanalizacji dla Kijna, Sokola i Sierpowa. Trzy wsie dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Rok później przebudowano 860 metrów drogi z Sierpowa do Domyśla. Kosztowała 1 784 404,94 zł, z czego 1,2 miliona wyłożyło Nadleśnictwo Czarne Człuchowskie. [88](https://bip.czarne.pl/pobierz/9964) [89](https://bip.czarne.pl/pobierz/11687)
 
-W grudniu 2021 roku gmina wystawiła na sprzedaż budynek świetlicy wiejskiej na działkach 14 i 15. Miał 158,55 metra kwadratowego powierzchni użytkowej. W styczniu 2025 roku ogłoszono już dziewiąty przetarg. Jego wyniku nie znamy. Nie wiadomo też, czy to ta sama świetlica, do której zapraszano dzieci w 1999 i 2001 roku. [90](https://bip.czarne.pl/dokumenty/6284) [91](https://bip.czarne.pl/dokumenty/8026)
+W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia części dachu. Później centrum kultury zbudowało i wyposażyło nową. Kosztowała 831 916,22 zł, z czego 484 475 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia ją wśród zrealizowanych projektów. [155](https://bip.czarne.pl/dokumenty/2096) [156](https://bip.czarne.pl/dokumenty/2813)
 
-W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia części dachu. Później centrum kultury zbudowało i wyposażyło nową. Kosztowała 831 916,22 zł, z czego 484 475 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia ją wśród zrealizowanych projektów. Na sprzedaż trafił więc najpewniej starszy budynek. [155](https://bip.czarne.pl/dokumenty/2096) [156](https://bip.czarne.pl/dokumenty/2813)
+W grudniu 2021 roku gmina wystawiła na sprzedaż budynek świetlicy, najpewniej tej starszej, na działkach 14 i 15. Miał 158,55 metra kwadratowego powierzchni użytkowej. W styczniu 2025 roku ogłoszono już dziewiąty przetarg. Jego wyniku nie znamy. Nie wiadomo też, czy to ta sama świetlica, do której zapraszano dzieci w 1999 i 2001 roku. [90](https://bip.czarne.pl/dokumenty/6284) [91](https://bip.czarne.pl/dokumenty/8026)
 
 ### Dokąd jadą dzieci?
 
@@ -755,7 +757,7 @@ Raport o stanie gminy za 2025 rok. Wiersz Sierpowa warto porównać z sąsiedn
 
 Łącznie z obu miejscowości dowożono najpierw 14, później dziewięcioro uczniów. [63](https://bip.czarne.pl/pobierz/13669#page=14)
 
-27 kwietnia 2026 roku Rada Miejska w Czarnem uchwaliła likwidację szkoły z dniem 31 sierpnia. W dokumencie zapisano możliwość dalszej nauki w Czarnem lub Wyczechach oraz bezpłatny dowóz i opiekę w drodze. Uchwała nie mówi, którą szkołę wybrały poszczególne rodziny. [64](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+27 kwietnia 2026 roku Rada Miejska w Czarnem uchwaliła likwidację szkoły w Krzemieniewie z dniem 31 sierpnia. W dokumencie zapisano możliwość dalszej nauki w Czarnem lub Wyczechach oraz bezpłatny dowóz i opiekę w drodze. Uchwała nie mówi, którą szkołę wybrały poszczególne rodziny. [64](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
 
 ![Ostatni dzień sierpnia](assets/uch1.jpg)
 
@@ -763,7 +765,7 @@ Uchwała nr 0007.20.2026. Termin likwidacji i organizacja dalszej nauki. [64](h
 
 ### Widok, który ma pozostać
 
-1 sierpnia 2025 roku rada uchwaliła miejscowy plan dla obszaru farmy wiatrowej w gminie Czarne. Dla Sierpowa określono w nim dwa kierunki, z których ma pozostać niezakłócony widok na kościół. Jeden prowadzi z drogi powiatowej 2539, drugi z gminnej 232107. Na niebieskiej tabliczce sfotografowanej w 2016 roku dwie linie wystarczyły, żeby zapisać adres. [55](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=9) [30](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(13).JPG)
+1 sierpnia 2025 roku rada uchwaliła miejscowy plan dla obszaru farmy wiatrowej w gminie Czarne. Dla Sierpowa określono w nim dwa kierunki, z których ma pozostać niezakłócony widok na kościół. Jeden prowadzi z drogi powiatowej, drugi z gminnej. Na zdjęciu z 2016 roku widać niebieską tabliczkę z adresem. [55](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=9) [30](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(13).JPG)
 
 ![Dwa widoki na wieżę](assets/in09.jpg)
 
