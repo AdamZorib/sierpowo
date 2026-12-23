@@ -146,7 +146,7 @@ Zachowaliśmy pisownię indeksu w przykładach Gotfrid Meier, Peter Roeglien, J
 
 ## 1410–1947 · Parafia, która przeniosła się do Lędyczka
 
-W średniowieczu zarezerwowano ziemię dla plebana. W 1410 roku dziekan Mikołaj wymienił kościół w dekanacie chojnickim. W drugiej połowie XVI wieku opiekę nad miejscowymi ewangelikami objął z woli Piotra Borna Mateusz Ludolffus. W 1578 roku Sierpowo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [194](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Breitenfelde do katolickiego dekanatu w Czarnem. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) W 1653 roku katolicki wizytator odnotował, że świątynię użytkują protestanci, jego zdaniem bezprawnie. [203](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
+W średniowieczu zarezerwowano ziemię dla plebana. W 1410 roku dziekan Mikołaj wymienił kościół w dekanacie chojnickim. Ksiądz Paweł Panske zaliczył go do świątyń z czasów krzyżackich, które później przeszły w ręce protestantów. [205](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W drugiej połowie XVI wieku opiekę nad miejscowymi ewangelikami objął z woli Piotra Borna Mateusz Ludolffus. W 1578 roku Sierpowo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [194](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Breitenfelde do katolickiego dekanatu w Czarnem. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) W 1653 roku katolicki wizytator odnotował, że świątynię użytkują protestanci, jego zdaniem bezprawnie. [203](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
 
 Pastor z Sierpowa bywał też w Debrznie. W 1740 roku trzej starzy mieszkańcy tego miasta zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Breitenfelde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. On jeździł za to do ich parafii. [187](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
 
@@ -495,6 +495,8 @@ S. 57. Także wpis dotyczący dworu prowadzi do Krzemieniewa. [36](https://archi
 ### Gdzie ubyło najwięcej mieszkańców
 
 W ciągu ćwierćwiecza suma z dwóch wierszy spadła z 520 do 395. Niemal cały ubytek przypada na lata przed 1905 rokiem. W 1890 roku było 466 mieszkańców, w 1905 już 393. Z samego majątku w pierwszych pięciu latach ubyły 52 osoby. Po stronie wiejskiej różnica wynosi 18 osób. Po stronie majątku aż 107. Gdyby porównać wyłącznie liczby ludności, najłatwiej byłoby napisać, że z Sierpowa wyjechało 125 ludzi. Tymczasem w drugiej parze wierszy zmieściło się o ponad sześćset hektarów mniej niż w pierwszej. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
+Spis z 1890 roku podaje też wyznania. We wsi było 235 ewangelików i siedmioro Żydów, a katolika ani jednego. Przy dworze mieszkało 212 ewangelików i dwunastu katolików. [204](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
 *Wieś i dobra w dwóch spisach. Powierzchnie w hektarach*
 
@@ -1849,6 +1851,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 203. [Ks. Jakub Fankidejski, Utracone kościoły i kaplice w dzisiejszej dyecezyi chełmińskiej](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) · PL  
    Pelplin 1880, s. 334, „Kościół w Breitenfelde”. Autor powołuje się na dziekana Mikołaja z 1410 roku, spis z 1617 roku i wizytację Trebnica z 1653 roku. — Odczyt ze skanu · XII 2026
+
+204. [Stefan Ramułt, Statystyka ludności kaszubskiej](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+   Kraków 1899, s. 173 i 176. Breitenfelde, wieś i obwód dworski. Liczby ze spisu z 1 grudnia 1890 roku. — Odczyt ze skanu · XII 2026
+
+205. [Ks. Paweł Panske, Chojnice i Człuchowo w czasach tak zwanej reformacji](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) · PL  
+   1925, s. 22–23. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
