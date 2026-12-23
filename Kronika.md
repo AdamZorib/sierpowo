@@ -114,9 +114,19 @@ W 1717 roku spór Jana Borna z Kleistem przerodził się w zajazd. Gminny opi
 
 ### Działy A i B
 
-W części A w 1722 roku pojawia się Andrzej Teodor Grabowski młodszy, pół wieku później Ignacy. Część B przed 1736 rokiem trzymał Johann Georg Born. Po nim występuje syn Richard Moritz Lorenz, związany z polską kawalerią. W 1778 roku dział przeszedł do Ignacego Goetzendorfa-Grabowskiego. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+W części A w 1722 roku pojawia się Andrzej Teodor Grabowski młodszy, pół wieku później Ignacy. Część B przed 1736 rokiem trzymał Johann Georg Born. Po nim występuje syn Richard Moritz Lorenz, związany z polską kawalerią. W 1778 roku dział przeszedł do Ignacego Goetzendorfa-Grabowskiego, ale tę umowę unieważniono. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 Ignacego znajdziemy też na pruskiej liście właścicieli z 1775 roku. Hrabia Ignaz von Grabowski miał wtedy 30 lat oraz dobra Grabau i Breitenfelde. Blumfelde należało do hrabiego Adama Grabowskiego, lat 38, dawnego polskiego podpułkownika. Księga hipoteczna wymienia Adama i Ignacego wśród braci, więc to najpewniej ta sama rodzina. Tłumaczyłoby to, dlaczego Goldbeck zaliczył później Sierpowo do dóbr Blumfelde. [125](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
+
+### Umowa przy kieliszku wina
+
+8 lipca 1778 roku rotmistrz Lorenz Richard Moritz von Born sprzedał swoją część Sierpowa Ignacemu Grabowskiemu. [200](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) Miał osiemdziesiąt jeden lat i nie widział. Mieszkał w swoich dobrach Lümzow, czyli w Łomczewie koło Okonka. 20 października napisał skargę do króla. Nazwał się w niej człowiekiem starym, ślepym i bezradnym. Twierdził, że Grabowski podstępnie namówił go do umowy „przy kieliszku wina” i skrzywdził na więcej niż połowę wartości. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
+
+Najpilniejszy był las. Rotmistrz prosił, żeby pod karą stu dukatów zabronić Grabowskiemu niszczyć las w Sierpowie, dopóki sprawa się nie rozstrzygnie. Sąd w Chojnicach odprawił go 30 września z niczym. Pozwu jeszcze nie złożył, bo chciał się naradzić z zięciem, porucznikiem von Manteuffel. Zięć był wtedy na wojnie, w armii księcia Henryka. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
+
+Do skargi dołączył zaświadczenia. Landrat i kilku sąsiadów ze szlachty potwierdzili, że jest słaby, niewidomy i że łatwo go do wszystkiego namówić. To samo napisali pastor z Łomczewa i lekarz z Jastrowia. 24 lutego 1779 roku zapadła decyzja. Zięć miał zostać opiekunem starego rotmistrza, a umowę uznano za nieważną. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
+
+W latach 1779 i 1780 rotmistrza nadal nazywano panem na Sierpowie. [200](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) Kiedy jego trzy włóki przeszły w końcu do dóbr Blumfelde, nie wiemy.
 
 ### Nazwiska z lat 1772 i 1773
 
@@ -820,6 +830,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1775** — Hrabia Ignacy Grabowski, lat 30, na liście właścicieli. [125](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
 **1778** — Dział B przechodzi do Grabowskiego. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
+**24 II 1779** — Unieważniono sprzedaż części Sierpowa. Niewidomy rotmistrz von Born skarżył się, że podpisał ją przy kieliszku wina. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
 
 **25 II 1785** — Potwierdzenie szlachectwa rodziny Girt, zwanej von Gerhard. Herbarz przypisuje jej Breitenfelde, ale nie podaje, w których latach. [131](https://archive.org/details/bub_gb_paVAAAAAcAAJ/page/n272/mode/1up)
 
@@ -1810,6 +1822,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 198. [Richard Rose, Die Kirchenbücher der evangelischen Kirchen Ost- und West-Preussens, 1909](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34902_300.3251808/page/n15/mode/2up) · DE  
    Spis według urzędowych doniesień parafii, diecezja Pr.-Friedland, przypis 9: „Für Breitenfelde und Wochers reichen die Register bis 1685 zurück”. — Odczyt ze skanu · XII 2026
+
+199. [Georg Schmidt, Die Familie von dem Borne, t. II](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255) · DE  
+   Merseburg 1889, dokument nr 360, s. 241–244. Skarga rotmistrza Lorenza Richarda Moritza von Borne z 20 X 1778, zaświadczenia o jego zdrowiu i decyzja z 24 II 1779. — Odczyt ze skanu · XII 2026
+
+200. [Georg Schmidt, Die Familie von dem Borne, t. I](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) · DE  
+   S. 204: sprzedaż części Breitenfelde Ignacemu Götzendorff-Grabowskiemu 8 VII 1778 i kuratela zięcia. W latach 1779/80 rotmistrz nadal pisany „na Lümzow i Breitenfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
