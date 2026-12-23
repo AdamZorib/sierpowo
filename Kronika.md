@@ -118,6 +118,12 @@ W części A w 1722 roku pojawia się Andrzej Teodor Grabowski młodszy, pó�
 
 Ignacego znajdziemy też na pruskiej liście właścicieli z 1775 roku. Hrabia Ignaz von Grabowski miał wtedy 30 lat oraz dobra Grabau i Breitenfelde. Blumfelde należało do hrabiego Adama Grabowskiego, lat 38, dawnego polskiego podpułkownika. Księga hipoteczna wymienia Adama i Ignacego wśród braci, więc to najpewniej ta sama rodzina. Tłumaczyłoby to, dlaczego Goldbeck zaliczył później Sierpowo do dóbr Blumfelde. [125](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
+Dzieje rodu z 1887 roku pozwalają cofnąć się o jedno pokolenie. Johann Georg von Born był panem na Breitenfelde już w 1670 roku i jeszcze w 1685. W 1677 roku ożenił się z Susanną von Frohreich. Z tej samej linii pochodził Martin Heinrich von Born, który zmarł w 1731 roku jako saski pułkownik. Jego córka Charlotte Louise wyszła w tym samym roku za Lorenza Richarda Moritza, późniejszego właściciela części Sierpowa. Rok wcześniej trzeba było prosić o zgodę na ślub, bo narzeczeni byli bliską rodziną. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
+
+Wcześniej na Breitenfelde siedzieli jeszcze Bogislav von Born i jego syn Dietrich Ewald, brandenburski rotmistrz. Znamy ich z tablicy przodków bez dat. Córka Dietricha Ewalda, Margareta, wyszła za Moritza Ottona von Hertzberg z Lotynia. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
+
+Nazwisko Born nosili też zwykli mieszkańcy wsi. Autor dziejów rodu znalazł ich w księdze kościelnej i uznał za rodzinę nieszlachecką. Michael urodził się w 1783 roku, Christoph w 1789, drugi Michael w 1804, Martin w 1806, a Gottfried w 1815. W 1826 roku zmarł mieszkaniec Martin Born, a w 1829 Gottfried Born. W 1855 roku w Lędyczku zmarł wyrobnik Carl Born. Wdowa powiedziała, że przyszedł tam z Sierpowa jako młody człowiek. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
+
 ### Umowa przy kieliszku wina
 
 8 lipca 1778 roku rotmistrz Lorenz Richard Moritz von Born sprzedał swoją część Sierpowa Ignacemu Grabowskiemu. [200](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) Miał osiemdziesiąt jeden lat i nie widział. Mieszkał w swoich dobrach Lümzow, czyli w Łomczewie koło Okonka. 20 października napisał skargę do króla. Nazwał się w niej człowiekiem starym, ślepym i bezradnym. Twierdził, że Grabowski podstępnie namówił go do umowy „przy kieliszku wina” i skrzywdził na więcej niż połowę wartości. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
@@ -357,6 +363,8 @@ Nr 88. Przypis uwzględnia mniejsze skupiska zabudowy, w tym Marienfelder Remme
 Dwa wpisy z jednego dnia dają obraz, którego nie widać w dzisiejszym krajobrazie. W 1885 roku na terenie dóbr mieszkały o 32 osoby więcej niż w gminie wiejskiej. Na każdych stu mieszkańców obu jednostek przypadało zatem około 53 związanych adresem z obszarem dworskim. Nie wszyscy musieli pracować bezpośrednio u właściciela. W rubrykach ludności mieszczą się także dzieci i pozostali domownicy. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Wydany dwa lata po spisie wykaz szkół wymienia jednego nauczyciela, stu uczniów i półdniową organizację zajęć. Jedna klasa w rubryce urzędowej nie oznacza zatem, że setka dzieci siedziała naraz przed jednym nauczycielem. Nie znamy podziału grup ani listy dzieci przychodzących z każdej części miejscowości. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+
+Trzy osoby z Sierpowa wyjeżdżały na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Dwie były z gminy, jedna z majątku. Liczby pochodzą z książki Karla Kaergera, wydanej w 1890 roku. Imion nie podaje. [201](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 ### Czterdzieści siedem lat w jednej szkole
 
@@ -821,6 +829,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1668** — Datowanie zachowanego kościoła według NID. [21](https://zabytek.pl/pl/obiekty/sierpowo-kosciol-fil-pw-sw-judy-tadeusza)
 
+**1670** — Johann Georg von Born jest panem na Breitenfelde. Wymieniono go tak jeszcze w 1685 roku. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
+
 **1717** — Zajazd na siedzibę Borna. [3](https://czarne.pl/solectwo-sierpowo.html)
 
 **24 VI 1735** — Michael Christoph Grützmacher w gimnazjum w Szczecinku. [121](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up)
@@ -910,6 +920,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **22 VI 1888** — Zapowiedziana wizytacja kościoła i szkoły. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
 **VI 1889** — Von Benda sprzedaje dobra Bösemu. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
+
+**1890** — Książka o robotnikach sezonowych: z Sierpowa trzy osoby wyjeżdżają „na saksy”. [201](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **VIII 1891** — Dwór szuka gospodyni za 180 marek. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_178_245747/page/n6/mode/1up)
 
@@ -1828,6 +1840,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 200. [Georg Schmidt, Die Familie von dem Borne, t. I](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) · DE  
    S. 204: sprzedaż części Breitenfelde Ignacemu Götzendorff-Grabowskiemu 8 VII 1778 i kuratela zięcia. W latach 1779/80 rotmistrz nadal pisany „na Lümzow i Breitenfelde”. — Odczyt ze skanu · XII 2026
+
+201. [Karl Kaerger, Die Sachsengängerei](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275) · DE  
+   Berlin (Parey) 1890, tabela XVI, s. 263–264. Gmina Breitenfelde: 244 mieszkańców, 2 wyjeżdżających. Dobra: 276 mieszkańców, 1 wyjeżdżający. Roku tabela nie podaje. Najnowsze liczby dla powiatu w tekście są z 1888 r. — Odczyt ze skanu · XII 2026
+
+202. [Georg Schmidt, Die Familie von dem Borne, t. I](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209) · DE  
+   Merseburg 1887, s. 203–205. Linia Bornów z Breitenfelde: Johann Georg (1670, 1685), Martin Heinrich, Lorenz Richard Moritz, tablica przodków oraz mieszkańcy o nazwisku Born z księgi kościelnej. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
