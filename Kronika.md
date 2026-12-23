@@ -130,7 +130,7 @@ Zachowaliśmy pisownię indeksu w przykładach Gotfrid Meier, Peter Roeglien, J
 
 ## 1410–1947 · Parafia, która przeniosła się do Lędyczka
 
-W średniowieczu zarezerwowano ziemię dla plebana. W 1410 roku dziekan Mikołaj wymienił kościół w dekanacie chojnickim. W drugiej połowie XVI wieku opiekę nad miejscowymi ewangelikami objął z woli Piotra Borna Mateusz Ludolffus. W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Breitenfelde do katolickiego dekanatu w Czarnem. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) W 1653 roku katolicki wizytator odnotował, że świątynię użytkują protestanci. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
+W średniowieczu zarezerwowano ziemię dla plebana. W 1410 roku dziekan Mikołaj wymienił kościół w dekanacie chojnickim. W drugiej połowie XVI wieku opiekę nad miejscowymi ewangelikami objął z woli Piotra Borna Mateusz Ludolffus. W 1578 roku Sierpowo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [194](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Breitenfelde do katolickiego dekanatu w Czarnem. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) W 1653 roku katolicki wizytator odnotował, że świątynię użytkują protestanci. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
 
 Pastor z Sierpowa bywał też w Debrznie. W 1740 roku trzej starzy mieszkańcy tego miasta zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Breitenfelde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. On jeździł za to do ich parafii. [187](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
 
@@ -1783,6 +1783,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 193. [Amtsblatt der Königlichen Regierung zu Marienwerder, lipiec 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301) · DE  
    S. 281: ogłoszenie z 21 VII 1900 roku, nauczyciel Hinz z Breitenfelde urzędnikiem stanu cywilnego okręgu Krummensee. — Odczyt ze skanu · XII 2026
+
+194. [Tomasz Fiałkowski, Struktura parafialna dekanatu chojnickiego do 1945 roku, „Zeszyty Chojnickie” 40, 2024](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) · PL  
+   S. 24. Parafie dekanatu według danych z 1578 roku, za tabelą w książce A. Mietza, której nie oglądaliśmy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
