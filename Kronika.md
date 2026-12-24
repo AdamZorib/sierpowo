@@ -583,6 +583,8 @@ Gustav Wollermann na listach z 24 września 1914, 26 sierpnia 1916 i 15 maja 1
 
 Leksykon wydany w 1930 roku przypisał do gminy Sierpowo także majątek oraz dwa młyny, Breitenfeldermühle i Eggebrechtsmühle. Na podstawie spisu z 16 czerwca 1925 roku podał 369 mieszkańców w granicach z 1 grudnia 1930 roku. Późniejsze zestawienie Michaela Rademachera ma dla 1925 roku 362 osoby. Zachowujemy obie wartości. Dla 1933 i 1939 roku podaje on 363 i 346 osób. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [39](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
+Sierpowo było przed wojną wsią większych gospodarzy. Szesnastu miało od dwudziestu do stu hektarów, więcej niż w Krzemieniewie i Sokolu. Cała gmina zajmowała 1537 hektarów. Ewangelikami było w 1925 roku prawie 96 procent mieszkańców. Liczby podaje książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. [249](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck)
+
 ![Gmina w późniejszych granicach](assets/lex.jpg)
 
 S. 18, nr 10. W 47 domach żyło 70 gospodarstw domowych. 353 ewangelików i 16 katolików. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
@@ -2129,6 +2131,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 248. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
    Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
+
+249. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck) · DE  
+   Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Breitenfelde: obszar gminy, większe gospodarstwa, wyznanie w 1925 roku. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
 
 ## O opracowaniu
 
