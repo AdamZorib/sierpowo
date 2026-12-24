@@ -308,7 +308,7 @@ Nagłówki i trzy wiersze z prawej strony. Wiersz 26 dodaje 22 osoby, a wiers
 
 Suma trzech pozycji wynosi 462. W popularnym opisie gminy liczbę 413 podano jako ogół mieszkańców i wymieniono 106 budynków. Warto przy tym rachunku wrócić do rozkładówki, zwłaszcza że młyn miał własne dwa domy mieszkalne, a folwark jeden. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [3](https://czarne.pl/solectwo-sierpowo.html)
 
-Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, w tym jeden dom, i jedenastu mieszkańców. Z nimi byłoby 473. Eggebrechtsmühle zapisano osobno, pod numerem 59, jako dobra na prawie chełmińskim. Na 1503 morgach stało piętnaście budynków, w tym dwa domy. Mieszkało tam dziewiętnaście osób, osiemnaścioro ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Vangerow, już w powiecie szczecineckim. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, w tym jeden dom, i jedenastu mieszkańców. Z nimi byłoby 473. Eggebrechtsmühle zapisano osobno, pod numerem 59, jako dobra na prawie chełmińskim. Na 1503 morgach stało piętnaście budynków, w tym dwa domy. Mieszkało tam dziewiętnaście osób, osiemnaścioro ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Vangerow, już w powiecie szczecineckim. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) W grudniu 1867 roku spis naliczył w gminie i dobrach Sierpowo 506 osób, a cztery lata później 469. [252](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
 W 1864 roku gdańska gazeta opisała proces oszusta z Hammersteinu. Handlarz Laaser Lazarus obiecał gospodyni Gehrke z Breitenfelde uleczyć chore dziecko. Rozbijał w misce rozżarzone węgle, mówił niezrozumiałe słowa i znaczył łóżko krzyżami z kredy. Wziął talara, cztery koszule, prześcieradło, chusty i worek. Kazał jej milczeć, bo inaczej lek nie zadziała. Gehrke powiedziała jednak mężowi, a rzeczy odebrała policja. Lazarus dostał trzy miesiące więzienia i sto talarów grzywny, także za podobne oszustwo we wsi Brenzig. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/2up)
 
@@ -1233,7 +1233,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1821 | 159 | Rok wydania. Majątek główny 141, folwark 13, młyn 5. [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) Atlas podaje tę sumę pod rokiem 1818. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
 | 1848 | 266 | Rok wydania leksykonu Huhna. Majątek 227, folwark 32, młyn 7. [129](https://archive.org/details/bub_gb_EKvC8C-s3LAC/page/n714/mode/1up) |
 | 1858 | 301 | Rok wydania książki adresowej. Dobra i wieś z folwarkiem, bez młyna. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up) |
-| 1868 | 462 | Suma trzech pozycji w podręczniku. Rok wydania. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
+| przed 1867 | 462 | Suma trzech pozycji. Druk z 1868 roku, liczby z nieco wcześniejszego spisu. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) |
+| 1867 | 506 | Gmina 343, obszar dworski 163. [252](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
+| 1871 | 469 | 46 domów. Gmina 195, obszar dworski 274, w tym 80 osób w osadzie Remmen. [252](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) |
 | 1885 | 520 | Gmina 244 i obszar dworski 276. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) |
 | 1890 | 466 | Gmina 242 i obszar dworski 224. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) |
 | 1895 | 415 | Gmina 244 i obszar dworski 171. [240](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
@@ -2172,6 +2174,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 251. [Sierpowo (Czarne), hasło niemieckiej Wikipedii](https://de.wikipedia.org/wiki/Sierpowo_(Czarne)) · DE  
    Data wyjazdu mieszkańców 27 I 1945 r. i nazwisko osoby, która prowadziła wozy. Hasło nie podaje, skąd to wie. Opracowanie wtórne. — Opracowanie wtórne · XII 2026
+
+252. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
+   Königliches Statistisches Bureau, Berlin 1874. S. 482–483, nr 11, i s. 486–487, nr 103 „Breitenfelde”: gmina 195 osób, obszar dworski 274, razem 46 domów; w 1867 roku 343 i 163 osoby. Obszar dworski stoi na obrazie 500. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
