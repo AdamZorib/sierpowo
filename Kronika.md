@@ -282,6 +282,8 @@ Około 1800 roku na południowy wschód od zabudowy wiejskiej powstał folwark. 
 
 Datę potwierdza mapa Schroettera, zmierzona w terenie w latach 1796–1802. Folwark *Vorw. Breitenfelde* stoi na niej osobno, nad strumieniem, tam gdzie później był dwór z parkiem. W samej wsi widać kościół i drugie podwórze, a w lesie na zachodzie siedzibę podleśniczego, *Berkrig*. [245](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Starą mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#sierpowo).
 
+Trzy ćwierci wieku później wygląda to inaczej. Na mapie sztabowej, do której teren mierzono w 1874 roku, w miejscu folwarku jest duże podwórze z zabudowaniami, a od północnego wschodu przylega do niego kwadrat, najpewniej ogród. Zmienił się też podpis. Zamiast *Vorw.*, folwark, jest *Gut*, majątek. [248](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#sierpowo).
+
 W księgach adresowych i wykazach właścicieli pojawiają się kolejno nazwiska Böse, Pauly i Steffen. Przed nimi, w szkolnym wykazie z 1887 roku jako właściciel dóbr rycerskich figuruje von Benda. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) Podaje go też książka adresowa z 1885 roku. [119](https://archive.org/details/17524144128888bsb-11654085) Bösego znajdziemy w 1894 roku, przy majątku liczącym 1116 hektarów. W 1906 roku odnotowano Wilhelma Bösego, w 1909 Oskara Pauly’ego, a w 1922 Christopha Steffena. Również w tych zestawieniach zmienia się wielkość majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 ![Aleje, klomb i warzywnik](assets/plan32.jpg)
@@ -1008,6 +1010,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1871–1873** — Drenaż Breitenfelde i Crummensee w planach budżetu państwa. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
 **30 VII 1873** — Szesnaście działek przechodzi z obszaru dworskiego do gminy wiejskiej. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
+
+**1874** — Podpis Gut, majątek, w miejscu dawnego folwarku na mapie sztabowej. [248](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg)
 
 **30 VI 1878** — Von Benda zostaje urzędnikiem stanu cywilnego. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up)
 
@@ -2122,6 +2126,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 247. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Okonek (0199)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf) · PL  
    Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
+
+248. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) · DE  
+   Pomiar pruskiego Sztabu Generalnego z 1874 roku, wydanie 1877, druk z 1917 roku z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547). — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
