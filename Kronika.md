@@ -1296,6 +1296,8 @@ Przydałyby się zdjęcia szkoły, sklepu i klubu, widok dawnego dworu od podja
 
 ## Mapa okolicy
 
+[Mapa i dzisiejsze zdjęcie lotnicze w jednym kadrze, z suwakiem →](https://adamzorib.github.io/czarne/wtedy-i-dzis.html#sierpowo)
+
 Dotknij punktu na mapie, aby poznać jego związek z historią Sierpowa. Możesz przełączać polskie i niemieckie podpisy.
 
 ### Sierpowo (Breitenfelde)
