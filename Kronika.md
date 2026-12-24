@@ -751,6 +751,8 @@ W 1966 roku Jan Micyk i Mieczysław Wojtaszek zamierzali urządzić tu duży s
 
 O pierwszych latach zakładu wiadomo niewiele. W marcu 1969 roku na wojewódzkiej liście biegłych od upraw ogrodniczych znalazła się osoba z tytułem magistra inżyniera mieszkająca „w Sierpowie (RSOP)”. Skrótu nie rozwinięto. Prawdopodobnie chodzi o spółdzielnię, która prowadziła sad. [86](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038527_106116520/page/n6/mode/1up)
 
+Wątpliwość rozstrzyga artykuł z 25 sierpnia 1972 roku. RSOP w Szczecinku prowadziła wtedy dwa własne gospodarstwa, jedno w Sierpowie, drugie w Złotowie. Gdy w sklepach brakowało ziemniaków, ratowała się dostawami z tych pól. Prezesem był Mieczysław Wojtaszek, ten sam, który sześć lat wcześniej planował sierpowski sad. Teraz marzyło mu się trzecie gospodarstwo, pod Szczecinkiem. [243](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71977)
+
 W lutym 1969 roku gospodarstwo prowadziło już szkółki drzewek owocowych i szukało do nich ogrodnika z trzyletnim stażem. Dawało mieszkanie. [219](https://bibliotekacyfrowa.eu/Content/69660/PDF/74689-0001.pdf#page=6)
 
 W czerwcu 1971 roku gospodarstwo szukało dwóch rodzin do pracy w polu. Dawało mieszkanie z centralnym ogrzewaniem. [224](https://bibliotekacyfrowa.eu/Content/70993/PDF/77232-0001.pdf#page=6)
@@ -1104,6 +1106,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1971–72** — Koniec gromady, następnie utworzenie gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
 **1972** — Zmiana pokrycia dachu kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
+**25 VIII 1972** — Spółdzielnia ze Szczecinka dostarcza do sklepów ziemniaki z własnych gospodarstw w Sierpowie i Złotowie. [243](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71977)
 
 **4 VIII 1975** — Gazeta krytykuje godziny otwarcia jedynego sklepu. [50](https://bibliotekacyfrowa.eu/Content/79187/PDF/80729-0001.pdf#page=5)
 
@@ -2091,6 +2095,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 242. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 69–71, 80, 90, 110–111 i 212–213: gromada Sierpowo. — Odczyt ze skanu · XII 2026
+
+243. [„Głos Słupski”, o skupie i sprzedaży warzyw](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71977) · PL  
+   25 VIII 1972, nr 238, s. 3. Spółdzielnia ze Szczecinka i jej dwa własne gospodarstwa. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
