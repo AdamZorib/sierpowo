@@ -705,6 +705,8 @@ Mieszkańcy dużo robili sami. W 1969 roku ich prace społeczne wyceniono na 506
 
 W czerwcu 1972 roku na wniosek rolników z powiatu człuchowskiego przeznaczono ponad 2 miliony złotych na wiejskie wodociągi. Sierpowo było wśród sześciu wsi, w których miały powstać, obok Nadziejewa. [225](https://bibliotekacyfrowa.eu/Content/71817/PDF/77754.pdf#page=5)
 
+Głęboka studnia już wtedy w Sierpowie była. Wywiercono ją w 1970 roku dla PGR. Ma sto metrów. Drugą, dla wsi, zrobiono dopiero w 1990 roku. [247](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf)
+
 ![Dwie gromady w jedną](assets/gromada71.webp)
 
 Paragraf 2 pkt 5 uchwały z 29 września łączy obszary Sierpowa i Wyczech w gromadę Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
@@ -774,6 +776,8 @@ Mieszkania i chłodne miejsce na owoce trafiły dlatego do jednego planu. Bez m
 ### Granica przez sad
 
 Trzy tygodnie po tym reportażu gazeta napisała o sadzie znacznie ostrzej. W połowie października pod drzewami leżały tony dobrych jabłek, a między rzędami rósł perz do pół metra. Autor winił nowy podział na województwa z 1975 roku. Sad sadziła spółdzielnia ze Szczecinka i tam zbudowała dla niego magazyny. Potem między Sierpowem a Szczecinkiem przeszła granica województw. Sad dostał gospodarza w Słupsku, a przechowalnie zostały po drugiej stronie. [227](https://bibliotekacyfrowa.eu/Content/3683/Image001.pdf#page=9)
+
+Sad zdążył jeszcze trafić na mapę. Arkusz ze stanem na 1986 rok pokazuje go rząd przy rzędzie, po obu stronach drogi, na ponad kilometr w każdą stronę. Pośrodku podpisano „PGR (sad.)”. [246](https://www.geoportal.gov.pl/pl/dane/mapy/) [Na dzisiejszym zdjęciu są tam pola](https://adamzorib.github.io/czarne/rok-1986.html#sierpowo-sad).
 
 Sadu bronili uczniowie klasy maturalnej technikum ogrodniczego ze Słupska. Pracowali w Sierpowie przy zbiorach. Pisali, że rzadko widzieli sad tak dobrze utrzymany, a ludzi do pracy jest zdecydowanie za mało. Ratunkiem byłaby przechowalnia. Autor pozostał przy swoim zdaniu. [228](https://bibliotekacyfrowa.eu/Content/3737/Image001.pdf#page=6)
 
@@ -1106,6 +1110,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 IX 1969** — Gazeta podaje wynik kombajnu z bazy w Sierpowie: 167 hektarów w jedne żniwa. [211](https://bibliotekacyfrowa.eu/Content/70036/PDF/74895-0001.pdf#page=5)
 
 **1970** — Gromada Sierpowo ma 1582 mieszkańców, cztery szkoły i osiem sklepów. [242](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+**1970** — Studnia PGR na sto metrów. [247](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf)
 
 **1971–72** — Koniec gromady, następnie utworzenie gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -2110,6 +2116,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 245. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
+
+246. [Mapa topograficzna 1∶10 000, układ 1965, arkusz Krzemieniewo](https://www.geoportal.gov.pl/pl/dane/mapy/) · PL  
+   Główny Urząd Geodezji i Kartografii, stan na 1986 rok według skorowidza map. Oglądana w usłudze przeglądania Geoportalu. — Odczyt ze skanu · XII 2026
+
+247. [Wojciech Prussak, Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Okonek (0199)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0199objasnienia.pdf) · PL  
+   Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a i A. Rok wiercenia, głębokość i użytkownik każdej studni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
