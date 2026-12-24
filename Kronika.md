@@ -124,7 +124,7 @@ Dzieje rodu z 1887 roku pozwalają cofnąć się o jedno pokolenie. Johann Georg
 
 Wcześniej na Breitenfelde siedzieli jeszcze Bogislav von Born i jego syn Dietrich Ewald, brandenburski rotmistrz. Znamy ich z tablicy przodków bez dat. Córka Dietricha Ewalda, Margareta, wyszła za Moritza Ottona von Hertzberg z Lotynia. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
 
-Nazwisko Born nosili też zwykli mieszkańcy wsi. Autor dziejów rodu znalazł ich w księdze kościelnej i uznał za rodzinę nieszlachecką. Michael urodził się w 1783 roku, Christoph w 1789, drugi Michael w 1804, Martin w 1806, a Gottfried w 1815. W 1826 roku zmarł mieszkaniec Martin Born, a w 1829 Gottfried Born. W 1855 roku w Lędyczku zmarł wyrobnik Carl Born. Wdowa powiedziała, że przyszedł tam z Sierpowa jako młody człowiek. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
+Nazwisko Born nosili też zwykli mieszkańcy wsi. Autor dziejów rodu znalazł ich w księdze kościelnej i uznał za rodzinę nieszlachecką. Michael urodził się w 1783 roku, Christoph w 1789, drugi Michael w 1804, Martin w 1806, a Gottfried w 1815. W 1826 roku zmarł mieszkaniec Martin Born, a w 1829 Gottfried Born. W 1855 roku w [Lędyczku](https://adamzorib.github.io/ledyczek/) zmarł wyrobnik Carl Born. Wdowa powiedziała, że przyszedł tam z Sierpowa jako młody człowiek. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
 
 ### Umowa przy kieliszku wina
 
@@ -160,7 +160,7 @@ Fotografia MOs810 z 8 marca 2016 roku, Wikimedia Commons, CC BY-SA 4.0. Na pods
 
 Narodowy Instytut Dziedzictwa datuje dzisiejszy budynek na 1668 rok. Tę datę podał także Agathon Harnoch. W inwentarzu zabytków z 1887 roku pojawia się 1768. Za starszą datą przemawia również gminny wykaz. Odróżniamy wiek ścian od dużo wcześniejszej historii parafii. [21](https://zabytek.pl/pl/obiekty/sierpowo-kosciol-fil-pw-sw-judy-tadeusza) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [23](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo-cmentarz-2.html)
 
-Konserwator, który w 1960 roku ogłosił wpis kościoła do rejestru, uznał go za budowlę ryglową z XVII wieku. To kolejny głos za starszą datą, choć ogłoszenie nie mówi, na czym go oparto. Orzeczenie nosi numer 273. Kościół należał wtedy do parafii w Uniechowie. [142](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up)
+Konserwator, który w 1960 roku ogłosił wpis kościoła do rejestru, uznał go za budowlę ryglową z XVII wieku. To kolejny głos za starszą datą, choć ogłoszenie nie mówi, na czym go oparto. Orzeczenie nosi numer 273. Kościół należał wtedy do parafii w [Uniechowie](https://adamzorib.github.io/uniechow/). [142](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up)
 
 Raport gminy za 2018 rok wymienia remont sierpowskiego kościoła wśród prac przeprowadzonych lub rozpoczętych. Zakresu nie podaje. [87](https://bip.czarne.pl/pobierz/7072)
 
@@ -236,7 +236,7 @@ Rok wcześniej w Breitenfelde palił się dom Johanna Marunde. Wykaz pożarów 
 
 ### Właściciel z erraty
 
-Goldbeck opisał Breitenfelde jako szlachecką wieś z folwarkiem, młynem i luterańskim kościołem nad Gwdą. Należała do dóbr Blumfelde, razem z Zamartem i Klein Jentznick. Tutejsza parafia miała trzy filie: Crummensee, Wusters i Gotzkau, czyli Krzemieniewo, Ostrzę i Gockowo. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
+Goldbeck opisał Breitenfelde jako szlachecką wieś z folwarkiem, młynem i luterańskim kościołem nad Gwdą. Należała do dóbr Blumfelde, razem z Zamartem i Klein Jentznick. Tutejsza parafia miała trzy filie: Crummensee, Wusters i Gotzkau, czyli [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), Ostrzę i [Gockowo](https://adamzorib.github.io/gockowo/). [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
 Zanim książka wyszła, wieś zmieniła pana. Na końcu tomu, wśród poprawek, autor dopisał, że Breitenfelde nie należy już do dóbr Blumfelde. „W tym roku” kupił je radca wojenny von Fahrenheid, właściciel dóbr złotowskich. Chodzi najpewniej o 1789 rok, bo tę datę nosi książka. Imienia, ceny ani sprzedawcy Goldbeck nie podaje. Nie wiemy też, jak długo Fahrenheid trzymał Sierpowo. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
@@ -248,7 +248,7 @@ W tym samym czasie pojawia się jeszcze jedna rodzina. Herbarz Leopolda von Led
 
 Następne pewne nazwisko pochodzi dopiero z 1833 roku. We wrześniu rejencja w Kwidzynie publicznie podziękowała panu Güterbockowi, właścicielowi dóbr Breitenfelde w powiecie człuchowskim. Podarował kościołowi 20 mórg ziemi i obrus na ołtarz. Dzieciom szkolnym kupił książki, a na przelanie dzwonu dał znaczną sumę. Kazał też zbudować dobry budynek szkoły. Imienia dziennik nie podaje. Kiedy Güterbock kupił dobra, nie wiemy. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
 
-W styczniu 1842 roku dobra miał już Paetow. Król pozwolił mu wtedy przyjąć medal wojenny od wielkiego księcia Meklemburgii-Schwerinu. Gazeta umieściła Breitenfelde koło Peterswalde, dzisiejszych Cierzni. [159](https://www.digitale-sammlungen.de/de/view/bsb10486448?page=83) Spis członków lóż masońskich z 1844 roku wymienia właściciela dóbr z Breitenfelde o tym nazwisku: Friedrich Georg Johann Paetow. Powiatu w spisie nie ma, ale to najpewniej ten sam człowiek. [160](https://www.digitale-sammlungen.de/de/view/bsb10446294?page=19)
+W styczniu 1842 roku dobra miał już Paetow. Król pozwolił mu wtedy przyjąć medal wojenny od wielkiego księcia Meklemburgii-Schwerinu. Gazeta umieściła Breitenfelde koło Peterswalde, dzisiejszych [Cierzni](https://adamzorib.github.io/cierznie/). [159](https://www.digitale-sammlungen.de/de/view/bsb10486448?page=83) Spis członków lóż masońskich z 1844 roku wymienia właściciela dóbr z Breitenfelde o tym nazwisku: Friedrich Georg Johann Paetow. Powiatu w spisie nie ma, ale to najpewniej ten sam człowiek. [160](https://www.digitale-sammlungen.de/de/view/bsb10446294?page=19)
 
 W listopadzie 1843 roku rejencja pochwaliła go jako właściciela dóbr i patrona kościoła w Breitenfelde. Zapisała nazwisko jako Pätow. Podarował srebrny kielich z pateną, czerwone aksamitne nakrycia ołtarza i ambony, żeliwne świeczniki i duże porcelanowe wazony. Zadbał też o urządzenie wnętrza kościoła. Imienia dziennik nie podał. [158](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=677)
 
@@ -825,7 +825,7 @@ Gdyby ktoś zamówił po dwadzieścia kilogramów w każdej z tych cen, za jed
 
 ### Sklep, świetlica i turniej wsi
 
-W sierpniu 1975 roku, w środku żniw, gazeta wytknęła, że jedyny sklep w Sierpowie zamyka się o piętnastej „dla wygody sprzedawczyń”. W grudniu 1985 roku pisano o przejęciu opieki nad klubami w gminie przez koła gospodyń wiejskich. Latem 1988 roku drużyna z Sierpowa wystąpiła na boisku Skry w Bińczu w turnieju dziewięciu wsi. W ferie 1999 roku świetlica zapraszała dzieci od trzynastej do piętnastej. [49](https://bibliotekacyfrowa.eu/Content/7143/Image001.pdf#page=8) [50](https://bibliotekacyfrowa.eu/Content/79187/PDF/80729-0001.pdf#page=5) [51](https://bibliotekacyfrowa.eu/Content/7844/8091-0001.pdf#page=14) [52](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+W sierpniu 1975 roku, w środku żniw, gazeta wytknęła, że jedyny sklep w Sierpowie zamyka się o piętnastej „dla wygody sprzedawczyń”. W grudniu 1985 roku pisano o przejęciu opieki nad klubami w gminie przez koła gospodyń wiejskich. Latem 1988 roku drużyna z Sierpowa wystąpiła na boisku Skry w [Bińczu](https://adamzorib.github.io/bincze/) w turnieju dziewięciu wsi. W ferie 1999 roku świetlica zapraszała dzieci od trzynastej do piętnastej. [49](https://bibliotekacyfrowa.eu/Content/7143/Image001.pdf#page=8) [50](https://bibliotekacyfrowa.eu/Content/79187/PDF/80729-0001.pdf#page=5) [51](https://bibliotekacyfrowa.eu/Content/7844/8091-0001.pdf#page=14) [52](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
 Jesienią 1981 roku gazeta pokazała na zdjęciu drwala z Sierpowa, który szykował opał na zimę. Robotnicy leśni nie dostawali przydziałów węgla. Przerobił więc piece na drewno i drewnem gotował też ziemniaki dla świń. [226](https://bibliotekacyfrowa.eu/Content/3617/Image001.pdf#page=4)
 
@@ -871,7 +871,7 @@ Jesienią 2002 roku powiat miał inny pomysł. Na kilkuset hektarach w okolicy S
 
 ### Ostatnie roczniki miejscowej szkoły
 
-W czerwcu 1985 roku szkolna kasa oszczędności z Sierpowa była druga w województwie wśród 39 małych szkół. Wygrał Domisław. [231](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8)
+W czerwcu 1985 roku szkolna kasa oszczędności z Sierpowa była druga w województwie wśród 39 małych szkół. Wygrał [Domisław](https://adamzorib.github.io/domislaw/). [231](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8)
 
 W zapowiedzi roku szkolnego 1986/87 Sierpowo, Bińcze i Domisław znalazły się w prasowym wykazie szkół czteroklasowych. Starsze dzieci z Sierpowa uczyły się również w Krzemieniewie. Rok później mieszkańcom trzech wsi przedstawiono nowy termin ukończenia rozbudowy szkoły w Krzemieniewie. Na zebraniach zadeklarowano wspólną pomoc przy pracach. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
@@ -879,13 +879,13 @@ W czerwcu 1996 roku w zestawieniu dla gminy znalazły się już tylko dwie czt
 
 W sierpniu 2002 roku gazeta podsumowała cztery lata pracy rady w Czarnem. Wśród zmian w sieci szkół wymieniła likwidację szkoły w Sierpowie. Nie podała roku, a w spisie z 1996 roku tej szkoły już nie było. Może chodziło o budynek albo o formalne zamknięcie. [216](https://bibliotekacyfrowa.eu/Content/67415/PDF/74143.pdf#page=6)
 
-Latem 2001 roku dzieci ze wsi miały miejsce spotkań w świetlicy. W sierpniu zapraszano je w środy, czwartki i piątki między czternastą a szesnastą. Identyczny rozkład podano dla sąsiedniego Sokola. [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
+Latem 2001 roku dzieci ze wsi miały miejsce spotkań w świetlicy. W sierpniu zapraszano je w środy, czwartki i piątki między czternastą a szesnastą. Identyczny rozkład podano dla sąsiedniego [Sokola](https://adamzorib.github.io/sokole/). [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
 
 ### Kanalizacja, droga i dawna świetlica
 
 Wiosną 2009 roku powiat chciał przebudować całą drogę z Czarnego przez Sierpowo do Buszkowa. [222](https://bibliotekacyfrowa.eu/Content/82356/89570.pdf#page=4)
 
-Jesienią złożono wniosek o pieniądze tylko na odcinek z Czarnego do Kijna, cztery i pół kilometra. Dalsza część, przez Sierpowo, do niego nie weszła. [234](https://bibliotekacyfrowa.eu/Content/82459/89589.pdf#page=4)
+Jesienią złożono wniosek o pieniądze tylko na odcinek z Czarnego do [Kijna](https://adamzorib.github.io/kijno/), cztery i pół kilometra. Dalsza część, przez Sierpowo, do niego nie weszła. [234](https://bibliotekacyfrowa.eu/Content/82459/89589.pdf#page=4)
 
 Na początku lutego 2010 roku droga z Krzemieniewa do Sierpowa była nieprzejezdna. Kierowca szkolnego autobusu nie chciał jechać przez zaspy i kilkanaścioro dzieci nie dotarło na lekcje w Krzemieniewie. Burmistrz uznał, że kierowca miał rację. [221](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1)
 
@@ -893,7 +893,7 @@ Do 28 lutego 2022 roku wyznaczono odbiór kanalizacji dla Kijna, Sokola i Sierp
 
 W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia części dachu. Później centrum kultury zbudowało i wyposażyło nową. Kosztowała 831 916,22 zł, z czego 484 475 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia ją wśród zrealizowanych projektów. [155](https://bip.czarne.pl/dokumenty/2096) [156](https://bip.czarne.pl/dokumenty/2813)
 
-We wrześniu 2009 roku na gminnych dożynkach w Wyczechach Sierpowo wygrało konkurs na potrawy i rękodzieło. [217](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
+We wrześniu 2009 roku na gminnych dożynkach w [Wyczechach](https://adamzorib.github.io/wyczechy/) Sierpowo wygrało konkurs na potrawy i rękodzieło. [217](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
 
 W 2010 roku Koło Gospodyń Wiejskich w Sierpowie dostało na swój projekt 1800 złotych z ogólnopolskiego programu dla małych miejscowości. [223](https://bibliotekacyfrowa.eu/Content/82634/89805.pdf#page=2)
 
@@ -1372,7 +1372,7 @@ Doliną po zachodniej stronie arkusza płynie rzeka, nad którą pracował sierp
 
 Prześledź rzekę od Czarnego w stronę ujścia do Gwdy. Jej doliną można się kierować, szukając miasta na mapie. [65](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Kijno](https://adamzorib.github.io/kijno/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Drogą do kościoła
 
