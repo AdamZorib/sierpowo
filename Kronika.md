@@ -12,6 +12,8 @@ Sierpowo ma wyjątkowo dobrze udokumentowany spór o rozmiary wsi. Zachowały s
 
 Według datowania Paula Panskego było to 21 marca 1350 roku. Komtur człuchowski Ludolf Hake nadał Jakubowi, zapisanemu jako Jacob Bernkows, i jego dziedzicom wieś Breitenfelde na prawie chełmińskim. Z 71 włók siedem przypadało sołtysowi, cztery przeznaczono na utrzymanie plebana. Sołtys otrzymał też trzecią część dochodów z sądów i połowę karczmy. Miał pełnić służbę wojskową na takich zasadach jak inni sołtysi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
+Była to jedna z pierwszych wsi, które Zakon założył w tej stronie komturstwa. Rządził Pomorzem od 1309 roku, ale zaczął od okolic Człuchowa i Chojnic. Na ziemię dzisiejszej gminy Czarne przeszedł mniej więcej w połowie stulecia. [244](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Wcześniej podlegała ona najpewniej [kasztelanowi ze Szczytna](https://adamzorib.github.io/czarne/kasztelania.html).
+
 ![Siedemdziesiąt jedna włók](assets/p62.jpg)
 
 Nr 29, s. 44. W tekście szukaj rzymskiej liczby LXXI. Redaktor objaśnia datowanie w nagłówku. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -2100,6 +2102,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 243. [„Głos Słupski”, o skupie i sprzedaży warzyw](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71977) · PL  
    25 VIII 1972, nr 238, s. 3. Spółdzielnia ze Szczecinka i jej dwa własne gospodarstwa. Odczyt z tekstu rozpoznanego maszynowo. — Odczyt ze skanu · XII 2026
+
+244. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
+   Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
