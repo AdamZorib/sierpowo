@@ -603,15 +603,39 @@ W październiku 1914 roku telefon miał w Breitenfelde właściciel majątku P
 
 W 1942 roku abonentów z Breitenfelde trzeba szukać pod dwiema centralami. Trzech wydrukowano pod Domslaff. Numer 22 miała Margarete Ziegenhagen, 23 Erwin Kropp mieszkający na wybudowaniu, a 36 Friedrich Panknin. Na piętnaście pozycji w tej liście trzy były więc z Sierpowa. Czwarty, rolnik Christoph Steffen, należał do centrali Hammerstein i miał numer 242. [83](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
+### Jeniec numer 83186 pisze do domu
+
+Jean Massé z Le Langon w Wandei trafił do niewoli 18 czerwca 1940 roku. Miał 35 lat. 31 lipca przywieziono go do Stalagu II B w Czarnem, a 9 września wysłano do pracy w majątku Breitenfelde. Należał do oddziału roboczego numer 376. Do żony napisał ponad 230 listów. Ich fragmenty i notes jeńca opublikowała w internecie jego wnuczka. [250](http://stalag2b.free.fr/Masse.html)
+
+Francuzów było na początku dziesięciu, potem dołączyło jeszcze sześciu do ośmiu. Spali w jednej ogrzewanej izbie, na siennikach, pod dwoma kocami. W majątku pracowało razem nawet 70 osób: Polacy, Rosjanie, Niemcy i Francuzi. Uprawiali od 90 do 100 hektarów. Sadzili ziemniaki, brukiew i buraki cukrowe, siali pszenicę, owies i żyto. W sezonie robota trwała do jedenastu godzin dziennie. Massé pisał, że je dużo ziemniaków i mało mięsa. [250](http://stalag2b.free.fr/Masse.html)
+
+Plony odwożono na stację w Domisławiu. 1 listopada 1942 roku Massé napisał o czterdziestu wagonach ziemniaków, po piętnaście ton każdy. Zostały jeszcze brukiew i buraki. Na stacji spotykał innych jeńców, w tym chyba znajomego ze swojej wsi. [250](http://stalag2b.free.fr/Masse.html)
+
+Nazwiska właściciela listy nie podają. Był to według Masségo dawny oficer rezerwy. Jego żona mówiła płynnie po francusku i to ona przyjmowała skargi w kantorze. Massé nazwał go „biurem płaczu”. W książce telefonicznej z tych lat stoi rolnik Christoph Steffen. [250](http://stalag2b.free.fr/Masse.html) [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
+
+### Cywil pod przymusem
+
+29 lipca 1943 roku cały oddział przestał być oddziałem jeńców. Francuzów przepisano na robotników cywilnych. Umowa rządu z Vichy z Niemcami nazywała to zmianą dobrowolną. Massé widział to inaczej. W lutym 1944 roku napisał, że nikt się nie zgłosił, a za odmowę grożono kompanią karną. Zyskali tyle, że za zgodą właściciela mogli chodzić po okolicy bez strażnika. „Jesteśmy nowoczesnymi niewolnikami” – pisał w październiku. [250](http://stalag2b.free.fr/Masse.html) Zobacz też, [gdzie jeszcze pracowali jeńcy](https://adamzorib.github.io/czarne/jency.html).
+
+W styczniu 1944 roku zmarł Francuz, który pracował w samej wsi. Koledzy z okolicznych gospodarstw urządzili mu pogrzeb. Kościoła katolickiego tu nie było, więc nabożeństwo odprawiono w ewangelickim. Ksiądz przyjechał z obozu, jeńcy śpiewali, a Massé grał na organach. Zmarłego pochowano na cmentarzu w Breitenfelde, w cieniu dębu. Czy jego grób przetrwał, nie wiemy. [250](http://stalag2b.free.fr/Masse.html)
+
 ## 1945–1972 · Od Breitenfelde do siedziby gromady
 
-W zestawieniu na 1 stycznia 1945 roku wieś figuruje jeszcze jako Breitenfelde w okręgu Krummensee, w powiecie Schlochau. Po wojnie miejscowość znalazła się w granicach Polski. Zmiana ludności, w tym przymusowe wyjazdy Niemców i przyjazd polskich osadników, pozostawiła w rodzinnych archiwach dwie różne perspektywy. Brakuje tu wciąż datowanych relacji z pierwszych tygodni w samej wsi. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html) [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+W zestawieniu na 1 stycznia 1945 roku wieś figuruje jeszcze jako Breitenfelde w okręgu Krummensee, w powiecie Schlochau. Po wojnie miejscowość znalazła się w granicach Polski. Zmiana ludności, w tym przymusowe wyjazdy Niemców i przyjazd polskich osadników, pozostawiła w rodzinnych archiwach dwie różne perspektywy. Z dni, w których przechodził tędy front, i z pierwszych tygodni po nim nadal nie mamy żadnej datowanej relacji. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html) [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
 Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [189](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [190](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
 
 ### Majątek w planie natarcia
 
 Radzieckie studium wojskowe z 1960 roku wymienia majątek Breitenfelde tylko w planie operacji z lutego 1945 roku. Gdy 19. Armia dojdzie do linii Elsenau, Ruthenberg i majątek Breitenfelde, do walki miał wejść 3. Gwardyjski Korpus Pancerny. To opis zamiaru. O zajęciu Breitenfelde studium nie mówi. Pod koniec 25 lutego linia armii przebiegała przez sąsiednie Krummensee, dzisiejsze Krzemieniewo. O mieszkańcach i zniszczeniach nie ma tam ani słowa. [109](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+
+### 27 stycznia 1945 roku
+
+Dzień wyjazdu znamy z dwóch stron. Jean Massé zapisał w notesie, że Francuzi opuścili majątek 27 stycznia. [250](http://stalag2b.free.fr/Masse.html) Tę samą datę podaje niemiecki opis wsi. Według niego wozy z rodzinami z Breitenfelde i z osady Landeck I prowadził właściciel majątku, Christoph Steffen. [251](https://de.wikipedia.org/wiki/Sierpowo_(Czarne))
+
+Notes pokazuje, że nie był to jeden prosty marsz. 28 stycznia Massé był w Parsęcku, 30 stycznia w Kołaczu. Potem Francuzi wrócili jeszcze do majątku po żywność. W lutym ruszyli znowu, przez Złocieniec, Gryfice i Szczecin. Część drogi szły z nimi niemieckie rodziny. 21 kwietnia koło Clenze spotkali Amerykanów, a 21 maja Massé był w domu. [250](http://stalag2b.free.fr/Masse.html)
+
+W sierpniu 2009 roku przyjechała tu jego wnuczka. Dworu już nie zastała. Zobaczyła stary park z wielkimi drzewami i ceglane domy w pobliżu. [250](http://stalag2b.free.fr/Masse.html)
 
 ### Dwie listy, jeden plan i urodziny Gerdy
 
@@ -1071,9 +1095,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1927** — 72 dzieci w trzech klasach. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
+**9 IX 1940** — Do majątku trafia Jean Massé, francuski jeniec numer 83186. [250](http://stalag2b.free.fr/Masse.html)
+
 **1942** — Cztery telefony w dwóch centralach. [83](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
 **1945** — Ostatni rok niemieckiej administracji. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html)
+
+**27 I 1945** — Niemieckie rodziny i francuscy jeńcy opuszczają wieś i majątek. [251](https://de.wikipedia.org/wiki/Sierpowo_(Czarne))
 
 **1947** — Urzędowa nazwa Sierpowo i poświęcenie kościoła. [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
@@ -2134,6 +2162,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 249. [„Der Kreis Schlochau”, Kilonia 1976, opis wsi](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck) · DE  
    Książka dawnych mieszkańców powiatu, opracowanie Manfred Vollack i Heinrich Lemke, za stroną Heimatkreis Schlochau. Hasło Breitenfelde: obszar gminy, większe gospodarstwa, wyznanie w 1925 roku. Rok danych najpewniej 1939. — Opracowanie wtórne · XII 2026
+
+250. [Jean Massé, listy i notes z niewoli, 1940–1945](http://stalag2b.free.fr/Masse.html) · FR  
+   Fragmenty listów do żony i notesu, które udostępniły córka i wnuczka jeńca na stronie poświęconej Stalagowi II B. Po francusku. Odczyt ze strony internetowej. — Strona internetowa · XII 2026
+
+251. [Sierpowo (Czarne), hasło niemieckiej Wikipedii](https://de.wikipedia.org/wiki/Sierpowo_(Czarne)) · DE  
+   Data wyjazdu mieszkańców 27 I 1945 r. i nazwisko osoby, która prowadziła wozy. Hasło nie podaje, skąd to wie. Opracowanie wtórne. — Opracowanie wtórne · XII 2026
 
 ## O opracowaniu
 
