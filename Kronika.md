@@ -625,6 +625,8 @@ Na arkuszu Hammerstein punktem odniesienia może być kościół. Od niego warto
 
 Gminny zarys historii przytacza nazwę przejściową Dobrepole i datuje używanie nazwy Sierpowo od 1946 roku. Rozporządzenie z 1 lipca 1947 roku ogłoszono 22 sierpnia. W jego tabeli nazwa niemiecka stoi obok polskiej, formy dopełniacza i przymiotnika. Wcześniej, 28 kwietnia, nazwę podał wykaz wojewódzki drukowany w Szczecinie. Breitenfelder Mühle nazywa się w nim Sierpówko, a Eggebrechtsmühle Domyśl. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Rok później Sierpowo znajdziemy w gminie Cierznie. [3](https://czarne.pl/solectwo-sierpowo.html) [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
+Nazwy były więc nowe. W 1920 roku, przy pracy nad polską mapą wojskową Pomorza, szukano dawnych polskich nazw. Przy Breitenfelde w skorowidzu zostało puste miejsce. [241](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
+
 ![Sierpowo, Sierpowa, sierpowski](assets/nazwa2.jpg)
 
 Monitor Polski, nr 111, poz. 719, prawa kolumna. Powiat człuchowski odróżnia wieś od miejsc o podobnej nazwie. [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2)
@@ -690,6 +692,12 @@ Na 7 października 1969 roku zapowiedziano przerwę w prądzie, od siódmej do p
 Na początku 1970 roku podano, jakie premie za wzrost skupu dostali agronomowie i przewodniczący gromad. Sierpowo było w grupie z najniższymi, od 3 do 5 tysięcy złotych na całą gromadę. W Darłowie i Sławnie wypłacono ponad 60 tysięcy. [220](https://bibliotekacyfrowa.eu/Content/70153/PDF/74981.pdf#page=3)
 
 W 1970 roku Sierpowo liczyło 280 osób. Rok później na 655 hektarów gruntów 364 użytkowało Państwowe Gospodarstwo Rolne, a 291 rolnicy indywidualni. We wsi działały szkoła, biblioteka, klub „Ruch”, sklep i Międzykółkowa Baza Maszynowa. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+Tutejsi rolnicy mieli szczęście do ziemi. Klasa IIIa była najlepszą, jaką w powiecie znaleziono. W Sierpowie zajmowała 145 hektarów, a połowę, 73 hektary, uprawiali gospodarze. W Wyczechach tej samej ziemi było 357 hektarów i nie mieli z niej nic. [242](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+Cała gromada Sierpowo, razem z Domisławiem, Krzemieniewem, Sokolem i Kijnem, liczyła w grudniu 1970 roku 1582 osoby. Dziesięć lat wcześniej było ich 1434. Na wszystkie wsie przypadały cztery szkoły z 299 uczniami i 15 nauczycielami, osiem sklepów i 2,4 kilometra wodociągu. [242](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
+
+Mieszkańcy dużo robili sami. W 1969 roku ich prace społeczne wyceniono na 506 tysięcy złotych. Prawie wszystko, 469 tysięcy, poszło na drogi. [242](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 W czerwcu 1972 roku na wniosek rolników z powiatu człuchowskiego przeznaczono ponad 2 miliony złotych na wiejskie wodociągi. Sierpowo było wśród sześciu wsi, w których miały powstać, obok Nadziejewa. [225](https://bibliotekacyfrowa.eu/Content/71817/PDF/77754.pdf#page=5)
 
@@ -1090,6 +1098,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1968** — Gromada Sierpowo pod urzędem stanu cywilnego w Czarnem. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
 **25 IX 1969** — Gazeta podaje wynik kombajnu z bazy w Sierpowie: 167 hektarów w jedne żniwa. [211](https://bibliotekacyfrowa.eu/Content/70036/PDF/74895-0001.pdf#page=5)
+
+**1970** — Gromada Sierpowo ma 1582 mieszkańców, cztery szkoły i osiem sklepów. [242](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100)
 
 **1971–72** — Koniec gromady, następnie utworzenie gminy Czarne. [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) [60](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038527_106118430)
 
@@ -2075,6 +2085,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 240. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
    Berlin 1898, powiat Schlochau. Gmina nr 10 na s. 156–157, obszar dworski nr 88 na s. 160–161 i przypis. — Odczyt ze skanu · XII 2026
+
+241. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) · PL  
+   Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 102. Przy Breitenfelde rubryka z polską nazwą jest pusta. — Odczyt ze skanu · XII 2026
+
+242. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+   Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 151: ziemia orna według wsi i klas w 1970 roku. S. 69–71, 80, 90, 110–111 i 212–213: gromada Sierpowo. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
