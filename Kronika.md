@@ -280,6 +280,8 @@ Wielu ludzi nie chciało iść do wojska. Źródło pisze tak przede wszystkim o
 
 Około 1800 roku na południowy wschód od zabudowy wiejskiej powstał folwark. Drogą od dworu dochodziło się do alei bukowej. Po jednej stronie były lipy tworzące altanę, po drugiej prostokątna polana. Na sad i warzywnik przeznaczono południową część ogrodu. Późniejszy dwór z przełomu XIX i XX wieku został w ostatnich latach rozebrany i zastąpiony współczesnym domem. Z gminnego opracowania znamy jeszcze układ parku. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
+Datę potwierdza mapa Schroettera, zmierzona w terenie w latach 1796–1802. Folwark *Vorw. Breitenfelde* stoi na niej osobno, nad strumieniem, tam gdzie później był dwór z parkiem. W samej wsi widać kościół i drugie podwórze, a w lesie na zachodzie siedzibę podleśniczego, *Berkrig*. [245](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [Starą mapę można nałożyć na dzisiejsze zdjęcie](https://adamzorib.github.io/czarne/okolica-1800.html#sierpowo).
+
 W księgach adresowych i wykazach właścicieli pojawiają się kolejno nazwiska Böse, Pauly i Steffen. Przed nimi, w szkolnym wykazie z 1887 roku jako właściciel dóbr rycerskich figuruje von Benda. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) Podaje go też książka adresowa z 1885 roku. [119](https://archive.org/details/17524144128888bsb-11654085) Bösego znajdziemy w 1894 roku, przy majątku liczącym 1116 hektarów. W 1906 roku odnotowano Wilhelma Bösego, w 1909 Oskara Pauly’ego, a w 1922 Christopha Steffena. Również w tych zestawieniach zmienia się wielkość majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 ![Aleje, klomb i warzywnik](assets/plan32.jpg)
@@ -2105,6 +2107,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 244. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) · DE  
    Elbing 1937, s. 3–12 i 20–29. Kasztelania szczycieńska i zakładanie wsi. Autor chwali Zakon, bierzemy z książki tylko fakty. — Odczyt ze skanu · XII 2026
+
+245. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · DE  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 roku. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
