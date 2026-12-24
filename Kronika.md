@@ -334,6 +334,14 @@ Rozporządzeniem królewskim z 26 lutego 1880 roku młyn i Breitenfelder Remme
 
 W listopadzie 1898 roku działka „Breitenfelder Mühle” należała do Hermanna Allersa, kupca ze Szczecinka. Według gazety odkrył tam duże złoże ziemi okrzemkowej, po niemiecku Kieselguhr. Gazeta pisała o niej jako o rodzaju piasku potrzebnym w hutach szkła. Na co dzień sprowadzano ją z daleka, głównie ze Szwecji. Czy Allers zaczął wydobycie, nie wiemy. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up)
 
+### Młyn Jakuba Egberta
+
+Drugi młyn nad Gwdą ma dziś nazwę Domyśl. Po niemiecku nazywał się Eggebrechtsmühle, najpewniej od młynarza Jakuba Egberta. 21 czerwca 1619 roku przyszedł on do starosty Jana Weyhera w Człuchowie. Przydarzyło mu się nieszczęście, stracił dokument na młyn. Mówił, że ojciec kupił ten młyn za 120 polskich florenów i spokojnie w nim siedział przez długie lata. Potwierdzili to świadkowie. Starosta wystawił nowe pismo, a trzy lata później zatwierdził je w Warszawie król Zygmunt III. [253](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Młyn nazywano wtedy barkryjskim, od pobliskiej strugi. Egbert płacił 34 floreny rocznie: 20 czynszu, 6 zamiast pracy na zamku i 8 za łąki i pastwiska. Miał też dodatkowe zadanie. Za rzeką zaczynało się Pomorze i stamtąd przychodzono po drewno z królewskiego lasu. Młynarz miał trzymać „wierną straż” i pilnować, żeby nikt nie wycinał i nie wywoził drzew. [253](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+W 1664 roku, cztery lata po wojnie ze Szwedami, młynarzem był Ertman Mantyn. Pokazał urzędnikom królewskie pismo z 1622 roku. Młyn z jednym kołem był „dotychczas nie gotowy”, więc płacił tylko połowę, 17 florenów. Urzędnicy zapisali go jako „Exbretski alias Borkryski”. Nazwa od Egberta już się więc przyjęła. [254](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
 Eggebrechtsmühle też miało swój ruch. We wrześniu 1846 roku właściciel Moses Steinert chciał przebudować śluzę między młynem zbożowym a tartakiem i poszerzyć ją o dwie stopy. Landrat dał sąsiadom cztery tygodnie na sprzeciw. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
 Steinert był tu najpewniej od niedawna. W lutym 1845 roku sąd w Czarnem wystawił Eggebrechtsmühle na licytację po zmarłym młynarzu Johannie Steffenie. Młyn z gruntem wyceniono na 5483 talary, a termin wyznaczono na 23 października. Wyniku licytacji nie znamy. Nie wiemy też, czy Johann był krewnym Steffena z Breitenfelder Mühle. [136](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up)
@@ -961,6 +969,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1617** — Kościół zaliczony do dekanatu w Czarnem. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up)
 
+**21 VI 1619** — Młynarz Jakub Egbert dostaje nowe pismo na młyn, dziś Domyśl. [253](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1664** — Młyn Egberta po wojnie wciąż nie jest gotowy. [254](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
 **1668** — Datowanie zachowanego kościoła według NID. [21](https://zabytek.pl/pl/obiekty/sierpowo-kosciol-fil-pw-sw-judy-tadeusza)
 
 **1670** — Johann Georg von Born jest panem na Breitenfelde. Wymieniono go tak jeszcze w 1685 roku. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
@@ -1261,6 +1273,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Melchior Born** — Nadanie z 1552 roku
 
 **Piotr, Marek i Tomasz Bornowie** — Płatnicy podatku w 1570 roku
+
+**Jakub Egbert** — Młynarz, 1619 rok
+
+**Ertman Mantyn** — Młynarz, 1664 rok
 
 **Theodor Raddatz** — Eggebrechtsmühle · 1906
 
@@ -2177,6 +2193,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 252. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496) · DE  
    Königliches Statistisches Bureau, Berlin 1874. S. 482–483, nr 11, i s. 486–487, nr 103 „Breitenfelde”: gmina 195 osób, obszar dworski 274, razem 46 domów; w 1867 roku 343 i 163 osoby. Obszar dworski stoi na obrazie 500. — Odczyt ze skanu · XII 2026
+
+253. [Paul Panske (wyd.), Documenta Capitaneatus Slochoviensis 1471–1770](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   Fontes Towarzystwa Naukowego w Toruniu 28, Toruń 1935. Nr 56, s. 72–73 (obrazy 94–95): pismo starosty z 21 VI 1619 r. Nr 65, s. 85 (obraz 107): potwierdzenie króla z 20 IV 1622 r., z dopiskiem późniejszej ręki „Egbrets Mühle”. Po łacinie. To, że nazwa młyna pochodzi od Egberta, jest naszym wnioskiem. — Odczyt ze skanu · XII 2026
+
+254. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   Wyd. J. Paczkowski, Toruń 1938, s. 174 (obraz 192), młyny starostwa człuchowskiego. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
