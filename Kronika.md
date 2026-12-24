@@ -1390,7 +1390,7 @@ Doliną po zachodniej stronie arkusza płynie rzeka, nad którą pracował sierp
 
 Prześledź rzekę od Czarnego w stronę ujścia do Gwdy. Jej doliną można się kierować, szukając miasta na mapie. [65](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
 
-**Kroniki okolicy** [Kijno](https://adamzorib.github.io/kijno/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Kijno](https://adamzorib.github.io/kijno/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Drogą do kościoła
 
