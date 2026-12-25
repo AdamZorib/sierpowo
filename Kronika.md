@@ -12,7 +12,7 @@ Sierpowo ma wyjątkowo dobrze udokumentowany spór o rozmiary wsi. Zachowały s
 
 Według datowania Paula Panskego było to 21 marca 1350 roku. Komtur człuchowski Ludolf Hake nadał Jakubowi, zapisanemu jako Jacob Bernkows, i jego dziedzicom wieś Breitenfelde na prawie chełmińskim. Z 71 włók siedem przypadało sołtysowi, cztery przeznaczono na utrzymanie plebana. Sołtys otrzymał też trzecią część dochodów z sądów i połowę karczmy. Miał pełnić służbę wojskową na takich zasadach jak inni sołtysi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
-Była to jedna z pierwszych wsi, które Zakon założył w tej stronie komturstwa. Rządził Pomorzem od 1309 roku, ale zaczął od okolic Człuchowa i Chojnic. Na ziemię dzisiejszej gminy Czarne przeszedł mniej więcej w połowie stulecia. [244](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Wcześniej podlegała ona najpewniej [kasztelanowi ze Szczytna](https://adamzorib.github.io/czarne/kasztelania.html).
+Była to jedna z pierwszych wsi, które Zakon założył w tej stronie komturstwa. Rządził Pomorzem od 1309 roku, ale zaczął od okolic [Człuchowa](https://adamzorib.github.io/czluchow/) i Chojnic. Na ziemię dzisiejszej gminy Czarne przeszedł mniej więcej w połowie stulecia. [244](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Wcześniej podlegała ona najpewniej [kasztelanowi ze Szczytna](https://adamzorib.github.io/czarne/kasztelania.html).
 
 ![Siedemdziesiąt jedna włók](assets/p62.jpg)
 
