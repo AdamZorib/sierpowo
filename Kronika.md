@@ -260,7 +260,9 @@ Wykaz dóbr rycerskich Prus, wydany w 1857 roku, podaje jako właściciela radc�
 
 Książka adresowa z 1858 roku liczy już 301 mieszkańców, bez młyna. Podaje też nazwiska. Dobra należały do Berndta, dzierżawił je Otto, a młyn miał Steffen. Steffena jako właściciela młyna znamy też z ogłoszenia z 1824 roku. Czy to ten sam człowiek, nie wiemy. Eggebrechtsmühle miała 19 mieszkańców. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
-Później dobra miał baron Wilhelm von Ledebur. Podaje go almanach rodów baronowskich na 1871 rok. Urodził się 17 września 1807 roku i był emerytowanym radcą rejencyjnym. W 1841 roku ożenił się z Hermine von Kleist. Almanach wymienia siedmioro ich dzieci, urodzonych w latach 1842–1852. Kiedy kupił Sierpowo, nie podaje. W 1858 roku właścicielem był jeszcze Berndt. [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
+Nazwisko Otto jest też w rubryce rodzinnej. W czerwcu 1855 roku berlińska gazeta podała zaręczyny Elfriede Otto z Breitenfelde z Carlem Doerschlagiem z [Domisławia](https://adamzorib.github.io/domislaw/). [256](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OGW56ZM2N22X373TFTJEXSGTKKWZDNDK?issuepage=4) W październiku 1859 roku właściciel, radca sądowy Berndt, szukał dzierżawcy na osiemnaście albo dwadzieścia cztery lata od św. Jana 1860 roku. Ogłoszenie podpisał w Zeitz w Saksonii. Dwór miał 2400 mórg pod pługiem, a folwark Remmen około 300 mórg po wykarczowanym lesie i 180 mórg łąk. Budynki były nowe, dom pański stał w ładnym parku. Dzierżawca musiał mieć od dziesięciu do piętnastu tysięcy talarów. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQOROA5HTVMGXS55IQPYXXEFO7K4GI6W?issuepage=8)
+
+Później dobra miał baron Wilhelm von Ledebur. Podaje go almanach rodów baronowskich na 1871 rok. Urodził się 17 września 1807 roku i był emerytowanym radcą rejencyjnym. W 1841 roku ożenił się z Hermine von Kleist. Almanach wymienia siedmioro ich dzieci, urodzonych w latach 1842–1852. Kiedy kupił Sierpowo, nie podaje. Jesienią 1859 roku właścicielem był jeszcze Berndt. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQOROA5HTVMGXS55IQPYXXEFO7K4GI6W?issuepage=8) [141](https://archive.org/details/bub_gb_OkYNAAAAYAAJ/page/n406/mode/1up)
 
 Wilhelm von Ledebur zmarł w Breitenfelde 24 stycznia 1871 roku. Rodzina mieszkała tu dalej. 23 czerwca 1874 roku jego córka Elisabeth wyszła w Breitenfelde za kuzyna, Ernsta von Ledebura. Wdowa Hermine zmarła tu 22 kwietnia 1877 roku. Miesiąc później, 23 maja, urodził się tu syn Elisabeth i Ernsta, Gerhard. 25 lipca był jeszcze ślub drugiej córki, Wilhelmine. Almanach na 1879 rok dopisał przy Breitenfelde, że dobra są już sprzedane. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492)
 
@@ -438,11 +440,27 @@ Notatka z Lędyczka o zmianie granic okręgów szkolnych. [93](https://archive
 
 S. 82, nr 4. Przy szkole wymieniono również pastora Müllera z Lędyczka. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
+### Śmierć nauczyciela Merkera
+
+We wrześniu 1910 roku berlińska „Tägliche Rundschau” wydrukowała list oburzonego czytelnika. Jego krewny był nauczycielem w Breitenfelde i właśnie umarł na tyfus. Miał 34 lata. Zostawił żonę i troje małych dzieci. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5)
+
+Według listu tyfus był we wsi od kilku miesięcy, a lekarz powiatowy uznał studnie za skażone. Chory leżał w budynku szkoły. Mimo to pomocnik uczył tam dzieci aż do dnia jego śmierci. Krewny miał żal do lekarza, który leczył nauczyciela, do lekarza powiatowego i do landrata.
+
+Dzień po pogrzebie rodzina wróciła na cmentarz. Już z daleka zobaczyła wokół mogiły dwa czerwone pasy. Były to jelita. Krewny pisał, że owinęli je w nocy mieszkańcy, żeby zaraza się nie szerzyła. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5) Skąd to wiedział, nie podał.
+
+![Dwa czerwone pasy](assets/tyfus1910.webp)
+
+Fragment listu krewnego nauczyciela z 17 września 1910 roku. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5)
+
+Cztery dni później gazeta wydrukowała odpowiedź landrata z Człuchowa. Dopiero z niej znamy nazwisko nauczyciela: Merker. Landrat twierdził, że Merker zaraził się od własnych dzieci, kiedy je pielęgnował. Lekarz powiatowy był u nich dwa razy i zostawił zalecenia na piśmie. Mieszkanie było dobrze oddzielone od klas, więc szkoły nie trzeba było zamykać. Odkażono je 14 września, już po pogrzebie. O jelitach na grobie landrat nie wspomniał wprost. Napisał tylko, że wobec zabobonu ludności władze są bezsilne. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DKGKTAITKDEJVG6LN6UG2S6H45SIWDGT?issuepage=5) Ile osób zachorowało we wsi, nie podała żadna strona.
+
 ### 444 tysiące marek
 
 Von Benda był tu właścicielem już w czerwcu 1878 roku. Przejął wtedy obowiązki urzędnika stanu cywilnego okręgu Krummensee po baronie von Ledebur, również z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) Baron von Ledebur miał ten urząd od 1874 roku. Wykaz nazywa go właścicielem dóbr, ale imienia nie podaje. [162](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Nie mógł to być Wilhelm, bo zmarł trzy lata wcześniej. Najpewniej był to ktoś z jego rodziny, syn albo zięć. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492) W listopadzie 1883 roku von Bendę zastąpił nauczyciel Steinhaus z Krummensee. Zastępcą urzędnika został nauczyciel Hinz z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) [113](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
 
 Żona Kurta von Bendy trafiła do tekstu Theodora Fontanego, jednego z najbardziej znanych niemieckich pisarzy XIX wieku. W 1890 roku Fontane opisał życie berlińskiego malarza Wilhelma Gentza. Dodał, że jego córka Mirjam wyszła w 1883 albo 1884 roku za właściciela dóbr Breitenfelde. Teść Mirjam był posłem do Reichstagu i miał dobra Rudow pod Berlinem. Rzeźbiarz Klein wykonał popiersie Mirjam, które Fontane uznał za znakomite. [182](https://www.digitale-sammlungen.de/de/view/bsb11521086?page=97) 28 marca 1884 roku Mirjam urodziła córkę, więc ślub był najpewniej w 1883 roku. [183](https://www.digitale-sammlungen.de/de/view/bsb11500046?page=115)
+
+W styczniu 1879 roku inspektor Schmidt, który pilnował gospodarstwa w Breitenfelde, dostał medal za ratowanie życia. Kogo uratował, urzędowa gazeta nie podała. [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T3DL7QQIJHIDW4SB2X7T7HQ3UDMKS7QY?issuepage=1)
 
 Von Benda zasiadał też w sejmiku powiatowym. W 1883 roku z dwoma innymi członkami, Zieroldem i Honigiem, zaskarżył wybór landrata Scheffera do sejmu prowincji. Twierdzili, że landrat za krótko mieszka w Prusach Zachodnich. 31 maja sąd oddalił skargę i obciążył ich kosztami. [184](https://www.digitale-sammlungen.de/de/view/bsb11480786?page=127)
 
@@ -462,7 +480,11 @@ Krótka notatka w rubryce o zmianach własności. [81](https://archive.org/det
 
 Jak wyglądał ten majątek pod zarządem Bösego? W książce adresowej z 1903 roku ma nadal 1116 hektarów, z czego 966 zajmowały pola i ogrody. W stajniach, oborach i owczarni naliczono 43 konie, 182 sztuki bydła, 138 świń i 926 owiec. Eggebrechtsmühle, z młynem wodnym i tartakiem, było osobnym dobrem o powierzchni 384 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
+W lipcu 1903 roku Böse chciał majątek sprzedać. W ogłoszeniu podał 649 hektarów dobrej ziemi z dużym starym parkiem i 254 hektary folwarku Remmen, gdzie były las, łąki i pastwiska. Książka adresowa z tego samego roku daje mu więcej, 1116 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) Zachwalał też sąsiedztwo poligonu w Hammersteinie. Dzięki niemu łatwo było zbyć wszystko, co dał majątek. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUPGW2WRN4OS63DY2WI6GCAHTWSJY2CR?issuepage=6)
+
 Trzy lata później ogólnoniemiecka książka adresowa nadal wymienia w Breitenfelde Wilhelma Bösego. W Eggebrechtsmühle gospodarował wtedy Theodor Raddatz. [120](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
+
+W maju 1906 roku na sprzedaż był już tylko majątek resztowy, najwyżej 2000 mórg. Tak nazywano dwór z ziemią, która została po podziale dóbr. Sprzedawała go berlińska spółka Preußische Grundstücks-Gesellschaft. Chwaliła się, że tak ułożyła pola, by cała ziemia leżała wokół podwórza. Oglądać można było po umówieniu się z Williamem Caminerem w Hammersteinie. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AATILBYYDSMB6545DSVXTYDQBG24Y4DK?issuepage=19) Dwa tysiące mórg to około 510 hektarów. W 1903 roku dobra miały ich 1116, [96](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) a obszar dworski w 1910 roku 680,5. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) Część ziemi najpewniej więc odłączono.
 
 W czerwcu 1907 roku majątek znów zmienił właściciela. „Thorner Zeitung” podała, że za 550 tysięcy marek kupił go Pauly ze Schildbergu. Powierzchnię oceniono na około 3500 mórg. Sprzedającego nie wymieniono. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599350/page/n1/mode/1up)
 
@@ -470,7 +492,11 @@ W czerwcu 1907 roku majątek znów zmienił właściciela. „Thorner Zeitung�
 
 Cena 550 tysięcy marek za około 3500 mórg. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599350/page/n1/mode/1up)
 
+Dwór miał wobec wsi stary obowiązek. Osiemnastu gospodarzom musiał dawać drewno na naprawę i budowę mostów. W marcu 1908 roku urząd ogłosił, że ten obowiązek zostanie spłacony. [261](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SK674XBMG5X5Z5M2C2PN7PQLZWYHHLAZ?issuepage=19)
+
 Oskar Pauly był znany także w Gdańsku. W 1914 roku stanął na czele rady nadzorczej nowo założonego spółdzielczego Banku Rolników. Na początku bank miał jedenastu członków i 39 tysięcy marek kapitału. [82](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_082_168631/page/n1/mode/1up)
+
+Pauly wszedł też w zupełnie inny interes. Latem 1916 roku w Berlinie zarejestrowano spółkę do wyrobu i sprzedaży elektrycznych aparatów medycznych. Założyli ją śpiewak operowy na emeryturze Emil Stammer, inżynier Adolf Gerdes i Oskar Pauly z Breitenfelde. Mieli razem prawa do wynalazku, elektrycznego wibratora obrotowego. Kapitał wynosił 20 000 marek. [264](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQVY5MHYRMS262X33ZG4WKHTXC7OTYBY?issuepage=9)
 
 ### Kogo szukał dwór
 
@@ -608,6 +634,8 @@ S. 18, nr 10. W 47 domach żyło 70 gospodarstw domowych. 353 ewangelików i 1
 ![Sierpowo na mapie topograficznej](assets/mapa.webp)
 
 Fragment arkusza Hammerstein. Na końcu kroniki można przejść od znaku do znaku. [65](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
+
+Na początku lipca 1939 roku gazeta z Jever, nad Morzem Północnym, pisała o burzach na Pomorzu. W Breitenfelde deszcz położył zboże, a kartofliska stały pod wodą. Wiatr zrywał dachy i wybijał szyby, woda wlewała się do domów. Trąba powietrzna przeszła przez wieś z południowego zachodu na północny wschód, łamała drzewa i wyrywała je z korzeniami. [265](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IDHGAYXHRFKD76RRGW2KBTXHPBXXIHRI?issuepage=7)
 
 ### Cztery telefony w książce z 1942 roku
 
@@ -1037,6 +1065,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1858** — Książka adresowa: 301 mieszkańców, właściciel Berndt, dzierżawca Otto. [130](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n344/mode/1up)
 
+**X 1859** — Berndt szuka dzierżawcy dóbr na co najmniej osiemnaście lat. [257](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQOROA5HTVMGXS55IQPYXXEFO7K4GI6W?issuepage=8)
+
 **1864** — Wyrok na oszusta, który udawał, że leczy dziecko gospodyni Gehrke. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/2up)
 
 **VI 1869** — Zatwierdzona część projektu spółki drenarskiej Breitenfelde-Domslaw. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up)
@@ -1093,9 +1123,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 V 1902** — Powstaje spółdzielnia elektryczna Wangerow-Breitenfelde. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up)
 
+**VII 1903** — Böse wystawia majątek na sprzedaż. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUPGW2WRN4OS63DY2WI6GCAHTWSJY2CR?issuepage=6)
+
 **1 I 1904** — Rusza elektrownia przy sierpowskim młynie. [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up)
 
 **1906** — Wilhelm Böse w Breitenfelde, Theodor Raddatz w Eggebrechtsmühle. [120](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen)
+
+**V 1906** — Na sprzedaż jest majątek resztowy do 2000 mórg. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AATILBYYDSMB6545DSVXTYDQBG24Y4DK?issuepage=19)
+
+**IX 1910** — Na tyfus umiera nauczyciel Merker. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5) [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DKGKTAITKDEJVG6LN6UG2S6H45SIWDGT?issuepage=5)
 
 **1 XII 1910** — Spis wymienia dwie jednostki o łącznej ludności 395 osób. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
@@ -1110,6 +1146,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 VI 1925** — Spis ludności, którego wyniki przedstawiono później według granic z 1930 r. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **1927** — 72 dzieci w trzech klasach. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+
+**VII 1939** — Oberwanie chmury i trąba powietrzna. [265](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IDHGAYXHRFKD76RRGW2KBTXHPBXXIHRI?issuepage=7)
 
 **9 IX 1940** — Do majątku trafia Jean Massé, francuski jeniec numer 83186. [250](http://stalag2b.free.fr/Masse.html)
 
@@ -2202,6 +2240,36 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 255. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 11: Breitenfelde, wyznanie ewangelickie, dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach. — Odczyt ze skanu · XII 2026
+
+256. [National-Zeitung, 1 VI 1855](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OGW56ZM2N22X373TFTJEXSGTKKWZDNDK?issuepage=4) · DE  
+   S. 4, zaręczyny Elfriede Otto z Breitenfelde koło Hammersteinu z Carlem Doerschlagiem z Domslaff. — Odczyt ze skanu · XII 2026
+
+257. [National-Zeitung, 2 XI 1859](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MQOROA5HTVMGXS55IQPYXXEFO7K4GI6W?issuepage=8) · DE  
+   S. 8, dobra Breitenfelde z folwarkiem Remmen do wzięcia w dzierżawę od św. Jana 1860 roku. Podpis: Berndt, Kreisgerichtsrath, Zeitz, 26 X 1859. — Odczyt ze skanu · XII 2026
+
+258. [Deutscher Reichsanzeiger, 11 I 1879](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T3DL7QQIJHIDW4SB2X7T7HQ3UDMKS7QY?issuepage=1) · DE  
+   S. 1, medal za ratowanie życia dla inspektora Schmidta z Breitenfelde. — Odczyt ze skanu · XII 2026
+
+259. [Deutsche Tageszeitung, 17 VII 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUPGW2WRN4OS63DY2WI6GCAHTWSJY2CR?issuepage=6) · DE  
+   S. 6, ogłoszenie Bösego: „Mein Rittergut Breitenfelde”, 649 hektarów i folwark Remmen, 254 hektary. — Odczyt ze skanu · XII 2026
+
+260. [Deutsche Tageszeitung, 20 V 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AATILBYYDSMB6545DSVXTYDQBG24Y4DK?issuepage=19) · DE  
+   S. 19, „Rittergutsverkauf”: Breitenfelde jako majątek resztowy do 2000 mórg. Podpis: Preußische Grundstücks-Gesellschaft, Berlin. — Odczyt ze skanu · XII 2026
+
+261. [Deutscher Reichsanzeiger, 31 III 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SK674XBMG5X5Z5M2C2PN7PQLZWYHHLAZ?issuepage=19) · DE  
+   S. 19, spłata obowiązku dawania drewna na mosty osiemnastu gospodarzom. — Odczyt ze skanu · XII 2026
+
+262. [Tägliche Rundschau, 17 IX 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5) · DE  
+   S. 5, „Ein Schrei der Entrüstung”: list krewnego nauczyciela z Breitenfelde. — Odczyt ze skanu · XII 2026
+
+263. [Tägliche Rundschau, 21 IX 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DKGKTAITKDEJVG6LN6UG2S6H45SIWDGT?issuepage=5) · DE  
+   S. 5, odpowiedź landrata powiatu człuchowskiego w sprawie nauczyciela Merkera. — Odczyt ze skanu · XII 2026
+
+264. [Deutscher Reichsanzeiger, 8 VIII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQVY5MHYRMS262X33ZG4WKHTXC7OTYBY?issuepage=9) · DE  
+   S. 9, rejestr handlowy w Berlinie, nr 14 234: spółka Stammera, Gerdesa i Pauly’ego. — Odczyt ze skanu · XII 2026
+
+265. [Jeversches Wochenblatt, 6 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IDHGAYXHRFKD76RRGW2KBTXHPBXXIHRI?issuepage=7) · DE  
+   S. 7. Wiadomość o burzach na Pomorzu, w tym o oberwaniu chmury i trąbie powietrznej w Breitenfelde. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
