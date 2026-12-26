@@ -2,7 +2,7 @@
 
 Kronika lokalna wsi w gminie Czarne. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
 
-## 1350–1413 · Ile ziemi dostali mieszkańcy?
+## 1352–1413 · Ile ziemi dostali mieszkańcy?
 
 Sierpowo ma wyjątkowo dobrze udokumentowany spór o rozmiary wsi. Zachowały się teksty dwóch przywilejów. Pierwszy wylicza należne włóki. W drugim komtur przyznaje gospodarzom rację po powtórnym pomiarze. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -10,13 +10,13 @@ Sierpowo ma wyjątkowo dobrze udokumentowany spór o rozmiary wsi. Zachowały s
 
 ### Niedziela Palmowa w Człuchowie
 
-Według datowania Paula Panskego było to 21 marca 1350 roku. Komtur człuchowski Ludolf Hake nadał Jakubowi, zapisanemu jako Jacob Bernkows, i jego dziedzicom wieś Breitenfelde na prawie chełmińskim. Z 71 włók siedem przypadało sołtysowi, cztery przeznaczono na utrzymanie plebana. Sołtys otrzymał też trzecią część dochodów z sądów i połowę karczmy. Miał pełnić służbę wojskową na takich zasadach jak inni sołtysi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Była Niedziela Palmowa, najwcześniej 1 kwietnia 1352 roku. Komtur człuchowski Ludolf Hake nadał Jakubowi, zapisanemu jako Jacob Bernkows, i jego dziedzicom wieś Breitenfelde na prawie chełmińskim. Z 71 włók siedem przypadało sołtysowi, cztery przeznaczono na utrzymanie plebana. Sołtys otrzymał też trzecią część dochodów z sądów i połowę karczmy. Miał pełnić służbę wojskową na takich zasadach jak inni sołtysi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Była to jedna z pierwszych wsi, które Zakon założył w tej stronie komturstwa. Rządził Pomorzem od 1309 roku, ale zaczął od okolic [Człuchowa](https://adamzorib.github.io/czluchow/) i Chojnic. Na ziemię dzisiejszej gminy Czarne przeszedł mniej więcej w połowie stulecia. [244](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Wcześniej podlegała ona najpewniej [kasztelanowi ze Szczytna](https://adamzorib.github.io/czarne/kasztelania.html).
 
 ![Siedemdziesiąt jedna włók](assets/p62.jpg)
 
-Nr 29, s. 44. W tekście szukaj rzymskiej liczby LXXI. Redaktor objaśnia datowanie w nagłówku. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Nr 29, s. 44. W tekście szukaj rzymskiej liczby LXXI. Rok 1350 z nagłówka wydawca sprostował na s. 207. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 Zostawało 60 włók. Termin płatności przypadał na św. Marcina. Z każdej gospodarz miał oddać osiem miar żyta, po cztery jęczmienia i owsa oraz dwie kury. Dochodziły trzy dni pracy. Przywilej otwierał także dostęp do wody i pastwisk na sąsiednim terenie. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -44,11 +44,11 @@ Nad dokumentem pisarz zapisał: „Sigismundo Chwalkowski undecim mansi deserti 
 
 ### Skąd dwie daty założenia?
 
-W gminnym zarysie i programie opieki nad zabytkami występuje rok 1352, a imiona i nazwiska stron mają różne brzmienie. Panske podaje rok 1350 na podstawie odnowienia z 1381 roku. Tę datę spotykamy także u Friedricha Lorentza i w słowniku Instytutu Języka Polskiego PAN. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [3](https://czarne.pl/solectwo-sierpowo.html) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=60) [6](https://rcin.org.pl/ijp/Content/236241/NMPol_XIII%20%E2%80%93%20ostateczny%20pdf.pdf#page=186)
+W gminnym zarysie i programie opieki nad zabytkami występuje rok 1352, a imiona i nazwiska stron mają różne brzmienie. Panske w nagłówku dokumentu wydrukował rok 1350, bo tak podaje odnowienie z 1381 roku. Tę datę spotykamy także u Friedricha Lorentza i w słowniku Instytutu Języka Polskiego PAN. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [3](https://czarne.pl/solectwo-sierpowo.html) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=60) [6](https://rcin.org.pl/ijp/Content/236241/NMPol_XIII%20%E2%80%93%20ostateczny%20pdf.pdf#page=186)
 
-W samym nadaniu Winrich von Kniprode nosi już tytuł wielkiego mistrza. Tymczasem według „Deutsche Biographie” wybrano go dopiero 6 stycznia 1352 roku. To jedyny argument przeciw dacie z nagłówka. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [66](https://www.deutsche-biographie.de/118633791.html)
+W samym nadaniu Winrich von Kniprode nosi już tytuł wielkiego mistrza. Tymczasem według „Deutsche Biographie” wybrano go dopiero 6 stycznia 1352 roku. W 1350 roku nie mógł więc jako wielki mistrz zgodzić się na założenie wsi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [66](https://www.deutsche-biographie.de/118633791.html)
 
-Za rokiem 1350 przemawia więcej. Odnowienie z 1381 roku podaje dzień i rok nadania, Niedzielę Palmową 1350 roku. W druku rok zapisano cyframi rzymskimi, „M°CCC° in dem L° iare”. Na tej samej stronie wydania Panske zamieścił inny dokument Ludolfa Hakego, numer 28, wystawiony w środę 17 marca 1350 roku. Cztery dni przed naszą niedzielą był więc komturem w Człuchowie. W listopadzie 1354 roku urząd ten sprawował już Henryk von Thabach, a Hake wystąpił tylko jako świadek. Najprostsze wyjaśnienie jest takie, że pisarz z 1381 roku przepisał dawną treść i dodał Winrichowi tytuł, pod którym go pamiętano. To wniosek, nie wiadomość z dokumentu. Bliżej nam jednak do 1350 roku niż do 1352. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Panske sam to zauważył. W uzupełnieniach na końcu tej samej książki, na stronie 207, napisał, że przywilej nie mógł powstać w 1350 roku. Najwcześniejsza możliwa data to Niedziela Palmowa 1 kwietnia 1352 roku. Dopuścił też 17 marca 1353 roku, a może nawet 6 kwietnia 1354 roku. Później już nie, bo w listopadzie 1354 roku komturem był Henryk von Thabach, a Ludolf Hake wystąpił tylko jako świadek. Odnowienie z 1381 roku podaje dzień i rok nadania, Niedzielę Palmową 1350 roku. W druku rok zapisano cyframi rzymskimi, „M°CCC° in dem L° iare”. Pisarz najpewniej pomylił rok. Rok 1352 z gminnego zarysu może więc być prawdziwy. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
 ![Wersja z roku 1352](assets/plan33.jpg)
 
@@ -470,7 +470,7 @@ Jeszcze za jego czasów do dworu trafiła poczta. Od 24 października 1887 roku 
 
 Cztery dni później w majątku się paliło. 28 października ogień zniszczył część budynku, w którym były piekarnia i kuźnia. Dwór miał własną sikawkę i to nią ugaszono pożar. Szkodę oceniono na około 100 marek. [238](https://bibliotekacyfrowa.eu/Content/84421/90218.pdf#page=2)
 
-W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Breitenfelde za 444 tysiące marek. Nabywcę nazwano „einem Herrn Böse”. Jeśli transakcja objęła całe 1116 hektarów znane ze spisu z 1885 roku, wypada niecałe czterysta marek za hektar. Notatka powierzchni nie podaje. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Breitenfelde za 444 tysiące marek. Nabywcę nazwano krótko: „einen Herrn Böse”, czyli pewien pan Böse. Jeśli transakcja objęła całe 1116 hektarów znane ze spisu z 1885 roku, wypada niecałe czterysta marek za hektar. Notatka powierzchni nie podaje. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 Gazeta z Chojnic wiedziała o nim więcej. Böse żył dotąd z kapitału w Landsbergu nad Wartą, dzisiejszym Gorzowie Wielkopolskim, i miał przejąć majątek już na początku następnego miesiąca. Cenę podała trochę niższą, 440 tysięcy marek. [239](https://bibliotekacyfrowa.eu/Content/85067/91984.pdf#page=3) Która liczba jest właściwa, nie wiemy.
 
@@ -520,7 +520,7 @@ Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. Miasto Hamme
 
 Elektrownię opisał w 1913 roku inżynier Adolf Ludin. Dawny jaz piętrzył wodę o 0,9 metra. Nowy stopień zbudowano kilometr niżej i miał 2,6 metra spadu. Z właścicielami łąk toczyły się długie i kosztowne spory. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
 
-Elektrownia ruszyła 1 stycznia 1904 roku. W marcu 1908 roku nosiła już nazwę Lottin, od dzisiejszego Lotynia, i była spółdzielnią. W inwestycję włożono 690 tysięcy marek. Statystyka wymienia Breitenfelde wśród miejscowości, które dostawały stąd prąd. Nie wiemy, czy chodziło o wieś, dwór, czy sam młyn. Na planie z 1907 roku linia omija wieś od zachodu i północy, a przy zabudowaniach Breitenfelde nie ma transformatora. Według Ludina ten układ sieci pokazuje stan z 1 lipca 1906 roku. [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up) [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
+Według statystyki z 1908 roku elektrownia ruszyła 1 stycznia 1904 roku. Ludin podaje rok 1901, ale to za wcześnie, bo spółdzielnię założono dopiero w maju 1902 roku. Napisał też, że był to pierwszy zakład w Prusach Zachodnich urządzony do przesyłania prądu. W marcu 1908 roku nosiła już nazwę Lottin, od dzisiejszego Lotynia, i była spółdzielnią. W inwestycję włożono 690 tysięcy marek. Statystyka wymienia Breitenfelde wśród miejscowości, które dostawały stąd prąd. Nie wiemy, czy chodziło o wieś, dwór, czy sam młyn. Na planie z 1907 roku linia omija wieś od zachodu i północy, a przy zabudowaniach Breitenfelde nie ma transformatora. Według Ludina ten układ sieci pokazuje stan z 1 lipca 1906 roku. [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up) [98](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n284/mode/1up) [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
 W 1908 roku inżynier Kurt Krohne podał, że 137 kilometrów linii obsługuje 61 gospodarstw i pięć miejscowości. Woda dawała 200 kilowatów, para 120. Za kilowatogodzinę płacono średnio 12 fenigów, gdy prąd napędzał maszyny, i 27 fenigów, gdy służył do oświetlenia. Do elektrycznej orki mocy starczało tylko chwilami. [99](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n1004/mode/1up)
 
@@ -925,7 +925,7 @@ Latem 2001 roku dzieci ze wsi miały miejsce spotkań w świetlicy. W sierpniu
 
 ### Kanalizacja, droga i dawna świetlica
 
-Wiosną 2009 roku powiat chciał przebudować całą drogę z Czarnego przez Sierpowo do Buszkowa. [222](https://bibliotekacyfrowa.eu/Content/82356/89570.pdf#page=4)
+Wiosną 2009 roku powiat rozważał przebudowę całej drogi z Czarnego przez Sierpowo do Buszkowa. [222](https://bibliotekacyfrowa.eu/Content/82356/89570.pdf#page=4)
 
 Jesienią złożono wniosek o pieniądze tylko na odcinek z Czarnego do [Kijna](https://adamzorib.github.io/kijno/), cztery i pół kilometra. Dalsza część, przez Sierpowo, do niego nie weszła. [234](https://bibliotekacyfrowa.eu/Content/82459/89589.pdf#page=4)
 
@@ -985,7 +985,7 @@ Numer na belce kościoła. Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [30](ht
 
 Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
-**1350 / 1352** — Nadanie 71 włók. Dwie wersje daty, lepiej uzasadniona jest pierwsza. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [66](https://www.deutsche-biographie.de/118633791.html) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+**ok. 1352** — Nadanie 71 włók. Wydawca dokumentu najpierw podał rok 1350, potem to sprostował. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [66](https://www.deutsche-biographie.de/118633791.html) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
 **1381** — Powtórny pomiar i zwolnienie z przewozu ziarna. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
 
@@ -1470,7 +1470,7 @@ Po południowej stronie drogi, blisko wschodniego końca wsi, stoi kościół. P
 
 ## Breitenfelde im Kreis Schlochau
 
-Das heutige Sierpowo gehört zur Gemeinde Czarne. Ludolf Hake verlieh Jacob Bernkows und seinen Erben 71 Hufen zu kulmischem Recht. Panske datiert die Handfeste auf 1350. Die Nennung Winrichs von Kniprode als Hochmeister wirft jedoch Fragen auf, da er erst 1352 gewählt wurde. Für 1350 spricht, dass die Erneuerung von 1381 dieses Jahr ausdrücklich nennt. [66](https://www.deutsche-biographie.de/118633791.html) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Nach Beschwerden der Bauern ergab die Nachmessung 49½ zinspflichtige Hufen. 1381 wurde der Kornzins in eine Geldzahlung umgewandelt. Der Getreidetransport entfiel. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=60)
+Das heutige Sierpowo gehört zur Gemeinde Czarne. Ludolf Hake verlieh Jacob Bernkows und seinen Erben 71 Hufen zu kulmischem Recht. Im Druck steht das Jahr 1350, wie in der Erneuerung von 1381. Der Herausgeber Paul Panske berichtigte es im Nachtrag auf S. 207: Winrich von Kniprode, der als Hochmeister genannt wird, war 1350 noch nicht im Amt. Der früheste mögliche Tag ist der 1. April 1352. [66](https://www.deutsche-biographie.de/118633791.html) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) Nach Beschwerden der Bauern ergab die Nachmessung 49½ zinspflichtige Hufen. 1381 wurde der Kornzins in eine Geldzahlung umgewandelt. Der Getreidetransport entfiel. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=60)
 
 Im Steuerregister von 1570 heißt der Ort Brethfelda. Petrus, Marcus und Thomas Borna zahlten zusammen für 39½ besetzte Hufen, Bartholomaeus Dorągawski für 14 Hufen und ein Mühlrad. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
 
@@ -1491,7 +1491,7 @@ Im Dezember 1915 berichtete die „Ostdeutsche Presse“ über den Tod eines rus
 Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz pytania wymagające dalszych badań. W grupie niemieckiej są także indeksy niemieckich dokumentów.
 
 1. [Paul Panske (wyd.), Handfesten der Komturei Schlochau](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) · DE  
-   Gdańsk 1921. Nr 29, s. 44, nr 132, s. 143 i nr 168, s. 175. Kujawsko-Pomorska Biblioteka Cyfrowa. — Odczyt trzech dokumentów · XII 2026
+   Gdańsk 1921. Nr 29, s. 44, nr 132, s. 143 i nr 168, s. 175. S. 207: wydawca prostuje datę przywileju Breitenfelde, najwcześniej 1 kwietnia 1352 roku. Kujawsko-Pomorska Biblioteka Cyfrowa. — Odczyt trzech dokumentów · XII 2026
 
 2. [Lautwandel, hasło funfzig](https://lautwandel.de/lemma/funfzig/elswb) · DE  
    W zestawieniu słownikowym szukaj formy funfzigstehalb. Objaśnienie dawnego zapisu liczebnika w dokumencie z 1381 r. — Słownik · XII 2026
