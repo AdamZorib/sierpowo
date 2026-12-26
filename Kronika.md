@@ -8,6 +8,16 @@ Sierpowo ma wyjątkowo dobrze udokumentowany spór o rozmiary wsi. Zachowały s
 
 > **W tej kronice**Co wydarzyło się w parku w 1915 rokuKtóre osady należały do gromadyIle kosztowały jabłka z SierpowaLosy sadu po 1992 roku
 
+Gminna historia wspomina znaleziska kultury pomorskiej z drugiej połowy VI wieku przed naszą erą. Świadczą o obecności ludzi w okolicy. Na ich podstawie nie da się wykazać ciągłości osadnictwa aż po założenie wsi. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+![Ślady średniowiecza i nowożytności](assets/plan50.jpg)
+
+Pozycje 37 i 38 w wykazie stanowisk archeologicznych. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
+![Dwa kolejne stanowiska](assets/plan51.jpg)
+
+Pozycje 95 i 96. Numery po ukośniku identyfikują stanowiska na obszarze 26–28. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+
 ### Niedziela Palmowa w Człuchowie
 
 Była Niedziela Palmowa, najwcześniej 1 kwietnia 1352 roku. Komtur człuchowski Ludolf Hake nadał Jakubowi, zapisanemu jako Jacob Bernkows, i jego dziedzicom wieś Breitenfelde na prawie chełmińskim. Z 71 włók siedem przypadało sołtysowi, cztery przeznaczono na utrzymanie plebana. Sołtys otrzymał też trzecią część dochodów z sądów i połowę karczmy. Miał pełnić służbę wojskową na takich zasadach jak inni sołtysi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -58,16 +68,6 @@ Punkt 6 opisuje ulicowy układ Sierpowa. Datę warto porównać z dokumentem nr
 
 Autor wymienia Jakuba i podaje rok 1350, odsyłając do strony 44 u Panskego. [5](https://dlibra.bibliotekaelblaska.pl/Content/49831/PDF/Heft66.pdf#page=60)
 
-Gminna historia wspomina także znaleziska kultury pomorskiej z drugiej połowy VI wieku przed naszą erą. Świadczą o obecności ludzi w okolicy. Na ich podstawie nie da się wykazać ciągłości osadnictwa aż po założenie wsi. [3](https://czarne.pl/solectwo-sierpowo.html)
-
-![Ślady średniowiecza i nowożytności](assets/plan50.jpg)
-
-Pozycje 37 i 38 w wykazie stanowisk archeologicznych. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
-
-![Dwa kolejne stanowiska](assets/plan51.jpg)
-
-Pozycje 95 i 96. Numery po ukośniku identyfikują stanowiska na obszarze 26–28. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
-
 ### Krzak na granicy lasu
 
 W 1413 roku Henryk von Plauen nadał miastu Hammerstein, dzisiejszemu Czarnemu, Mokrzenicę. W opisie granicy pojawia się ciernisty krzew oraz ziemie Breitenfelde i Falkenwalde, czyli Sierpowa i Sokola. Obie wsie można odnaleźć w dokumencie wystawionym dla sąsiada. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
@@ -92,11 +92,9 @@ U góry lewej kolumny widać kolejne wersje nazwy i jej objaśnienie. [6](http
 
 5 września 1552 roku Zygmunt August wystawił w Malborku przywilej dla Melchiora Borna na Brzozowe Błota. Trzynaście lat później lustratorzy, czyli królewscy kontrolerzy dóbr, odnotowali tam mokradła, wypas, sosny z barciami i jeziora, w których się nie łowi. Roczna należność sięgała 20 florenów. Gminny zarys zalicza do majątku bagna na wschód od Gwdy. Czy chodzi o to samo miejsce, nie wiadomo. [7](https://bibliotekacyfrowa.eu/Content/478/2008-04.pdf#page=50) [3](https://czarne.pl/solectwo-sierpowo.html)
 
-### Cztery tygodnie zajazdu
+### Bornowie i Doręgowscy, 1570–1717
 
-Według gminnej historii w XVI wieku do Bornów należało 39½ łanu, a do Doręgowskiego 14. W XVII wieku wśród zależnych od dworu znalazł się Michał Kumerow, wcześniej wolny chłop. Wraz z rodziną oddał się w poddaństwo Teodorowi Wollschlegerowi. Nie znamy przyczyn tej decyzji. [3](https://czarne.pl/solectwo-sierpowo.html)
-
-Te same liczby daje rejestr poborowy z 1570 roku. Wieś nazywa się w nim Brethfelda i ma kościół. Piotr i Marek Bornowie zapłacili od 28 osiadłych łanów, Tomasz Born od 11½. Razem to 39½ łanu. Bartłomiej Doręgowski, w druku Dorągawski, płacił od 14. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262) [3](https://czarne.pl/solectwo-sierpowo.html)
+W rejestrze poborowym, czyli spisie podatkowym, z 1570 roku wieś nazywa się Brethfelda i ma kościół. Piotr i Marek Bornowie zapłacili od 28 osiadłych łanów, Tomasz Born od 11½. Razem to 39½ łanu. Bartłomiej Doręgowski, w druku Dorągawski, płacił od 14. Te same liczby powtarza gminna historia. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262) [3](https://czarne.pl/solectwo-sierpowo.html)
 
 U Piotra i Marka Bornów zapisano też dwóch zagrodników, kowala i dwie osoby określone słowem „inquilina”, najpewniej komorników, czyli ludzi bez własnego domu. U Doręgowskiego był zagrodnik i młyn o jednym kole. Za łan płacono 20 groszy, za młyńskie koło 24. Cała wieś dała 37 florenów i 22 grosze. Rachunek się zgadza, jeśli liczyć 30 groszy na floren. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
 
@@ -112,29 +110,21 @@ Piotr i Marek byli braćmi. Mówi o tym inny zapis. W 1569 roku lub niedługo po
 
 Freytag, 1905 r. Bracia Borne w ostatnim wierszu. [126](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
-W 1717 roku spór Jana Borna z Kleistem przerodził się w zajazd. Gminny opis mówi o pięćdziesięciu ludziach i czterech tygodniach trwania konfliktu. Oddzielne dzieje własności pomagają zrozumieć, dlaczego jeden akt sprzedaży nie wystarcza do ustalenia, komu w danym roku podlegała cała wieś. [3](https://czarne.pl/solectwo-sierpowo.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+Według gminnej historii w XVII wieku wśród zależnych od dworu znalazł się Michał Kumerow, wcześniej wolny chłop. Wraz z rodziną oddał się w poddaństwo Teodorowi Wollschlegerowi. Nie znamy przyczyn tej decyzji. [3](https://czarne.pl/solectwo-sierpowo.html)
+
+W 1717 roku spór Jana Borna z Kleistem przerodził się w zajazd. Gminny opis mówi o pięćdziesięciu ludziach i czterech tygodniach trwania konfliktu. [3](https://czarne.pl/solectwo-sierpowo.html) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 ### Działy A i B
 
-W części A w 1722 roku pojawia się Andrzej Teodor Grabowski młodszy, pół wieku później Ignacy. Część B przed 1736 rokiem trzymał Johann Georg Born. Po nim występuje syn Richard Moritz Lorenz, związany z polską kawalerią. W 1778 roku dział przeszedł do Ignacego Goetzendorfa-Grabowskiego, ale tę umowę unieważniono. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+W części A w 1722 roku pojawia się Andrzej Teodor Grabowski młodszy, pół wieku później Ignacy. Część B przed 1736 rokiem trzymał Johann Georg Born. Po nim występuje syn Lorenz Richard Moritz, związany z polską kawalerią. W 1778 roku dział przeszedł do Ignacego Goetzendorfa-Grabowskiego, ale tę umowę unieważniono. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
-Ignacego znajdziemy też na pruskiej liście właścicieli z 1775 roku. Hrabia Ignaz von Grabowski miał wtedy 30 lat oraz dobra Grabau i Breitenfelde. Blumfelde należało do hrabiego Adama Grabowskiego, lat 38, dawnego polskiego podpułkownika. Księga hipoteczna wymienia Adama i Ignacego wśród braci, więc to najpewniej ta sama rodzina. Tłumaczyłoby to, dlaczego Goldbeck zaliczył później Sierpowo do dóbr Blumfelde. [125](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
-
-Dzieje rodu z 1887 roku pozwalają cofnąć się o jedno pokolenie. Johann Georg von Born był panem na Breitenfelde już w 1670 roku i jeszcze w 1685. W 1677 roku ożenił się z Susanną von Frohreich. Z tej samej linii pochodził Martin Heinrich von Born, który zmarł w 1731 roku jako saski pułkownik. Jego córka Charlotte Louise wyszła w tym samym roku za Lorenza Richarda Moritza, późniejszego właściciela części Sierpowa. Rok wcześniej trzeba było prosić o zgodę na ślub, bo narzeczeni byli bliską rodziną. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
+Dzieje rodu z 1887 roku sięgają dalej wstecz. Johann Georg von Born był panem na Breitenfelde już w 1670 roku i jeszcze w 1685. W 1677 roku ożenił się z Susanną von Frohreich. Z tej samej linii pochodził Martin Heinrich von Born, który zmarł w 1731 roku jako saski pułkownik. Jego córka Charlotte Louise wyszła w tym samym roku za Lorenza Richarda Moritza, późniejszego właściciela części Sierpowa. Rok wcześniej trzeba było prosić o zgodę na ślub, bo narzeczeni byli bliską rodziną. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
 
 Wcześniej na Breitenfelde siedzieli jeszcze Bogislav von Born i jego syn Dietrich Ewald, brandenburski rotmistrz. Znamy ich z tablicy przodków bez dat. Córka Dietricha Ewalda, Margareta, wyszła za Moritza Ottona von Hertzberg z Lotynia. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
 
 Nazwisko Born nosili też zwykli mieszkańcy wsi. Autor dziejów rodu znalazł ich w księdze kościelnej i uznał za rodzinę nieszlachecką. Michael urodził się w 1783 roku, Christoph w 1789, drugi Michael w 1804, Martin w 1806, a Gottfried w 1815. W 1826 roku zmarł mieszkaniec Martin Born, a w 1829 Gottfried Born. W 1855 roku w [Lędyczku](https://adamzorib.github.io/ledyczek/) zmarł wyrobnik Carl Born. Wdowa powiedziała, że przyszedł tam z Sierpowa jako młody człowiek. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
 
-### Umowa przy kieliszku wina
-
-8 lipca 1778 roku rotmistrz Lorenz Richard Moritz von Born sprzedał swoją część Sierpowa Ignacemu Grabowskiemu. [200](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) Miał osiemdziesiąt jeden lat i nie widział. Mieszkał w swoich dobrach Lümzow, czyli w Łomczewie koło Okonka. 20 października napisał skargę do króla. Nazwał się w niej człowiekiem starym, ślepym i bezradnym. Twierdził, że Grabowski podstępnie namówił go do umowy „przy kieliszku wina” i skrzywdził na więcej niż połowę wartości. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
-
-Najpilniejszy był las. Rotmistrz prosił, żeby pod karą stu dukatów zabronić Grabowskiemu niszczyć las w Sierpowie, dopóki sprawa się nie rozstrzygnie. Sąd w Chojnicach odprawił go 30 września z niczym. Pozwu jeszcze nie złożył, bo chciał się naradzić z zięciem, porucznikiem von Manteuffel. Zięć był wtedy na wojnie, w armii księcia Henryka. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
-
-Do skargi dołączył zaświadczenia. Landrat i kilku sąsiadów ze szlachty potwierdzili, że jest słaby, niewidomy i że łatwo go do wszystkiego namówić. To samo napisali pastor z Łomczewa i lekarz z Jastrowia. 24 lutego 1779 roku zapadła decyzja. Zięć miał zostać opiekunem starego rotmistrza, a umowę uznano za nieważną. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
-
-W latach 1779 i 1780 rotmistrza nadal nazywano panem na Sierpowie. [200](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) Kiedy jego trzy włóki przeszły w końcu do dóbr Blumfelde, nie wiemy.
+Ignacego Grabowskiego znajdziemy też na pruskiej liście właścicieli z 1775 roku. Hrabia Ignaz von Grabowski miał wtedy 30 lat oraz dobra Grabau i Breitenfelde. Blumfelde należało do hrabiego Adama Grabowskiego, lat 38, dawnego polskiego podpułkownika. Księga hipoteczna wymienia Adama i Ignacego wśród braci, więc to najpewniej ta sama rodzina. Tłumaczyłoby to, dlaczego Goldbeck zaliczył później Sierpowo do dóbr Blumfelde. [125](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33) [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
 ### Nazwiska z lat 1772 i 1773
 
@@ -146,11 +136,19 @@ W obu seriach można szukać nazwisk Bartz, Berend, Ditmer, Griemacher, Hoppa i
 
 Zachowaliśmy pisownię indeksu w przykładach Gotfrid Meier, Peter Roeglien, Jerge Stark, Franc. Sztark, Fridrich Szulc, Gotlieb Tym, Gerge Wachtman i Ertman Zart. Pozycje Christian i Jerge Schulz wyróżniają wykaz 6039, a Jerge Berent i Christian Broh wykaz 6041. Do ustalenia pokrewieństwa potrzebne byłyby inne akta. [15](https://www.odessa3.org/collections/land/wprussia/link/kk-m.txt) [16](https://www.odessa3.org/collections/land/wprussia/link/kk-r.txt) [17](https://www.odessa3.org/collections/land/wprussia/link/kk-s1.txt) [18](https://www.odessa3.org/collections/land/wprussia/link/kk-s2.txt) [19](https://www.odessa3.org/collections/land/wprussia/link/kk-t.txt) [20](https://www.odessa3.org/collections/land/wprussia/link/kk-w.txt) [10](https://www.odessa3.org/collections/land/wprussia/link/kk-b.txt)
 
-## 1410–1947 · Parafia, która przeniosła się do Lędyczka
+### Umowa przy kieliszku wina
+
+8 lipca 1778 roku rotmistrz Lorenz Richard Moritz von Born sprzedał swoją część Sierpowa Ignacemu Grabowskiemu. [200](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) Miał osiemdziesiąt jeden lat i nie widział. Mieszkał w swoich dobrach Lümzow, czyli w Łomczewie koło Okonka. 20 października napisał skargę do króla. Nazwał się w niej człowiekiem starym, ślepym i bezradnym. Twierdził, że Grabowski podstępnie namówił go do umowy „przy kieliszku wina” i skrzywdził na więcej niż połowę wartości. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
+
+Najpilniejszy był las. Rotmistrz prosił, żeby pod karą stu dukatów zabronić Grabowskiemu niszczyć las w Sierpowie, dopóki sprawa się nie rozstrzygnie. Sąd w Chojnicach odprawił go 30 września z niczym. Pozwu jeszcze nie złożył, bo chciał się naradzić z zięciem, porucznikiem von Manteuffel. Zięć był wtedy na wojnie, w armii księcia Henryka. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
+
+Do skargi dołączył zaświadczenia. Landrat i kilku sąsiadów ze szlachty potwierdzili, że jest słaby, niewidomy i że łatwo go do wszystkiego namówić. To samo napisali pastor z Łomczewa i lekarz z Jastrowia. 24 lutego 1779 roku zapadła decyzja. Zięć miał zostać opiekunem starego rotmistrza, a umowę uznano za nieważną. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
+
+W latach 1779 i 1780 rotmistrza nadal nazywano panem na Sierpowie. [200](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) Kiedy jego część, trzy włóki, przeszła w końcu do dóbr Blumfelde, nie wiemy.
+
+## 1410–2018 · Parafia, która przeniosła się do Lędyczka
 
 W średniowieczu zarezerwowano ziemię dla plebana. W 1410 roku dziekan Mikołaj wymienił kościół w dekanacie chojnickim. Ksiądz Paweł Panske zaliczył go do świątyń z czasów krzyżackich, które później przeszły w ręce protestantów. [205](https://polona.pl/preview/1ea2c11f-f62a-484f-9037-7c07e0f70cb3) W drugiej połowie XVI wieku opiekę nad miejscowymi ewangelikami objął z woli Piotra Borna Mateusz Ludolffus. W 1578 roku Sierpowo wymieniano jeszcze wśród parafii katolickiego dekanatu w Chojnicach. W XVI i XVII wieku protestanci przejęli w nim 27 kościołów. [194](https://miastochojnice.pl/zeszyty-chojnickie/pdfs/zeszyty-chojnickie-40.pdf#page=25) W 1617 roku arcybiskup Wawrzyniec Gembicki zaliczył kościół w Breitenfelde do katolickiego dekanatu w Czarnem. [139](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327/page/n156/mode/1up) W 1653 roku katolicki wizytator odnotował, że świątynię użytkują protestanci, jego zdaniem bezprawnie. [203](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
-
-Pastor z Sierpowa bywał też w [Debrznie](https://adamzorib.github.io/debrzno/). W 1740 roku trzej starzy mieszkańcy tego miasta zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Breitenfelde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. On jeździł za to do ich parafii. [187](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
 
 ![Kościół przy drodze](assets/foto2.webp)
 
@@ -158,11 +156,9 @@ Fotografia MOs810 z 8 marca 2016 roku, Wikimedia Commons, CC BY-SA 4.0. Na pods
 
 ### Rok 1668 czy 1768?
 
-Narodowy Instytut Dziedzictwa datuje dzisiejszy budynek na 1668 rok. Tę datę podał także Agathon Harnoch. W inwentarzu zabytków z 1887 roku pojawia się 1768. Za starszą datą przemawia również gminny wykaz. Odróżniamy wiek ścian od dużo wcześniejszej historii parafii. [21](https://zabytek.pl/pl/obiekty/sierpowo-kosciol-fil-pw-sw-judy-tadeusza) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [23](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo-cmentarz-2.html)
+Narodowy Instytut Dziedzictwa datuje dzisiejszy budynek na 1668 rok. Tę datę podał także Agathon Harnoch. W inwentarzu zabytków z 1887 roku pojawia się 1768. Za starszą datą przemawia również gminny wykaz. Sama parafia jest dużo starsza. [21](https://zabytek.pl/pl/obiekty/sierpowo-kosciol-fil-pw-sw-judy-tadeusza) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [23](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo-cmentarz-2.html)
 
 Konserwator, który w 1960 roku ogłosił wpis kościoła do rejestru, uznał go za budowlę ryglową z XVII wieku. To kolejny głos za starszą datą, choć ogłoszenie nie mówi, na czym go oparto. Orzeczenie nosi numer 273. Kościół należał wtedy do parafii w [Uniechowie](https://adamzorib.github.io/uniechow/). [142](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up)
-
-Raport gminy za 2018 rok wymienia remont sierpowskiego kościoła wśród prac przeprowadzonych lub rozpoczętych. Zakresu nie podaje. [87](https://bip.czarne.pl/pobierz/7072)
 
 ![Wpis do rejestru zabytków](assets/plan23.jpg)
 
@@ -180,29 +176,35 @@ Między Zabelem a Grützmacherem był jeszcze Joachim Hoffmann. Zabel zmarł w 1
 
 24 czerwca 1735 roku do gimnazjum w Neustettin, dzisiejszym Szczecinku, zapisano Michaela Christopha Grützmachera „aus Breitenfelde”. Wydawca szkolnej metryki uznał go za syna tutejszego pastora Jacoba, który objął parafię w 1727 roku. Ojciec zmarł 15 maja 1736 roku na udar, podczas pogrzebu innego duchownego. Czy chłopiec urodził się w Sierpowie i co się z nim później stało, nie wiemy. [121](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up)
 
+Pastor z Sierpowa bywał też w [Debrznie](https://adamzorib.github.io/debrzno/). W 1740 roku trzej starzy mieszkańcy tego miasta zeznali pod przysięgą, że od dawna przyjeżdżali do nich pastorzy z okolicy, także z Breitenfelde. Chrzcili, dawali śluby i chowali zmarłych, gdy miejscowy pastor chorował albo wyjechał. On jeździł za to do ich parafii. [187](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=26)
+
 Johann Jacob Masuch musiał dobrze mówić po polsku. Pochodził z Kętrzyna. W 1776 roku był w Toruniu polskim kaznodzieją na popołudniowych nabożeństwach, a dwa lata później zastępcą rektora szkoły w Chojnicach. W Sierpowie służył od 1783 do 1805 roku. Potem przeniósł się do Tucholi. Jego następca Frank też był wcześniej nauczycielem. Kierował szkołami w Dąbrównie na Mazurach i we Frydlandzie w Prusach Zachodnich, czyli najpewniej w Debrznie. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 Siedzibą parafii było Sierpowo, a kościoły filialne miały Krzemieniewo, Ostrza i Gockowo. Frank obsługiwał też Lędyczek. Zmarł 12 stycznia 1827 roku. Sześć dni później połączono Lędyczek, Sierpowo, Krzemieniewo i Ostrzę. Gockowo trafiło do parafii w Olszanowie. Dlaczego pastor nie został na miejscu? Plebania w Sierpowie popadła w ruinę, a ówczesny właściciel dóbr, który był patronem kościoła, odmówił pieniędzy na odbudowę. W Lędyczku plebanię nabyto za pieniądze ze sprzedaży ziemi plebańskiej w Sierpowie. Nowy pastor Gustav Adolph Henkel sprawował urząd do 1866 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
-Dwa lata po połączeniu, 6 kwietnia 1829 roku, rejencja, czyli urząd okręgu w Kwidzynie, spisała zasady nowej parafii. Kościołem macierzystym był Lędyczek. Sierpowo, Krzemieniewo i Ostrza miały kościoły filialne. W każdą niedzielę pastor odprawiał nabożeństwa w dwóch z nich. Do Sierpowa przypisano jako gości Domshoff, młyn Egbrechts-Mühle i leśniczówkę Barkriege. Wcześniej nie należały do żadnej parafii. Dekret podaje też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub 2 talary. Właściciele większych gospodarstw, rzemieślnicy, młynarze i dzierżawcy płacili więcej: 1 talar i 3 talary. Za dodatkowy wyjazd pastor dostawał szefel owsa (około 55 litrów) albo 15 groszy. Do budów kościelnych w Lędyczku właściciel Sierpowa dokładał 6 procent kosztów. [137](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
+Dwa lata po połączeniu, 6 kwietnia 1829 roku, rejencja, czyli urząd okręgu w Kwidzynie, spisała zasady nowej parafii. Kościołem macierzystym był Lędyczek. Sierpowo, Krzemieniewo i Ostrza miały kościoły filialne. W każdą niedzielę pastor odprawiał nabożeństwa w dwóch z nich. Do Sierpowa przypisano jako gości Domshoff, młyn Egbrechts-Mühle (dziś Domyśl) i leśniczówkę Barkriege. Wcześniej nie należały do żadnej parafii. Dekret podaje też cennik. Chrzest kosztował 20 srebrnych groszy, a ślub 2 talary. Właściciele większych gospodarstw, rzemieślnicy, młynarze i dzierżawcy płacili więcej: 1 talar i 3 talary. Za dodatkowy wyjazd pastor dostawał szefel owsa (około 55 litrów) albo 15 groszy. Do budów kościelnych w Lędyczku właściciel Sierpowa dokładał 6 procent kosztów. [137](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
 
 W 1871 roku ewangelików z Domslaff, Barkriege i Eggebrechtsmühle przypisano do kościoła w Sierpowie na stałe. Dotąd należeli do niego jako goście. Odtąd mieli płacić za obrzędy i ponosić ciężary parafii tak jak miejscowi. Posługę nadal pełnił pastor z Lędyczka. [95](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638)
+
+Gustav Daniel Natango Hartwich był pastorem w Lędyczku od niedawna. Powołano go jesienią 1866 roku, także do kościołów w Breitenfelde i Crummensee. Wcześniej był rektorem w Mewe, dzisiejszym Gniewie. [166](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338)
+
+Wiosną 1886 roku pastorem tych samych kościołów został na stałe Heinrich Louis Paul Müller, który wcześniej tylko zastępował proboszcza. To najpewniej ten sam pastor Müller z Lędyczka, którego szkolny wykaz z 1887 roku wymienia przy tutejszej szkole. [181](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+
+Na 22 czerwca 1888 roku zapowiedziano w Breitenfelde i Krummensee wielką wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Zasiadał w niej także właściciel tutejszych dóbr i patron kościoła, von Lambrecht-Benda. Sprawozdania z wizyty nie znamy. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
 ![Wieża i jej hełm](assets/foto3.webp)
 
 Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [26](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(3).JPG)
 
-### Co widać w inwentarzach
+### Wyposażenie, dzwony i remonty
 
-W 1887 roku odnotowano obraz chrztu Chrystusa w Jordanie i parę starych dzwonów. W wojennym zestawieniu Fritza Mertinata dzwony są także dwa, ale datowane na 1890 i 1933 rok. Karta Doroty Cieślik z 1993 roku pokazuje plan kościoła o wymiarach 19 na 8,6 metra. Od zachodu znajduje się empora, a w narożniku od południowego zachodu zakrystia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+W 1887 roku odnotowano obraz chrztu Chrystusa w Jordanie i parę starych dzwonów. W wojennym zestawieniu Fritza Mertinata dzwony są także dwa, ale datowane na 1890 i 1933 rok. Były to więc już inne dzwony. Karta Doroty Cieślik z 1993 roku pokazuje plan kościoła o wymiarach 19 na 8,6 metra. Od zachodu znajduje się empora, a w narożniku od południowego zachodu zakrystia. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 W 1972 roku zmieniono pokrycie dachu. W 1992 roku odnowiono elewacje i konserwowano gont, rok później malowano wnętrze i wymieniono drzwi. We wrześniu 1993 roku autorka karty uznała remont drewnianej wieży za najpilniejszą potrzebę. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
-### Co mogły słyszeć dzieci ze szkoły Hinza
+Na początku 2010 roku proboszcz Józef Klażyński opowiadał, co zrobiono w sierpowskim kościele. Były nowe okna, droga krzyżowa i ogrodzenie, odnowiono wnętrze, część dachu i niektóre elementy wieży. To wszystko nie wystarczało. Kościół trzeba by zdaniem proboszcza rozebrać i zbudować od nowa, tak jak w Krzemieniewie, ale nie było na to pieniędzy. Msza w niedzielę zaczynała się o dwunastej, a odpust przypadał 28 października. [218](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
 
-Nauczyciel Hermann Hinz i dwa stare dzwony pojawiają się w publikacjach z tego samego roku, 1887. Wystarczy jednak porównać inwentarze, by stracić pewność, czy uczniowie i ich wnuki słuchali tych samych dzwonów. Starszy z dwóch wymienionych przez Fritza Mertinata nosił datę o trzy lata późniejszą od pierwszego opisu. Drugi odlano jeszcze ponad czterdzieści lat później. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
-
-Przy rodzinnych fotografiach wieży przydałby się nawet drobny dopisek o naprawie, zbiórce pieniędzy albo przyjeździe dzwonu. Osobną historię mają elementy budynku. Rok wymiany pokrycia dachu, rok remontu ścian i data umieszczona na dzwonie odpowiadają na trzy zupełnie różne pytania o wiek kościoła. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+Raport gminy za 2018 rok wymienia remont sierpowskiego kościoła wśród prac przeprowadzonych lub rozpoczętych. Zakresu nie podaje. [87](https://bip.czarne.pl/pobierz/7072)
 
 ### Przy kościele, na południe i na zachód
 
@@ -220,7 +222,7 @@ Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [27](https://commons.wikimedia.org
 
 Fot. MOs810, Wikimedia Commons, CC BY-SA 4.0. [28](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(7).JPG)
 
-## 1789–1939 · Dom, folwark i dwa młyny
+## 1789–1944 · Dom, folwark i dwa młyny
 
 W 1789 roku topografia Goldbecka notowała 29 dymów, czyli domów z paleniskiem. Słownik Mützella z 1821 roku rozdzielał już 141 osób w majątku głównym, 13 w folwarku i pięć przy młynie. Po uwłaszczeniu gospodarze powiększyli swoje grunty w wyniku częściowej parcelacji z 1856 roku. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up) [124](https://archive.org/details/bub_gb_yTjRAAAAMAAJ/page/n180/mode/1up) [3](https://czarne.pl/solectwo-sierpowo.html)
 
@@ -234,9 +236,9 @@ Siedem lat później ten sam komisarz prowadził w Breitenfelde następną spra
 
 Rok wcześniej w Breitenfelde palił się dom Johanna Marunde. Wykaz pożarów z 1847 roku przyznaje mu 200 talarów odszkodowania za jeden budynek mieszkalny. Stodoły ani obory nie wymienia. Dokładnej daty i przyczyny też nie podaje. [152](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n290/mode/1up)
 
-### Właściciel z erraty
+### Kolejni właściciele majątku, 1789–1871
 
-Goldbeck opisał Breitenfelde jako szlachecką wieś z folwarkiem, młynem i luterańskim kościołem nad Gwdą. Należała do dóbr Blumfelde, razem z Zamartem i Klein Jentznick. Tutejsza parafia miała trzy filie: Crummensee, Wusters i Gotzkau, czyli [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/), Ostrzę i [Gockowo](https://adamzorib.github.io/gockowo/). [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
+Goldbeck opisał Breitenfelde jako szlachecką wieś z folwarkiem, młynem i luterańskim kościołem nad Gwdą. Należała do dóbr Blumfelde, razem z Zamartem i Klein Jentznick. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
 Zanim książka wyszła, wieś zmieniła pana. Na końcu tomu, wśród poprawek, autor dopisał, że Breitenfelde nie należy już do dóbr Blumfelde. „W tym roku” kupił je radca wojenny von Fahrenheid, właściciel dóbr złotowskich. Chodzi najpewniej o 1789 rok, bo tę datę nosi książka. Imienia, ceny ani sprzedawcy Goldbeck nie podaje. Nie wiemy też, jak długo Fahrenheid trzymał Sierpowo. [123](https://archive.org/details/10000859bsb/page/n166/mode/1up)
 
@@ -292,15 +294,13 @@ Datę potwierdza mapa Schroettera, zmierzona w terenie w latach 1796–1802. Fol
 
 Trzy ćwierci wieku później wygląda to inaczej. Na mapie sztabowej, do której teren mierzono w 1874 roku, w miejscu folwarku jest duże podwórze z zabudowaniami, a od północnego wschodu przylega do niego kwadrat, najpewniej ogród. Zmienił się też podpis. Zamiast *Vorw.*, folwark, jest *Gut*, majątek. [248](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) [Zobacz wieś na czterech mapach](https://adamzorib.github.io/czarne/cztery-mapy.html#sierpowo).
 
-W księgach adresowych i wykazach właścicieli pojawiają się kolejno nazwiska Böse, Pauly i Steffen. Przed nimi, w szkolnym wykazie z 1887 roku jako właściciel dóbr rycerskich figuruje von Benda. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90) Podaje go też książka adresowa z 1885 roku. [119](https://archive.org/details/17524144128888bsb-11654085) Bösego znajdziemy w 1894 roku, przy majątku liczącym 1116 hektarów. W 1906 roku odnotowano Wilhelma Bösego, w 1909 Oskara Pauly’ego, a w 1922 Christopha Steffena. Również w tych zestawieniach zmienia się wielkość majątku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
-
 ![Aleje, klomb i warzywnik](assets/plan32.jpg)
 
 Opis parku w punkcie 8. Żywopłot otaczający ogród składał się z klonów i lip. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
-### Co właściwie policzył Jacobson?
+### Spis z 1864 roku
 
-W podręczniku wydanym w 1868 roku wieś i dobra mają różne powierzchnie gruntów, lecz wspólne liczby w kolumnach ludności. Pochodzą one ze spisu z 3 grudnia 1864 roku. W wierszu 25 widzimy 105 budynków, w tym 38 przeznaczonych do zamieszkania, i 421 mieszkańców. Z nich 413 przypisano do wyznania ewangelickiego, trzy do katolickiego. Różnicy pięciu osób nie rozstrzygamy na podstawie odejmowania. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+W podręczniku Jacobsona z 1868 roku wieś i dobra mają różne powierzchnie gruntów, lecz wspólne liczby w kolumnach ludności. Pochodzą one ze spisu z 3 grudnia 1864 roku. W wierszu 25 widzimy 105 budynków, w tym 38 przeznaczonych do zamieszkania, i 421 mieszkańców. Z nich 413 przypisano do wyznania ewangelickiego, trzy do katolickiego. Różnicy pięciu osób nie rozstrzygamy na podstawie odejmowania. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
 ![Lewa strona zestawienia](assets/jacob208.jpg)
 
@@ -310,21 +310,23 @@ Numery 25–27. Przy wsi i dobrach widać oddzielne zapisy powierzchni. Dalej f
 
 Nagłówki i trzy wiersze z prawej strony. Wiersz 26 dodaje 22 osoby, a wiersz 27 kolejnych 19. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
-Suma trzech pozycji wynosi 462. W popularnym opisie gminy liczbę 413 podano jako ogół mieszkańców i wymieniono 106 budynków. Warto przy tym rachunku wrócić do rozkładówki, zwłaszcza że młyn miał własne dwa domy mieszkalne, a folwark jeden. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [3](https://czarne.pl/solectwo-sierpowo.html)
+Suma trzech pozycji wynosi 462. W popularnym opisie gminy liczbę 413 podano jako ogół mieszkańców i wymieniono 106 budynków. Młyn miał własne dwa domy mieszkalne, a folwark jeden. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) [3](https://czarne.pl/solectwo-sierpowo.html)
 
 Do dóbr należała także leśniczówka Remmen, numer 260. Miała dwa budynki, w tym jeden dom, i jedenastu mieszkańców. Z nimi byłoby 473. Eggebrechtsmühle zapisano osobno, pod numerem 59, jako dobra na prawie chełmińskim. Na 1503 morgach stało piętnaście budynków, w tym dwa domy. Mieszkało tam dziewiętnaście osób, osiemnaścioro ewangelików i jeden katolik. Dzieci miały chodzić do szkoły w Vangerow, już w powiecie szczecineckim. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208) W grudniu 1867 roku spis naliczył w gminie i dobrach Sierpowo 506 osób, a cztery lata później 469. [252](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=496)
 
-W 1864 roku gdańska gazeta opisała proces oszusta z Hammersteinu. Handlarz Laaser Lazarus obiecał gospodyni Gehrke z Breitenfelde uleczyć chore dziecko. Rozbijał w misce rozżarzone węgle, mówił niezrozumiałe słowa i znaczył łóżko krzyżami z kredy. Wziął talara, cztery koszule, prześcieradło, chusty i worek. Kazał jej milczeć, bo inaczej lek nie zadziała. Gehrke powiedziała jednak mężowi, a rzeczy odebrała policja. Lazarus dostał trzy miesiące więzienia i sto talarów grzywny, także za podobne oszustwo we wsi Brenzig. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/2up)
+### Proces oszusta z Hammersteinu, 1864
 
-### Jedna spółka, dwie wsie
+W 1864 roku gdańska gazeta opisała proces oszusta z Hammersteinu. Handlarz Laaser Lazarus obiecał gospodyni Gehrke z Breitenfelde uleczyć chore dziecko. Rozbijał w misce rozżarzone węgle, mówił niezrozumiałe słowa i znaczył łóżko krzyżami z kredy. Wziął talara, cztery koszule, prześcieradło, chusty i worek. Kazał jej milczeć, bo inaczej lek nie zadziała. Gehrke powiedziała jednak mężowi, a rzeczy odebrała policja. Lazarus dostał trzy miesiące więzienia i sto talarów grzywny, także za podobne oszustwo we wsi Brenzig. [195](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS019290_67612268/page/n2/mode/2up)
+
+### Drenaż, działki i gleba, 1869–1873
 
 W czerwcu 1869 roku gazety doniosły o spółce drenarskiej Breitenfelde-Domslaw. Miała osuszać pola w okolicy dzisiejszego Sierpowa i Domisławia. Projekt na zlecenie ministerstwa rolnictwa przygotował Fegebeutel z Gdańska i objął nim 6300 mórg, czyli około 1600 hektarów. Na początek zatwierdzono wspólne rury zbiorcze. Nadzór powierzono landratowi von Ovenowi. Gazeta nazwała to przedsięwzięcie pierwszym w państwie pruskim. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0131_NDIGCZAS040439_106732189/page/n3/mode/1up) Prace najpewniej ruszyły. Budżety na 1871 i 1872 rok wymieniają drenaż dóbr Breitenfelde i Crummensee wśród robót w toku. Przy obu latach stoi 5000 talarów, o które proszono z państwowego funduszu na melioracje. W budżecie na 1871 rok nazwano je pożyczką. Taką samą kwotę przewidziano w planie na 1873 rok. Ile pieniędzy wypłacono i ile z planu wykonano, nie wiemy. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [164](https://www.digitale-sammlungen.de/de/view/bsb11022562?page=246) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
 
-W 1873 roku granica między dworem a wsią się przesunęła. 30 lipca ogłoszono, że szesnaście działek odłączono od obszaru dworskiego, czyli majątku Breitenfelde, i przyłączono do gminy wiejskiej. Razem miały 39 hektarów i 32 ary. Największą, około 96 mórg przy granicy Lędyczka, miał Lorenz Kurzhals. Franz Pankonin miał około 19 mórg we wsi, karczmarz Schimmelpfennig około 6. Pozostałe były małe, zwykle po dwa, trzy morgi. Wymieniono przy nich Friedricha Volza, Friedricha Reinickego, Augusta Fischera, Carla Hardtkego, Ferdinanda Pöplo, Michaela Gehrkego, Johanna Drewsa, Alberta Berndta, Erdmanna i Wilhelma Pankoninów, Carla Mielkego i Franza Buchholza. Szesnastą pozycją była wiejska kuźnia. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
-
 Ziemię z Breitenfelde koło Hammersteinu badali w tamtych latach chemicy rolni z Lipska. Wyniki ogłoszono w 1872 roku. Porównano 23 gleby i próbka stąd trafiła do dwóch najsłabszych. Opisano ją jako luźną ziemię z piasku kwarcowego, poczerniałą od próchnicy. Profesor Knop uznał, że sama z siebie nigdy nie będzie lepsza. Była to jedna próbka, więc nie mówi o wszystkich polach we wsi. Skąd dokładnie ją wzięto i kto ją posłał, w artykule nie podano. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up) W książce Knopa z 1871 roku przy podobnym opisie ziemi z Breitenfelde stoi nazwisko von Ledebur. Próbkę dostarczył więc najpewniej dwór. [167](https://www.digitale-sammlungen.de/de/view/bsb11011976?page=119)
 
-### Breitenfelder Mühle
+W 1873 roku granica między dworem a wsią się przesunęła. 30 lipca ogłoszono, że szesnaście działek odłączono od obszaru dworskiego, czyli majątku Breitenfelde, i przyłączono do gminy wiejskiej. Razem miały 39 hektarów i 32 ary. Największą, około 96 mórg przy granicy Lędyczka, miał Lorenz Kurzhals. Franz Pankonin miał około 19 mórg we wsi, karczmarz Schimmelpfennig około 6. Pozostałe były małe, zwykle po dwa, trzy morgi. Wymieniono przy nich Friedricha Volza, Friedricha Reinickego, Augusta Fischera, Carla Hardtkego, Ferdinanda Pöplo, Michaela Gehrkego, Johanna Drewsa, Alberta Berndta, Erdmanna i Wilhelma Pankoninów, Carla Mielkego i Franza Buchholza. Szesnastą pozycją była wiejska kuźnia. [147](https://archive.org/details/pbc.gda.pl.Nr_32_74152/page/n8/mode/1up)
+
+### Młyn w Sierpowie, Breitenfelder Mühle
 
 W maju 1824 roku młyn należał do Steffena. Koło napędzała woda płynąca pod spodem, a wewnątrz pracowały dwa złożenia kamieni. Steffen chciał przenieść młyn zbożowy obok pobliskiej śluzy, gdzie dawniej stał folusz, czyli młyn do zagęszczania sukna. Na starym miejscu miał powstać tartak. Poziom wody miał się nie zmienić. Landratura dała sąsiadom osiem tygodni na sprzeciw. Czy przebudowę wykonano, nie wiemy. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
 
@@ -332,11 +334,15 @@ W maju 1824 roku młyn należał do Steffena. Koło napędzała woda płynąca 
 
 Ogłoszenie z 20 maja 1824 r. W czwartym wierszu „Walkmühle”, dawny folusz, w szóstym „Schneidemühle”, planowany tartak. [110](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n311/mode/1up)
 
-Rozporządzeniem królewskim z 26 lutego 1880 roku młyn i Breitenfelder Remmen przyłączono do okręgu sądu w Czarnem, choć nadal należały do okręgu urzędowego Lędyczka. Tą samą drogą trafiły tam Eggebrechtsmühle i młyn lędycki. W zachodniopruskim wykazie urządzeń na rzece młyn Sierpowa zajmuje ósmą pozycję. Wzmianka o metrowym piętrzeniu obok dotyczy już kolejnej miejscowości. [32](https://digi.bib.uni-mannheim.de/reichsanzeiger/ocr/film/tesseract-4.0.0-20181201/038-7957/0544.hocr) [33](https://dlibra.bibliotekaelblaska.pl/Content/69141/PDF%20czarno-bia%C5%82y/B3czb.pdf#page=42)
+W Sierpowie urodził się Heinrich Adolph Gustav Steffen, dzierżawca młyna. Ostatnio mieszkał w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/#steffen71). W 1871 roku wyjechał do Ameryki, a potem ślad po nim zaginął w Teksasie. W 1899 roku na prośbę syna szukał go przez gazetę sąd w Debrznie. [281](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV7KLWUJX36MJ67SW5GMLD6UBCYD6GQB?issuepage=9) Czy był z rodziny tutejszych młynarzy Steffenów, nie wiemy.
+
+Rozporządzeniem królewskim z 26 lutego 1880 roku młyn i Breitenfelder Remmen przyłączono do okręgu sądu w Czarnem, choć nadal należały do okręgu urzędowego Lędyczka. Tą samą drogą trafiły tam Eggebrechtsmühle i młyn lędycki. W zachodniopruskim wykazie urządzeń na rzece młyn Sierpowa zajmuje ósmą pozycję. [32](https://digi.bib.uni-mannheim.de/reichsanzeiger/ocr/film/tesseract-4.0.0-20181201/038-7957/0544.hocr) [33](https://dlibra.bibliotekaelblaska.pl/Content/69141/PDF%20czarno-bia%C5%82y/B3czb.pdf#page=42)
+
+![Młyny na Gwdzie](assets/ir442.jpg)
+
+Na stronie 38 odszukaj nr 8 między Vangerowermühle i Lünzower Mühle. [33](https://dlibra.bibliotekaelblaska.pl/Content/69141/PDF%20czarno-bia%C5%82y/B3czb.pdf#page=42)
 
 16 sierpnia 1887 roku rośliny w Gwdzie poniżej tego młyna oglądał Robert Caspary, profesor botaniki z Królewca. Zanotował w rzece włosienicznika rzecznego, wodną roślinę o białych kwiatach. [180](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
-
-W Sierpowie urodził się Heinrich Adolph Gustav Steffen, dzierżawca młyna. Ostatnio mieszkał w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/#steffen71). W 1871 roku wyjechał do Ameryki, a potem ślad po nim zaginął w Teksasie. W 1899 roku na prośbę syna szukał go przez gazetę sąd w Debrznie. [281](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV7KLWUJX36MJ67SW5GMLD6UBCYD6GQB?issuepage=9) Czy był z rodziny tutejszych młynarzy Steffenów, nie wiemy.
 
 W listopadzie 1898 roku działka „Breitenfelder Mühle” należała do Hermanna Allersa, kupca ze Szczecinka. Według gazety odkrył tam duże złoże ziemi okrzemkowej, po niemiecku Kieselguhr. Gazeta pisała o niej jako o rodzaju piasku potrzebnym w hutach szkła. Na co dzień sprowadzano ją z daleka, głównie ze Szwecji. Czy Allers zaczął wydobycie, nie wiemy. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up)
 
@@ -348,7 +354,7 @@ Młyn nazywano wtedy barkryjskim, od pobliskiej strugi. Egbert płacił 34 flore
 
 W 1664 roku, cztery lata po wojnie ze Szwedami, młynarzem był Ertman Mantyn. Pokazał urzędnikom królewskie pismo z 1622 roku. Młyn z jednym kołem był „dotychczas nie gotowy”, więc płacił tylko połowę, 17 florenów. Urzędnicy zapisali go jako „Exbretski alias Borkryski”. Nazwa od Egberta już się więc przyjęła. [254](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Eggebrechtsmühle też miało swój ruch. We wrześniu 1846 roku właściciel Moses Steinert chciał przebudować śluzę między młynem zbożowym a tartakiem i poszerzyć ją o dwie stopy. Landrat dał sąsiadom cztery tygodnie na sprzeciw. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
+We wrześniu 1846 roku właściciel młyna Eggebrechtsmühle Moses Steinert chciał przebudować śluzę między młynem zbożowym a tartakiem i poszerzyć ją o dwie stopy. Landrat dał sąsiadom cztery tygodnie na sprzeciw. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
 
 Steinert był tu najpewniej od niedawna. W lutym 1845 roku sąd w Czarnem wystawił Eggebrechtsmühle na licytację po zmarłym młynarzu Johannie Steffenie. Młyn z gruntem wyceniono na 5483 talary, a termin wyznaczono na 23 października. Wyniku licytacji nie znamy. Nie wiemy też, czy Johann był krewnym Steffena z Breitenfelder Mühle. [136](https://archive.org/details/bub_gb_i8oDAAAAcAAJ/page/n220/mode/1up)
 
@@ -357,10 +363,6 @@ W Eggebrechtsmühle urodziła się 14 lutego 1850 roku pisarka Maria Albrecht. 
 ![Śluza Mosesa Steinerta](assets/sluza46.jpg)
 
 Sąsiedzi mieli cztery tygodnie na zgłoszenie sprzeciwu. [94](https://archive.org/details/bub_gb_csoDAAAAcAAJ/page/n581/mode/1up)
-
-![Młyny na Gwdzie](assets/ir442.jpg)
-
-Na stronie 38 odszukaj nr 8 między Vangerowermühle i Lünzower Mühle. [33](https://dlibra.bibliotekaelblaska.pl/Content/69141/PDF%20czarno-bia%C5%82y/B3czb.pdf#page=42)
 
 ### Połowa mieszkańców poza gminą wiejską
 
@@ -384,9 +386,9 @@ Nr 88. Przypis uwzględnia mniejsze skupiska zabudowy, w tym Marienfelder Remme
 
 ### Ile osób mieszkało przy dworze
 
-Dwa wpisy z jednego dnia dają obraz, którego nie widać w dzisiejszym krajobrazie. W 1885 roku na terenie dóbr mieszkały o 32 osoby więcej niż w gminie wiejskiej. Na każdych stu mieszkańców obu jednostek przypadało zatem około 53 związanych adresem z obszarem dworskim. Nie wszyscy musieli pracować bezpośrednio u właściciela. W rubrykach ludności mieszczą się także dzieci i pozostali domownicy. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
+W 1885 roku w dobrach mieszkało o 32 osoby więcej niż w gminie wiejskiej. Na stu mieszkańców obu jednostek przypadało więc około 53 z obszaru dworskiego. Nie wszyscy musieli pracować u właściciela. Liczono też dzieci i pozostałych domowników. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
-Wydany dwa lata po spisie wykaz szkół wymienia jednego nauczyciela, stu uczniów i półdniową organizację zajęć. Jedna klasa w rubryce urzędowej nie oznacza zatem, że setka dzieci siedziała naraz przed jednym nauczycielem. Nie znamy podziału grup ani listy dzieci przychodzących z każdej części miejscowości. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+### Saksy, pastwiska, pożar i licytacje, 1887–1891
 
 Trzy osoby z Sierpowa wyjeżdżały na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Dwie były z gminy, jedna z majątku. Liczby pochodzą z książki Karla Kaergera, wydanej w 1890 roku. Imion nie podaje. [201](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
@@ -394,29 +396,23 @@ Tutejsi gospodarze mieli prawo paść zwierzęta w lasach królewskich. W kwie
 
 3 lipca 1887 roku po południu w Sierpowie wybuchł wielki pożar. Zaczął się w stajni Orthmanna. Był upał i silny wiatr. W krótkim czasie spłonęły zagrody Orthmanna, Gehrkego i Raddatza. Gehrke stracił trzy cenne konie i inne zwierzęta, Orthmann świnie, cielęta i owce. Sam poparzył się przy ratowaniu i leczył go lekarz. Budynki były ubezpieczone nisko, a dobytek wcale. [235](https://bibliotekacyfrowa.eu/Content/84148/90116.pdf#page=3)
 
-Orthmann stanął na nogi. W listopadzie 1889 roku wylosowano go na ławnika sądu w Czarnem. W następnym roku miał sądzić cztery razy, razem z Klamrothem z Domisławia. [236](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Jeśli to ten sam gospodarz, niedługo potem i tak stracił ziemię. Na maj 1891 roku wyznaczono licytację gospodarstwa Orthmanna. [197](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_097_155429/page/n2/mode/2up)
+Orthmann stanął na nogi. W listopadzie 1889 roku wylosowano go na ławnika sądu w Czarnem. W następnym roku miał sądzić cztery razy, razem z Klamrothem z Domisławia. [236](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Jeśli to ten sam gospodarz, niedługo potem i tak stracił ziemię. Na 29 maja 1891 roku wyznaczono licytację gospodarstwa Orthmanna. Miało 436 mórg, czyli około 110 hektarów. Imienia gazeta nie podała. [197](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_097_155429/page/n2/mode/2up)
 
 W tym samym roku sprzedano pod przymusem jeszcze jedno duże gospodarstwo. Należało do Murka i leżało w Breitenfelder Remmen. Miało 440 mórg, czyli około 110 hektarów. Na ponownej licytacji kupił je za 18 850 marek handlarz Beer Freundlich z [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). [276](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up)
 
 ### Czterdzieści siedem lat w jednej szkole
 
-Przed Hinzem uczył tu Samuel Orthmann. Urodził się 27 marca 1798 roku w Baldenburgu, dzisiejszym Białym Borze. Po służbie wojskowej, 11 listopada 1820 roku, zaczął uczyć w Darsen. Szkołę i kantorat w Breitenfelde objął 1 kwietnia 1824 roku. Kiedy w 1871 roku pisała o nim gazeta ze Szczecina, wciąż pracował. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
+Przez prawie pół wieku uczył tu Samuel Orthmann. Urodził się 27 marca 1798 roku w Baldenburgu, dzisiejszym Białym Borze. Po służbie wojskowej, 11 listopada 1820 roku, zaczął uczyć w Darsen. Szkołę i kantorat w Breitenfelde objął 1 kwietnia 1824 roku. Kiedy w 1871 roku pisała o nim gazeta ze Szczecina, wciąż pracował. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 Rok przed przyjściem Orthmanna szkoła zamówiła niezwykłą książkę. W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Breitenfelde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [191](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 21 marca 1871 roku obchodzono pięćdziesięciolecie pracy Orthmanna. Pochód ruszył ze szkoły do kościoła ze śpiewem i przy biciu dzwonów. Kazanie wygłosił pastor Hartwich z Lędyczka. Wręczył też jubilatowi przyznanego przez króla Orła Orderu Domowego Hohenzollernów. Nauczyciele podarowali mu fotel. Przy stole wznoszono toasty, jeden za syna, który nie wrócił jeszcze z wojny z Francją. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
-Gustav Daniel Natango Hartwich był pastorem w Lędyczku od niedawna. Powołano go jesienią 1866 roku, także do kościołów w Breitenfelde i Crummensee. Wcześniej był rektorem w Mewe, dzisiejszym Gniewie. [166](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=338)
-
-Wiosną 1886 roku pastorem tych samych kościołów został na stałe Heinrich Louis Paul Müller, który wcześniej tylko zastępował proboszcza. To najpewniej ten sam pastor Müller z Lędyczka, którego szkolny wykaz z 1887 roku wymienia przy szkole Hinza. [181](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
-
-Na 22 czerwca 1888 roku zapowiedziano w Breitenfelde i Krummensee wielką wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Zasiadał w niej także właściciel tutejszych dóbr i patron kościoła, von Lambrecht-Benda. Sprawozdania z wizyty nie znamy. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
-
 ![Jubileusz Samuela Orthmanna](assets/orthmann71.jpg)
 
 Początek relacji. Dalszy ciąg znajduje się w następnej szpalcie. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
-Kiedy Orthmann odszedł, nie wiadomo. Od 1 lipca 1883 roku posada w Breitenfelde była wolna. Ewangelickich kandydatów proszono, by świadectwa wysyłali do właściciela dóbr von Bendy. Hinz miał już wtedy ukończone seminarium. Czy przyszedł właśnie z tego ogłoszenia, nie ustaliliśmy. [80](https://archive.org/details/pbc.gda.pl.Nr_17_76330/page/n3/mode/1up) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+Kiedy Orthmann odszedł, nie wiadomo. Od 1 lipca 1883 roku posada w Breitenfelde była wolna. Ewangelickich kandydatów proszono, by świadectwa wysyłali do właściciela dóbr von Bendy. Hermann Hinz, następny nauczyciel, którego znamy, miał już wtedy ukończone seminarium. Czy przyszedł właśnie z tego ogłoszenia, nie ustaliliśmy. [80](https://archive.org/details/pbc.gda.pl.Nr_17_76330/page/n3/mode/1up) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
 ![Szukają nauczyciela](assets/wakat83.jpg)
 
@@ -426,59 +422,47 @@ Kandydaci mieli zgłaszać się do właściciela dóbr. [80](https://archive.org
 
 Początkowo szkoła mieściła się w starej chacie. Przed jesienią 1833 roku właściciel dóbr Güterbock kazał postawić we wsi dobry budynek szkolny. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up) Gmina datuje początki szkoły na okres przed 1772 rokiem, a nowy budynek na 1893. Z wykazu z 1887 roku znamy nauczyciela. Hermann Hinz urodził się 8 listopada 1860 roku. Przy jego nazwisku wskazano seminarium w Debrznie i rok 1880. Jeden nauczyciel, jedna klasa, stu uczniów i nauka w systemie półdniowym. [3](https://czarne.pl/solectwo-sierpowo.html) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
-Nowy budynek opisano w gazecie w czerwcu 1894 roku. Był przestronny, miał dwie klasy i działał od roku. Dlatego wybudowanie Landeck I, odległe o niecałe dwa kilometry, postanowiono przenieść z okręgu szkolnego Remmen do sierpowskiego. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4/mode/1up)
+![Sto dzieci w wykazie](assets/pom90.jpg)
 
-Szkołę budowano w latach 1892–1893 pod nadzorem państwowego inspektora Collmanna von Schatteburga z Człuchowa. Fundamenty były z kamieni polnych, ściany z nieotynkowanej cegły, a dach kryty podwójną dachówką. Piwnica miała sklepienie. Po jednej stronie sieni leżały dwie klasy, po drugiej mieszkanie nauczyciela. Przewidziano miejsce dla 120 dzieci i mieszkania dla dwóch nauczycieli, żonatego i kawalera. Klasy ogrzewały piece kaflowe. Budowa miała kosztować 13 200 marek, a wyniosła 12 321. W tej kwocie 2137 marek to praca i przewozy, które wykonano w naturze, najpewniej siłami mieszkańców. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378) W wykazie z listopada 1900 roku szkoła ma już dwie posady nauczycieli. [255](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+S. 82, nr 4. Przy szkole wymieniono również pastora Müllera z Lędyczka. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+
+Szkołę budowano w latach 1892–1893 pod nadzorem państwowego inspektora Collmanna von Schatteburga z Człuchowa. Fundamenty były z kamieni polnych, ściany z nieotynkowanej cegły, a dach kryty podwójną dachówką. Piwnica miała sklepienie. Po jednej stronie sieni leżały dwie klasy, po drugiej mieszkanie nauczyciela. Przewidziano miejsce dla 120 dzieci i mieszkania dla dwóch nauczycieli, żonatego i kawalera. Klasy ogrzewały piece kaflowe. Budowa miała kosztować 13 200 marek, a wyniosła 12 321. W tej kwocie 2137 marek to praca i przewozy, które wykonano w naturze, najpewniej siłami mieszkańców. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378)
 
 ![Rzut szkoły z 1893 roku](assets/szkola93.webp)
 
 Szkoła w Breitenfelde ma numer 112. Rysunek jest wspólny dla numerów 110–119. „Kl” to klasa, „st” izba, „ka” komora, „k” kuchnia, a „s” spiżarnia. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378)
 
-W lipcu 1900 roku nauczyciel Hinz z Breitenfelde został urzędnikiem stanu cywilnego okręgu Krummensee. Zastąpił Steinhausa, który wyjechał. Siedemnaście lat wcześniej był jego zastępcą, jeśli to ten sam Hinz. [193](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
-
-W 1911 roku gdański almanach umieścił Breitenfelde wśród szkół z dwiema siłami nauczycielskimi. Szkoła w Remmen miała jedną. [118](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
-
-1 maja 1927 roku szkoła miała trzy klasy i 72 dzieci, 35 chłopców i 37 dziewcząt. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
+Nowy, przestronny budynek opisano w gazecie w czerwcu 1894 roku. Działał już od roku. Dlatego wybudowanie Landeck I, odległe o niecałe dwa kilometry, postanowiono przenieść z okręgu szkolnego Remmen do sierpowskiego. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4/mode/1up)
 
 ![Szkoła od roku w nowym budynku](assets/szkola94.jpg)
 
 Notatka z Lędyczka o zmianie granic okręgów szkolnych. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4/mode/1up)
 
-![Sto dzieci w wykazie](assets/pom90.jpg)
+W lipcu 1900 roku nauczyciel Hinz z Breitenfelde został urzędnikiem stanu cywilnego okręgu Krummensee. Zastąpił Steinhausa, który wyjechał. Siedemnaście lat wcześniej był jego zastępcą, jeśli to ten sam Hinz. [193](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
 
-S. 82, nr 4. Przy szkole wymieniono również pastora Müllera z Lędyczka. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+W wykazie z listopada 1900 roku szkoła miała dwie posady nauczycieli. [255](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W 1911 roku także gdański almanach umieścił Breitenfelde wśród szkół z dwiema siłami nauczycielskimi. Szkoła w Remmen miała jedną. [118](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89)
 
-### Śmierć nauczyciela Merkera
+1 maja 1927 roku szkoła miała trzy klasy i 72 dzieci, 35 chłopców i 37 dziewcząt. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
-We wrześniu 1910 roku berlińska „Tägliche Rundschau” wydrukowała list oburzonego czytelnika. Jego krewny był nauczycielem w Breitenfelde i właśnie umarł na tyfus. Miał 34 lata. Zostawił żonę i troje małych dzieci. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5)
+![Trzy klasy](assets/klasa.jpg)
 
-Według listu tyfus był we wsi od kilku miesięcy, a lekarz powiatowy uznał studnie za skażone. Chory leżał w budynku szkoły. Mimo to pomocnik uczył tam dzieci aż do dnia jego śmierci. Krewny miał żal do lekarza, który leczył nauczyciela, do lekarza powiatowego i do landrata.
-
-Dzień po pogrzebie rodzina wróciła na cmentarz. Już z daleka zobaczyła wokół mogiły dwa czerwone pasy. Były to jelita. Krewny pisał, że owinęli je w nocy mieszkańcy, żeby zaraza się nie szerzyła. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5) Skąd to wiedział, nie podał.
-
-![Dwa czerwone pasy](assets/tyfus1910.webp)
-
-Fragment listu krewnego nauczyciela z 17 września 1910 roku. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5)
-
-Cztery dni później gazeta wydrukowała odpowiedź landrata z Człuchowa. Dopiero z niej znamy nazwisko nauczyciela: Merker. Landrat twierdził, że Merker zaraził się od własnych dzieci, kiedy je pielęgnował. Lekarz powiatowy był u nich dwa razy i zostawił zalecenia na piśmie. Mieszkanie było dobrze oddzielone od klas, więc szkoły nie trzeba było zamykać. Odkażono je 14 września, już po pogrzebie. O jelitach na grobie landrat nie wspomniał wprost. Napisał tylko, że wobec zabobonu ludności władze są bezsilne. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DKGKTAITKDEJVG6LN6UG2S6H45SIWDGT?issuepage=5) Ile osób zachorowało we wsi, nie podała żadna strona.
+1 maja 1927 roku szkoła liczyła 35 chłopców i 37 dziewcząt. S. 70, pozycja 46. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 ### 444 tysiące marek
 
 Von Benda był tu właścicielem już w czerwcu 1878 roku. Przejął wtedy obowiązki urzędnika stanu cywilnego okręgu Krummensee po baronie von Ledebur, również z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) Baron von Ledebur miał ten urząd od 1874 roku. Wykaz nazywa go właścicielem dóbr, ale imienia nie podaje. [162](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Nie mógł to być Wilhelm, bo zmarł trzy lata wcześniej. Najpewniej był to ktoś z jego rodziny, syn albo zięć. [161](https://www.digitale-sammlungen.de/de/view/bsb11393360?page=492) W listopadzie 1883 roku von Bendę zastąpił nauczyciel Steinhaus z Krummensee. Zastępcą urzędnika został nauczyciel Hinz z Breitenfelde. [112](https://archive.org/details/pbc.gda.pl.Nr_29_74377/page/n2/mode/1up) [113](https://archive.org/details/pbc.gda.pl.Nr_46_76360/page/n0/mode/1up)
 
-Żona Kurta von Bendy trafiła do tekstu Theodora Fontanego, jednego z najbardziej znanych niemieckich pisarzy XIX wieku. W 1890 roku Fontane opisał życie berlińskiego malarza Wilhelma Gentza. Dodał, że jego córka Mirjam wyszła w 1883 albo 1884 roku za właściciela dóbr Breitenfelde. Teść Mirjam był posłem do Reichstagu i miał dobra Rudow pod Berlinem. Rzeźbiarz Klein wykonał popiersie Mirjam, które Fontane uznał za znakomite. [182](https://www.digitale-sammlungen.de/de/view/bsb11521086?page=97) 28 marca 1884 roku Mirjam urodziła córkę, więc ślub był najpewniej w 1883 roku. [183](https://www.digitale-sammlungen.de/de/view/bsb11500046?page=115)
-
 W styczniu 1879 roku inspektor Schmidt, który pilnował gospodarstwa w Breitenfelde, dostał medal za ratowanie życia. Kogo uratował, urzędowa gazeta nie podała. [258](https://www.deutsche-digitale-bibliothek.de/newspaper/item/T3DL7QQIJHIDW4SB2X7T7HQ3UDMKS7QY?issuepage=1)
+
+Żona Kurta von Bendy trafiła do tekstu Theodora Fontanego, jednego z najbardziej znanych niemieckich pisarzy XIX wieku. W 1890 roku Fontane opisał życie berlińskiego malarza Wilhelma Gentza. Dodał, że jego córka Mirjam wyszła w 1883 albo 1884 roku za właściciela dóbr Breitenfelde. Teść Mirjam był posłem do Reichstagu i miał dobra Rudow pod Berlinem. Rzeźbiarz Klein wykonał popiersie Mirjam, które Fontane uznał za znakomite. [182](https://www.digitale-sammlungen.de/de/view/bsb11521086?page=97) 28 marca 1884 roku Mirjam urodziła córkę, więc ślub był najpewniej w 1883 roku. [183](https://www.digitale-sammlungen.de/de/view/bsb11500046?page=115)
 
 Von Benda zasiadał też w sejmiku powiatowym. W 1883 roku z dwoma innymi członkami, Zieroldem i Honigiem, zaskarżył wybór landrata Scheffera do sejmu prowincji. Twierdzili, że landrat za krótko mieszka w Prusach Zachodnich. 31 maja sąd oddalił skargę i obciążył ich kosztami. [184](https://www.digitale-sammlungen.de/de/view/bsb11480786?page=127)
 
-Von Benda miał na imię Kurt Robert. We wrześniu 1887 roku ogłoszono zgodę, by nazywał się von Lambrecht-Benda. Niecałe dwa lata później sprzedał Breitenfelde. [178](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202860/page/n0/mode/1up)
+Książka adresowa z 1885 roku podaje von Bendę jako właściciela dóbr. [119](https://archive.org/details/17524144128888bsb-11654085) Miał na imię Kurt Robert. We wrześniu 1887 roku ogłoszono zgodę, by nazywał się von Lambrecht-Benda. Niecałe dwa lata później sprzedał Breitenfelde. [178](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202860/page/n0/mode/1up)
 
 Jeszcze za jego czasów do dworu trafiła poczta. Od 24 października 1887 roku działał tu punkt pomocniczy. Przesyłki woził wóz pocztowy, który jeździł z Czarnego do Krzemieniewa. [237](https://bibliotekacyfrowa.eu/Content/84409/90215.pdf#page=3)
 
 Cztery dni później w majątku się paliło. 28 października ogień zniszczył część budynku, w którym były piekarnia i kuźnia. Dwór miał własną sikawkę i to nią ugaszono pożar. Szkodę oceniono na około 100 marek. [238](https://bibliotekacyfrowa.eu/Content/84421/90218.pdf#page=2)
-
-7 maja 1894 roku agencję pocztową otwarto w [Domisławiu](https://adamzorib.github.io/domislaw/). Obsługiwała także Sierpowo. [277](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
 W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Breitenfelde za 444 tysiące marek. Nabywcę nazwano krótko: „einen Herrn Böse”, czyli pewien pan Böse. Jeśli transakcja objęła całe 1116 hektarów znane ze spisu z 1885 roku, wypada niecałe czterysta marek za hektar. Notatka powierzchni nie podaje. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -487,6 +471,8 @@ Gazeta z Chojnic wiedziała o nim więcej. Böse żył dotąd z kapitału w Land
 ![Majątek za 444 000 marek](assets/benda89.jpg)
 
 Krótka notatka w rubryce o zmianach własności. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
+
+7 maja 1894 roku agencję pocztową otwarto w [Domisławiu](https://adamzorib.github.io/domislaw/). Obsługiwała także Sierpowo. [277](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
 Jak wyglądał ten majątek pod zarządem Bösego? W książce adresowej z 1903 roku ma nadal 1116 hektarów, z czego 966 zajmowały pola i ogrody. W stajniach, oborach i owczarni naliczono 43 konie, 182 sztuki bydła, 138 świń i 926 owiec. Eggebrechtsmühle, z młynem wodnym i tartakiem, było osobnym dobrem o powierzchni 384 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
 
@@ -510,15 +496,23 @@ Oskar Pauly był znany także w Gdańsku. W 1914 roku stanął na czele rady n
 
 Pauly wszedł też w zupełnie inny interes. Latem 1916 roku w Berlinie zarejestrowano spółkę do wyrobu i sprzedaży elektrycznych aparatów medycznych. Założyli ją śpiewak operowy na emeryturze Emil Stammer, inżynier Adolf Gerdes i Oskar Pauly z Breitenfelde. Mieli razem prawa do wynalazku, elektrycznego wibratora obrotowego. Kapitał wynosił 20 000 marek. [264](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HQVY5MHYRMS262X33ZG4WKHTXC7OTYBY?issuepage=9)
 
+W 1922 roku jako właściciel majątku występuje Christoph Steffen. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+
 ### Kogo szukał dwór
 
-W latach dziewięćdziesiątych XIX wieku majątek ogłaszał się w „Der Gesellige”, gazecie z Grudziądza. W sierpniu 1891 roku szukał gospodyni, która umie hodować cielęta i drób, gotować i piec. Płacił 180 marek. Inspektorowi w październiku 1892 roku proponował 360 marek. Pod koniec 1897 roku potrzebował rodzin robotniczych, żonatego stangreta i oborowego. Podobnych ogłoszeń jest więcej. Samo ich powtarzanie nie dowodzi, że ludzie stąd odchodzili. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_178_245747/page/n6/mode/1up) [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_245_246001/page/n6/mode/1up) [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_304_264845/page/n6/mode/1up)
+W latach dziewięćdziesiątych XIX wieku majątek ogłaszał się w „Der Gesellige”, gazecie z Grudziądza. W sierpniu 1891 roku szukał gospodyni, która umie hodować cielęta i drób, gotować i piec. Płacił 180 marek. Inspektorowi w październiku 1892 roku proponował 360 marek. Pod koniec 1897 roku potrzebował rodzin robotniczych, żonatego stangreta i oborowego. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_178_245747/page/n6/mode/1up) [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1892_245_246001/page/n6/mode/1up) [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_304_264845/page/n6/mode/1up)
 
 W sierpniu 1896 roku dwór szukał młocarni parowej z elewatorem do słomy. Chciał wymłócić zboże ustawione w stertach. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_194_257757/page/n9/mode/1up)
 
 ![Dwór szuka młocarni](assets/mlocarnia96.webp)
 
 Ogłoszenie z 19 sierpnia 1896 r. Dom. to skrót od Dominium, majątek. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_194_257757/page/n9/mode/1up)
+
+W „Der Gesellige” z 17 października 1915 roku jest ogłoszenie Pauly’ego. Od zaraz szukał pługa motorowego albo parowego, żeby zaorać 400 mórg, czyli około stu hektarów. W listopadzie pani Pauly szukała dyplomowanej wychowawczyni, ewangeliczki, do dwojga dzieci w wieku od pięciu do siedmiu lat. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up) [105](https://archive.org/details/dlibra.bibliotekaelblaska.pl.277.17363070/page/n7/mode/1up)
+
+![Pług na czterysta mórg](assets/plug15.webp)
+
+Ogłoszenie z 17 października 1915 r. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up)
 
 ### Prąd znad Gwdy
 
@@ -538,9 +532,23 @@ W 1908 roku inżynier Kurt Krohne podał, że 137 kilometrów linii obsługuje 
 
 W hali maszyn było zimą tak zimno, że wstawiono piece koksowe. Rok 1908/09 spółdzielnia zamknęła stratą 1870 marek i 80 fenigów. Potem podniosła ceny. Za światło brała 30 fenigów za kilowatogodzinę, za siłę dla rolników od 15 do 25. Pod koniec 1909 roku sieć miała 134,5 kilometra i 54 transformatory. [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
 
+### Śmierć nauczyciela Merkera
+
+We wrześniu 1910 roku berlińska „Tägliche Rundschau” wydrukowała list oburzonego czytelnika. Jego krewny był nauczycielem w Breitenfelde i właśnie umarł na tyfus. Miał 34 lata. Zostawił żonę i troje małych dzieci. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5)
+
+Według listu tyfus był we wsi od kilku miesięcy, a lekarz powiatowy uznał studnie za skażone. Chory leżał w budynku szkoły. Mimo to pomocnik uczył tam dzieci aż do dnia jego śmierci. Krewny miał żal do lekarza, który leczył nauczyciela, do lekarza powiatowego i do landrata.
+
+Dzień po pogrzebie rodzina wróciła na cmentarz. Już z daleka zobaczyła wokół mogiły dwa czerwone pasy. Były to jelita. Krewny pisał, że owinęli je w nocy mieszkańcy, żeby zaraza się nie szerzyła. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5) Skąd to wiedział, nie podał.
+
+![Dwa czerwone pasy](assets/tyfus1910.webp)
+
+Fragment listu krewnego nauczyciela z 17 września 1910 roku. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5)
+
+Cztery dni później gazeta wydrukowała odpowiedź landrata z Człuchowa. Dopiero z niej znamy nazwisko nauczyciela: Merker. Landrat twierdził, że Merker zaraził się od własnych dzieci, kiedy je pielęgnował. Lekarz powiatowy był u nich dwa razy i zostawił zalecenia na piśmie. Mieszkanie było dobrze oddzielone od klas, więc szkoły nie trzeba było zamykać. Odkażono je 14 września, już po pogrzebie. O jelitach na grobie landrat nie wspomniał wprost. Napisał tylko, że wobec zabobonu ludności władze są bezsilne. [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DKGKTAITKDEJVG6LN6UG2S6H45SIWDGT?issuepage=5) Ile osób zachorowało we wsi, nie podała żadna strona.
+
 ### Dwie jednostki w 1910 roku
 
-Spis z 1 grudnia 1910 roku daje 226 osób w gminie oraz 169 na obszarze dworskim. Zmieniły się także powierzchnie obu jednostek. W 1885 roku było to odpowiednio 666 i 1116 ha, a w 1910 roku 472,8 i 680,5 ha. Różnicy liczby ludności nie można wprost utożsamić z liczbą wyjazdów. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Spis z 1 grudnia 1910 roku daje 226 osób w gminie oraz 169 na obszarze dworskim. Zmieniły się także powierzchnie obu jednostek. Liczby są w tabeli niżej. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ![226 mieszkańców](assets/l62.jpg)
 
@@ -560,7 +568,7 @@ S. 57. Także wpis dotyczący dworu prowadzi do Krzemieniewa. [36](https://archi
 
 ### Gdzie ubyło najwięcej mieszkańców
 
-W ciągu ćwierćwiecza suma z dwóch wierszy spadła z 520 do 395. Niemal cały ubytek przypada na lata przed 1905 rokiem. W 1890 roku było 466 mieszkańców, w 1905 już 393. Z samego majątku w pierwszych pięciu latach ubyły 52 osoby. Po stronie wiejskiej różnica wynosi 18 osób. Po stronie majątku aż 107. Gdyby porównać wyłącznie liczby ludności, najłatwiej byłoby napisać, że z Sierpowa wyjechało 125 ludzi. Tymczasem w drugiej parze wierszy zmieściło się o ponad sześćset hektarów mniej niż w pierwszej. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+W ciągu ćwierćwiecza suma z dwóch wierszy spadła z 520 do 395. Niemal cały ubytek przypada na lata przed 1905 rokiem. W 1890 roku było 466 mieszkańców, w 1905 już 393. Z samego majątku w pierwszych pięciu latach ubyły 52 osoby. Po stronie wiejskiej różnica wynosi 18 osób. Po stronie majątku aż 107. Nie znaczy to, że wyjechało 125 ludzi. W 1910 roku obie jednostki były razem o ponad sześćset hektarów mniejsze. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 Spis z 1890 roku podaje też wyznania. We wsi było 235 ewangelików i siedmioro Żydów, a katolika ani jednego. Przy dworze mieszkało 212 ewangelików i dwunastu katolików. [204](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4)
 
@@ -574,7 +582,7 @@ Następny spis, z 2 grudnia 1895 roku, dużo wyjaśnia. We wsi były nadal 244 o
 | Dobra | 1116 | 680,5 |
 | Razem | 1782 | 1153,3 |
 
-Różnica powierzchni to 628,7 ha. Przy badaniu losów jednej rodziny przydaje się teraz nazwa młyna, folwarku albo wybudowania. Dopiero po ustaleniu, w jakiej jednostce spisano to miejsce za każdym razem, można pytać, kto ze wsi wyjechał. To szczególnie ważne przy młynach, które w jednym wykazie można znaleźć w osobnym wierszu, w innym dopiero pod tabelą. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+Różnica powierzchni to 628,7 ha. Młyny w jednym wykazie mają osobny wiersz, w innym stoją dopiero pod tabelą. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504) [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
 ### Niedziela w parku majątku, 17 października 1915 roku
 
@@ -582,17 +590,11 @@ W czasie pierwszej wojny światowej w majątku Breitenfelde w powiecie człuc
 
 Według gazety w niedzielę 17 października jeńcy śpiewali w parku. Uwagę pomocniczego strażnika, miejscowego robotnika, zwróciła na to żona robotnika. Mężczyzna był podpity. Odpowiedział, że zaraz „pośle im jednego”. Pierwszy raz strzelił w powietrze. Jeńcy się roześmiali, a dwaj podeszli bliżej. Za drugim razem trzymał rewolwer niżej. Według gazety nie zważał na to, że jeden z jeńców się do niego zbliża, i go trafił. Pozostali przenieśli rannego. Trafił do obozu w Hammerstein, dzisiejszym Czarnem. Mimo operacji zmarł następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
-W „Der Gesellige” z tej samej niedzieli jest ogłoszenie Pauly’ego. Od zaraz szukał pługa motorowego albo parowego, żeby zaorać 400 mórg, czyli około stu hektarów. W listopadzie pani Pauly szukała dyplomowanej wychowawczyni, ewangeliczki, do dwojga dzieci w wieku od pięciu do siedmiu lat. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up) [105](https://archive.org/details/dlibra.bibliotekaelblaska.pl.277.17363070/page/n7/mode/1up)
-
-Sąd w Chojnicach uznał czyn za bardzo ciężki, niemal graniczący z zabójstwem, i skazał strażnika na rok więzienia. W relacji znamienne jest to, czyje dane zachowały się w druku. Wymieniono oskarżonego, zawód i miejsce zamieszkania. O zabitym napisano tylko, że był rosyjskim jeńcem. Jego nazwiska nadal brakuje. W ustaleniu tożsamości mogłaby pomóc księga zgonów obejmująca obóz w Czarnem z 18 października 1915 roku. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+Sąd w Chojnicach uznał czyn za bardzo ciężki, niemal graniczący z zabójstwem, i skazał strażnika na rok więzienia. O zabitym gazeta napisała tylko, że był rosyjskim jeńcem. Nazwiska nie znamy. Może być w księdze zgonów z 18 października 1915 roku, która obejmuje obóz w Czarnem. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
 ![Sprawa z majątku Breitenfelde](assets/sad1915.jpg)
 
 „Ostdeutsche Presse”, 11 grudnia 1915 r. W relacji sądowej obok nazwy wsi podano Kreis Schlochau. To pozwala odróżnić ją od innych Breitenfelde. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
-
-![Pług na czterysta mórg](assets/plug15.webp)
-
-Ogłoszenie z 17 października 1915 r. Tego dnia w parku śpiewali jeńcy. [104](https://archive.org/details/dlibra.bibliotekaelblaska.pl.244.24295120/page/n9/mode/1up) [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
 Wojskowy obóz z tej wiadomości działał podczas pierwszej wojny światowej. To nie Stalag II B z następnej wojny. Gazeta mówi o parku majątku. Z zachowanego opisu zieleni nie sposób wskazać konkretnej alei, przy której wydarzyła się tragedia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
@@ -621,27 +623,21 @@ Arthur Bölz z tabeli to najpewniej Arthur Völz. W księdze 265. rezerwowego pu
 
 Gustav Orthmann nosił nazwisko dawnego nauczyciela i kantora Samuela Orthmanna. Czy byli rodziną, nie wiemy. [116](https://des.genealogy.net/eingabe-verlustlisten/search) [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
-Nazwisko pojawia się też w 1891 roku. Na 29 maja wyznaczono wtedy licytację gospodarstwa Orthmanna w Breitenfelde. Miało 436 mórg, czyli około 110 hektarów. Imienia gazeta nie podała. [197](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_097_155429/page/n2/mode/2up)
-
 Najdłużej można śledzić Gustava Wollermanna. We wrześniu 1914 roku był podoficerem 5. pułku grenadierów i zaginął. W listopadzie dopisano, że leży w lazarecie. W sierpniu 1916 roku miał już stopień wicefeldfebla i był lekko ranny. W grudniu 1917 roku znów był lekko ranny, ale został przy oddziale. Na liście z 15 maja 1918 roku jest podporucznikiem rezerwy. Zaginął po raz drugi. Lista z 25 lipca 1918 roku podaje, że nie żyje. Powiatu przy tym wpisie nie ma. Wpisy z grudnia 1917 i z maja 1918 roku łączy data urodzenia, 25 stycznia, pozostałe tylko nazwisko, imię i wieś. To najpewniej jeden człowiek. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 ![Od podoficera do podporucznika](assets/leutnant18.webp)
 
 Gustav Wollermann na listach z 24 września 1914, 26 sierpnia 1916 i 15 maja 1918 r. Na pierwszej wydrukowano „Wollemann”. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-### Drugi młyn w przypisie
+### Wieś między wojnami, 1925–1939
 
-Leksykon wydany w 1930 roku przypisał do gminy Sierpowo także majątek oraz dwa młyny, Breitenfeldermühle i Eggebrechtsmühle. Na podstawie spisu z 16 czerwca 1925 roku podał 369 mieszkańców w granicach z 1 grudnia 1930 roku. Późniejsze zestawienie Michaela Rademachera ma dla 1925 roku 362 osoby. Zachowujemy obie wartości. Dla 1933 i 1939 roku podaje on 363 i 346 osób. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [39](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
+Leksykon wydany w 1930 roku przypisał do gminy Sierpowo także majątek oraz dwa młyny, Breitenfeldermühle i Eggebrechtsmühle. Na podstawie spisu z 16 czerwca 1925 roku podał 369 mieszkańców w granicach z 1 grudnia 1930 roku. Późniejsze zestawienie Michaela Rademachera ma dla 1925 roku 362 osoby, a dla 1933 i 1939 roku 363 i 346. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [39](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html)
 
 Sierpowo było przed wojną wsią większych gospodarzy. Szesnastu miało od dwudziestu do stu hektarów, więcej niż w Krzemieniewie i Sokolu. Cała gmina zajmowała 1537 hektarów. Ewangelikami było w 1925 roku prawie 96 procent mieszkańców. Liczby podaje książka dawnych mieszkańców powiatu, wydana w Kilonii w 1976 roku. [249](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/landeck)
 
 ![Gmina w późniejszych granicach](assets/lex.jpg)
 
 S. 18, nr 10. W 47 domach żyło 70 gospodarstw domowych. 353 ewangelików i 16 katolików. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
-
-![Trzy klasy](assets/klasa.jpg)
-
-1 maja szkoła liczyła 35 chłopców i 37 dziewcząt. S. 70, pozycja 46. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
 ![Sierpowo na mapie topograficznej](assets/mapa.webp)
 
@@ -663,7 +659,7 @@ Francuzów było na początku dziesięciu, potem dołączyło jeszcze sześciu d
 
 Plony odwożono na stację w Domisławiu. 1 listopada 1942 roku Massé napisał o czterdziestu wagonach ziemniaków, po piętnaście ton każdy. Zostały jeszcze brukiew i buraki. Na stacji spotykał innych jeńców, w tym chyba znajomego ze swojej wsi. [250](http://stalag2b.free.fr/Masse.html)
 
-Nazwiska właściciela listy nie podają. Był to według Masségo dawny oficer rezerwy. Jego żona mówiła płynnie po francusku i to ona przyjmowała skargi w kantorze. Massé nazwał go „biurem płaczu”. W książce telefonicznej z tych lat stoi rolnik Christoph Steffen. [250](http://stalag2b.free.fr/Masse.html) [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
+Nazwiska właściciela listy nie podają. Był to według Masségo dawny oficer rezerwy. Jego żona mówiła płynnie po francusku i to ona przyjmowała skargi w kantorze. Massé nazwał go „biurem płaczu”. W książce telefonicznej z tych lat stoi rolnik Christoph Steffen. [250](http://stalag2b.free.fr/Masse.html) [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up) Niemiecki opis wsi nazywa go właścicielem majątku. [251](https://de.wikipedia.org/wiki/Sierpowo_(Czarne))
 
 ### Cywil pod przymusem
 
@@ -673,13 +669,7 @@ W styczniu 1944 roku zmarł Francuz, który pracował w samej wsi. Koledzy z oko
 
 ## 1945–1972 · Od Breitenfelde do siedziby gromady
 
-W zestawieniu na 1 stycznia 1945 roku wieś figuruje jeszcze jako Breitenfelde w okręgu Krummensee, w powiecie Schlochau. Po wojnie miejscowość znalazła się w granicach Polski. Zmiana ludności, w tym przymusowe wyjazdy Niemców i przyjazd polskich osadników, pozostawiła w rodzinnych archiwach dwie różne perspektywy. Z dni, w których przechodził tędy front, i z pierwszych tygodni po nim nadal nie mamy żadnej datowanej relacji. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html) [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
-
-Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [189](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [190](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
-
-### Majątek w planie natarcia
-
-Radzieckie studium wojskowe z 1960 roku wymienia majątek Breitenfelde tylko w planie operacji z lutego 1945 roku. Gdy 19. Armia dojdzie do linii Elsenau, Ruthenberg i majątek Breitenfelde, do walki miał wejść 3. Gwardyjski Korpus Pancerny. To opis zamiaru. O zajęciu Breitenfelde studium nie mówi. Pod koniec 25 lutego linia armii przebiegała przez sąsiednie Krummensee, dzisiejsze Krzemieniewo. O mieszkańcach i zniszczeniach nie ma tam ani słowa. [109](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+W zestawieniu na 1 stycznia 1945 roku wieś figuruje jeszcze jako Breitenfelde w okręgu Krummensee, w powiecie Schlochau. Po wojnie miejscowość znalazła się w granicach Polski. Niemców przymusowo wysiedlono, a na ich miejsce przyjechali polscy osadnicy. Z dni, w których przechodził tędy front, i z pierwszych tygodni po nim nadal nie mamy żadnej datowanej relacji. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html) [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
 ### 27 stycznia 1945 roku
 
@@ -689,7 +679,11 @@ Notes pokazuje, że nie był to jeden prosty marsz. 28 stycznia Massé był w Pa
 
 W sierpniu 2009 roku przyjechała tu jego wnuczka. Dworu już nie zastała. Zobaczyła stary park z wielkimi drzewami i ceglane domy w pobliżu. [250](http://stalag2b.free.fr/Masse.html)
 
-### Dwie listy, jeden plan i urodziny Gerdy
+### Majątek w planie natarcia
+
+Radzieckie studium wojskowe z 1960 roku wymienia majątek Breitenfelde tylko w planie operacji z lutego 1945 roku. Gdy 19. Armia dojdzie do linii Elsenau, Ruthenberg i majątek Breitenfelde, do walki miał wejść 3. Gwardyjski Korpus Pancerny. To opis zamiaru. O zajęciu Breitenfelde studium nie mówi. Pod koniec 25 lutego linia armii przebiegała przez sąsiednie Krummensee, dzisiejsze Krzemieniewo. O mieszkańcach i zniszczeniach nie ma tam ani słowa. [109](http://militera.lib.ru/h/zavialov_kalyadin/04.html)
+
+### Listy mieszkańców i poszukiwania rodzin
 
 W inwentarzu zbioru Ost-Dok 3 przy Breitenfelde odnotowano dwie listy mieszkańców i jeden plan miejscowości. Spis archiwalny nie podaje, w których domach mieszkali poszczególni ludzie. [43](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49)
 
@@ -699,23 +693,21 @@ Kreis Schlochau, s. 49, nr 7. Powyżej wiersza zamieszczamy nagłówki kolumn. [
 
 24 listopada 2001 roku w niemieckiej księdze gości powiatu pojawiły się poszukiwania śladów rodzin Dummer, Dumke i Geffe w okolicy majątku, wsi i wybudowań Lędyczka. 21 sierpnia 2003 roku rodzina Gerdy Flehmer szukała osób, które mogłyby jej przesłać życzenia na osiemdziesiąte urodziny. Według wpisu urodziła się 20 października 1923 roku w Breitenfelde. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
-### Na której drodze szukać rodzinnego domu
-
-W niemieckich zapytaniach o rodziny z tej okolicy przewijają się wieś, majątek i wybudowania. Każde z tych określeń zawęża poszukiwania. Sam skrót *Kr.* przed Schlochau ustala powiat. Dopiero dalsza część zapisu może rozstrzygnąć, czy nadawca miał na myśli dom w zwartej zabudowie, mieszkanie przy folwarku, czy zabudowania przy młynie. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [65](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg)
-
-Na arkuszu Hammerstein punktem odniesienia może być kościół. Od niego warto przejść na południowy wschód, ku zabudowaniom gospodarczym i parkowi. Gdy w rodzinnej korespondencji pojawia się młyn, trzeba uwzględnić obie nazwy z leksykonu. Wpisy z księgi gości nie przypisują żadnej z poszukiwanych rodzin do konkretnego numeru budynku. Do takiego porównania potrzebny jest jeszcze plan wymieniony w Ost-Dok 3. [65](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1935_300dpi_AMPG.jpg) [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785) [43](https://www.pommerscher-greif.de/wp-content/uploads/2023/07/Gemeindeseelenlisten.pdf#page=49) [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
-
 ### Dobrepole, potem Sierpowo
 
-Gminny zarys historii przytacza nazwę przejściową Dobrepole i datuje używanie nazwy Sierpowo od 1946 roku. Rozporządzenie z 1 lipca 1947 roku ogłoszono 22 sierpnia. W jego tabeli nazwa niemiecka stoi obok polskiej, formy dopełniacza i przymiotnika. Wcześniej, 28 kwietnia, nazwę podał wykaz wojewódzki drukowany w Szczecinie. Breitenfelder Mühle nazywa się w nim Sierpówko, a Eggebrechtsmühle Domyśl. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) Rok później Sierpowo znajdziemy w gminie Cierznie. [3](https://czarne.pl/solectwo-sierpowo.html) [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+Gminny zarys historii przytacza nazwę przejściową Dobrepole i datuje używanie nazwy Sierpowo od 1946 roku. Rozporządzenie z 1 lipca 1947 roku ogłoszono 22 sierpnia. W jego tabeli nazwa niemiecka stoi obok polskiej, formy dopełniacza i przymiotnika. Wcześniej, 28 kwietnia, nazwę podał wykaz wojewódzki drukowany w Szczecinie. Breitenfelder Mühle nazywa się w nim Sierpówko, a Eggebrechtsmühle Domyśl. [127](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n12/mode/1up) W wykazie z 5 sierpnia 1948 roku Sierpowo należy do gminy Cierznie. [3](https://czarne.pl/solectwo-sierpowo.html) [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
-Nazwy były więc nowe. W 1920 roku, przy pracy nad polską mapą wojskową Pomorza, szukano dawnych polskich nazw. Przy Breitenfelde w skorowidzu zostało puste miejsce. [241](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
+Polskie nazwy były nowe. W 1920 roku, przy pracy nad polską mapą wojskową Pomorza, szukano dawnych polskich nazw. Przy Breitenfelde w skorowidzu zostało puste miejsce. [241](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc)
 
 ![Sierpowo, Sierpowa, sierpowski](assets/nazwa2.jpg)
 
 Monitor Polski, nr 111, poz. 719, prawa kolumna. Powiat człuchowski odróżnia wieś od miejsc o podobnej nazwie. [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2)
 
-### Wieś, której już nie ma
+![Ósma gromada gminy Cierznie](assets/wyk17.jpg)
+
+S. 181. Wiersz poniżej Mokrzenicy podaje przedwojenną nazwę Breitenfelde. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
+
+### Lędyczek III, spalona wieś w lesie
 
 W lesie niedaleko Sierpowa stała kiedyś długa wieś, Lędyczek III. W 2001 roku reporterzy znaleźli tam fundamenty, zalaną piwnicę, zdziczały sad, resztki obory i cmentarz ogrodzony przez nadleśnictwo. Na jednej z płyt odczytali nazwisko Mathilde Hörnke z domu Schmidt. [213](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
 
@@ -723,19 +715,15 @@ Sołtys Sierpowa, który osiadł tu z rodzicami po wojnie, zapamiętał, że nik
 
 ### Czterdzieści cztery rodziny
 
+Ile gospodarstw zajęli osadnicy w samej wsi i ilu Niemców stąd wysiedlono, nie wiemy. Znamy liczby dla całego powiatu. We wrześniu 1945 roku były w nim 5732 gospodarstwa do 100 hektarów, a osadnicy zajęli 2325. 15 stycznia 1946 roku do wysiedlenia przeznaczono 23 639 Niemców, z tego 18 208 na wsi. [189](https://www.digitale-sammlungen.de/de/view/bsb00139627?page=199) W marcu 1947 roku zostało ich w powiecie około 14 tysięcy. [190](https://www.digitale-sammlungen.de/de/view/bsb00139625?page=520)
+
 W 1947 roku, w ramach akcji „Wisła”, wojsko przymusowo wysiedliło ludność ukraińską z południowo-wschodniej Polski na ziemie zachodnie i północne. Część rodzin trafiła do powiatu człuchowskiego. Starostwo policzyło, ile rodzin polskich i ukraińskich mieszkało w poszczególnych wsiach 14 września 1947 roku. W Sierpowie było 41 rodzin polskich i 3 ukraińskie. Liczby osób tabela nie podaje. [168](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
-
-![Ósma gromada gminy Cierznie](assets/wyk17.jpg)
-
-S. 181. Wiersz poniżej Mokrzenicy podaje przedwojenną nazwę Breitenfelde. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
 ### Data poświęcenia
 
 Diecezja wskazuje 21 września 1947 roku. Przemawia za tym również wiadomość z lipca 1948 roku od administratora parafii w Uniechowie, ks. Kriegera. Już wtedy wymieniał Sierpowo pośród poświęconych kościołów. Dlatego nie przyjmujemy roku 1954 podanego w gminnym zarysie. Dziś świątynia św. Judy Tadeusza Apostoła jest filią parafii w Krzemieniewie, ustanowionej 4 sierpnia 1989 roku. [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) [3](https://czarne.pl/solectwo-sierpowo.html)
 
-Na początku 2010 roku proboszcz Józef Klażyński opowiadał, co zrobiono w sierpowskim kościele. Były nowe okna, droga krzyżowa i ogrodzenie, odnowiono wnętrze, część dachu i niektóre elementy wieży. To wszystko nie wystarczało. Kościół trzeba by zdaniem proboszcza rozebrać i zbudować od nowa, tak jak w Krzemieniewie, ale nie było na to pieniędzy. Msza w niedzielę zaczynała się o dwunastej, a odpust przypadał 28 października. [218](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
-
-### Jak odczytać kartę numer dwa
+### Kawałek pól dla gminy Szczecinek, 1953
 
 W rozporządzeniu z 22 sierpnia 1953 roku Sierpowo występuje w jednym szeregu z Sokolem i Krzemieniewem. Przy każdej nazwie stoi liczba. Sierpowo ma numer 17, Sokole 53, Krzemieniewo 117. Są to numery obrębów. Dokument wymienia w tym miejscu tylko południowo-zachodnią część karty 2 tych obrębów, którą włączano do gminy Szczecinek. [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
@@ -751,7 +739,21 @@ W maju 1951 roku wagi i odważniki z gminy Cierznie miano sprawdzać w Lędyc
 
 W 1952 roku po ważne sprawy jeździło się jeszcze do Cierzni. Tam, w siedzibie gminnej rady, wyznaczono mieszkańcom Sierpowa lokal na wybory do Sejmu. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
 
-W 1954 roku właśnie tu wyznaczono siedzibę gromadzkiej rady narodowej dla Sierpowa, Sokola, Domisławia i Krzemieniewa oraz Lędyczka Leśnego z wybudowaniami. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+5 października 1954 roku, uchwałą nr 43/54, właśnie tu wyznaczono siedzibę gromadzkiej rady narodowej. Nowa gromada objęła cztery dawne gromady gminy Cierznie: Sierpowo, Sokole, Domisław i Krzemieniewo, a także Lędyczek Leśny z wybudowaniami. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+![Siedziba gromadzkiej rady](assets/gr3.jpg)
+
+Punkt 20 zawiera pełny wykaz miejscowości i wybudowań. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
+### Dziewięć osad z okolic Lędyczka
+
+Druga uchwała z tego samego dnia, nr 45/54, pokazuje tę samą zmianę od strony Lędyczka. Wymienia Śródborze, Sierpówko, Borówno, Brzozówkę, Smużek, Lestnicę, Rębno, Buszkowo i Ostrza. W pierwszej uchwale Lestnica nazywa się Leśnica, a w wyliczeniu występują jeszcze Prądy. Różni się nawet powiat, do którego zaliczono Lędyczek. Raz jest to złotowski, raz człuchowski. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
+
+![Miejscowości wyłączone z Lędyczka](assets/ledyczek.jpg)
+
+Uchwała nr 45/54 z 5 października 1954 roku. Porównaj § 1 z punktem 20 uchwały nr 43/54 zamieszczonym wyżej. [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
+
+### Wieś i rada, 1954–1972
 
 W spisie telefonów na 1954 rok jest sołtys Sierpowa. Miał numer 4 w sieci Domisław. Spis pokazuje, kto miał telefon, a nie wszystko, co działało we wsi. [170](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n32/mode/1up)
 
@@ -761,15 +763,17 @@ We wsi działała spółdzielnia produkcyjna „Nowy Rolnik”. W kwietniu 1957 
 
 W 1954 roku ustalono, że rada w Sierpowie ma liczyć trzynastu członków. W grudniu 1957 roku wyznaczono jej piętnaście miejsc. [175](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109765/page/n1/mode/1up) [176](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038477_106109932/page/n1/mode/1up) Tę samą liczbę podano w 1965 roku. Tyle samo miały wtedy Brzezie i Wyczechy, najmniej w powiecie. Cztery lata później liczbę miejsc w Sierpowie zwiększono do siedemnastu. [84](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116287/page/n1/mode/1up) [85](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038527_106116524/page/n2/mode/1up)
 
+Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem miał obejmować miasto oraz gromady Sierpowo i Wyczechy. Księgi miały być wspólne, bez podziału na gromady. [173](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Ten sam obszar podaje ogłoszenie z maja 1968 roku. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
+
 W latach sześćdziesiątych rolnicy musieli sprzedawać państwu wyznaczone ilości zboża, ziemniaków i zwierząt rzeźnych. Nazywało się to obowiązkowymi dostawami. Od listopada 1964 roku urząd gromadzki w Sierpowie sam decydował o nadzwyczajnych ulgach. W powiecie człuchowskim takie prawo dostało osiem urzędów. W pozostałych gromadach decydował powiat. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up)
 
 W grudniu 1965 roku w Człuchowie świętowano siedemdziesięciolecie ruchu ludowego. Dyplomy uznania dostało 35 wieloletnich działaczy Zjednoczonego Stronnictwa Ludowego, partii zrzeszającej głównie rolników. Był wśród nich Kazimierz Firmanty z Sierpowa. [206](https://bibliotekacyfrowa.eu/Content/66077/PDF/72209.pdf#page=3)
 
-Pod koniec października 1966 roku gazeta opisała wzorcowy regulamin zespołu rolnego przygotowany dla gromady Sierpowo. Podobne zespoły miały do końca roku powstać w całym powiecie i służyć radom fachową pomocą. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
+Pod koniec października 1966 roku gazeta opisała wzorcowy regulamin zespołu rolnego przygotowany dla gromady Sierpowo. Podobne zespoły miały do końca roku powstać w całym powiecie i służyć radom fachową pomocą. Mieli w nich współpracować między innymi agronom, zootechnik i specjalista od melioracji. [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
 
-![Siedziba gromadzkiej rady](assets/gr3.jpg)
+W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać szkoły, ośrodki zdrowia i sklepy dla całej okolicy. Pod Czarnem wskazano Wyczechy i Domisław. Sierpowa na liście nie ma, chociaż to ono było siedzibą gromadzkiej rady. [143](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
 
-Punkt 20 zawiera pełny wykaz miejscowości i wybudowań. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+W sierpniu 1969 roku ogłoszono, że dla gromady Sierpowo założono ewidencję gruntów. Kto szuka dawnych właścicieli ziemi, może o nią zapytać. [177](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
 
 Na 7 października 1969 roku zapowiedziano przerwę w prądzie, od siódmej do piętnastej. Podłączano nową stację transformatorową. Wyłączenie objęło też Nadziejewo, Domisław, Krzemieniewo, Malinowo i Sokole. [212](https://bibliotekacyfrowa.eu/Content/70073/PDF/74905.pdf#page=4)
 
@@ -807,29 +811,9 @@ Latem 1969 roku kółko miało też własną wytwórnię. Zakład w Sierpowie sp
 
 W żniwa 1969 roku kombajn z Międzykółkowej Bazy Maszynowej w Sierpowie zebrał zboże ze 167 hektarów. Kombajny innych kółek w województwie kosiły średnio od 140 do 150 hektarów. Usługa była jednak droga. Baza w Sierpowie brała ponad 700 złotych za hektar, a baza w Turowie około 450. Rolnicy skarżyli się na takie różnice. [211](https://bibliotekacyfrowa.eu/Content/70036/PDF/74895-0001.pdf#page=5)
 
-### Dziewięć nazw po drugiej stronie granicy
+### Akta rady w archiwum
 
-Przy ustalaniu, kto od 1954 roku miał załatwiać sprawy w Sierpowie, przydają się dwie uchwały z tego samego numeru dziennika urzędowego. Pierwsza, o numerze 43/54, wylicza cztery dawne gromady gminy Cierznie. Były to Sierpowo, Sokole, Domisław i Krzemieniewo. Dalej wymienia Lędyczek Leśny z wybudowaniami. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
-
-Druga uchwała, nr 45/54, pokazuje tę samą zmianę od strony Lędyczka. W jednym akapicie odczytamy Śródborze, Sierpówko, Borówno, Brzozówkę, Smużek, Lestnicę, Rębno, Buszkowo i Ostrza. W pierwszej uchwale Lestnica nazywa się Leśnica, a w wyliczeniu występują jeszcze Prądy. Różni się nawet powiat, do którego zaliczono Lędyczek. Raz jest to złotowski, raz człuchowski. Obie uchwały mają tę samą datę, 5 października 1954 roku. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
-
-![Miejscowości wyłączone z Lędyczka](assets/ledyczek.jpg)
-
-Uchwała nr 45/54 z 5 października 1954 roku. Porównaj § 1 z punktem 20 uchwały nr 43/54 zamieszczonym wyżej. [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
-
-### Co przetrwało po radzie
-
-Przed radą stawały sprawy przekraczające granice jednej wsi. Opublikowany w prasie projekt organizacji zespołu rolnego przewidywał współpracę między innymi agronoma, zootechnika i specjalisty od melioracji. Dla rolnika pole, stan rowu i pasza dla zwierząt spotykały się w jednym gospodarstwie. W urzędzie wiedzę o tych sprawach mieli połączyć ludzie różnych zawodów. [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
-
-W słupskim oddziale Archiwum Państwowego w Koszalinie pozostał po tym urzędzie zespół o nazwie *Prezydium Gromadzkiej Rady Narodowej w Sierpowie*. Sygnatura 27/769/0 obejmuje 115 jednostek z lat 1955–1972. Daty w katalogu dotyczą materiałów zachowanych w zespole. O utworzeniu gromady rozstrzyga wcześniejsza uchwała. W 1971 roku podjęto następną, łączącą gromady Sierpowo i Wyczechy w gromadę Czarne. [71](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
-
-W kwietniu 1967 roku władze wojewódzkie wybrały wsie, w których miały powstawać szkoły, ośrodki zdrowia i sklepy dla całej okolicy. Pod Czarnem wskazano Wyczechy i Domisław. Sierpowa na liście nie ma, chociaż to ono było siedzibą gromadzkiej rady. [143](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
-
-Śluby i narodziny zgłaszano w mieście. Od 1 stycznia 1960 roku urząd stanu cywilnego w Czarnem miał obejmować miasto oraz gromady Sierpowo i Wyczechy. Księgi miały być wspólne, bez podziału na gromady. [173](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) Ten sam obszar podaje ogłoszenie z maja 1968 roku. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
-
-W sierpniu 1969 roku ogłoszono, że dla gromady Sierpowo założono ewidencję gruntów. Kto szuka dawnych właścicieli ziemi, może o nią zapytać. [177](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up)
-
-Jakich śladów szukać w aktach? Dla Domisławia i Sokola ważne byłyby wzmianki o drogach i budynkach szkolnych. Dla samego Sierpowa szczególnie cenne byłyby zapisy z 1966 roku, kiedy powstawał pomysł urządzenia sadu. Katalog zespołu pozwala podać adres poszukiwań. Nie zawiera cyfrowych kopii protokołów ani dowodu, że rada omawiała założenie sadu na konkretnym posiedzeniu. [71](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
+W słupskim oddziale Archiwum Państwowego w Koszalinie pozostał po tym urzędzie zespół o nazwie *Prezydium Gromadzkiej Rady Narodowej w Sierpowie*. Sygnatura 27/769/0 obejmuje 115 jednostek z lat 1955–1972. W 1971 roku uchwalono połączenie gromad Sierpowo i Wyczechy w gromadę Czarne. [71](https://www.szukajwarchiwach.gov.pl/en/web/archiwum-panstwowe-w-koszalinie-oddzial-w-slupsku/zespoly?_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_cur=8&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_delta=100&_ZespolyWeb_INSTANCE_zEpUTaJhvA5o_resetCur=false&p_p_id=ZespolyWeb_INSTANCE_zEpUTaJhvA5o&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal) [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [59](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 ## 1966–2026 · Jabłka z Sierpowa
 
@@ -837,33 +821,33 @@ W 1966 roku Jan Micyk i Mieczysław Wojtaszek zamierzali urządzić tu duży s
 
 Jan Micyk to najpewniej inżynier ogrodnik ze Słupska. W 1967 roku wybrano go ponownie na prezesa wojewódzkiego oddziału stowarzyszenia inżynierów i techników ogrodnictwa. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66376) W kwietniu 1989 roku gazeta opisała spotkanie ludzi, którzy w 1945 roku zaczynali pracę w słupskim ratuszu. Był wśród nich Micyk, wtedy kierownik wydziału rolno-leśnego. Dawny kolega z urzędu przypomniał, że to „kolega Micyk zaprojektował sad w Sierpowie”. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979)
 
-O pierwszych latach zakładu wiadomo niewiele. W marcu 1969 roku na wojewódzkiej liście biegłych od upraw ogrodniczych znalazła się osoba z tytułem magistra inżyniera mieszkająca „w Sierpowie (RSOP)”. Skrótu nie rozwinięto. Prawdopodobnie chodzi o spółdzielnię, która prowadziła sad. [86](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038527_106116520/page/n6/mode/1up)
-
-Wątpliwość rozstrzyga artykuł z 25 sierpnia 1972 roku. RSOP w Szczecinku prowadziła wtedy dwa własne gospodarstwa, jedno w Sierpowie, drugie w Złotowie. Gdy w sklepach brakowało ziemniaków, ratowała się dostawami z tych pól. Prezesem był Mieczysław Wojtaszek, ten sam, który sześć lat wcześniej planował sierpowski sad. Teraz marzyło mu się trzecie gospodarstwo, pod Szczecinkiem. [243](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71977)
-
 W lutym 1969 roku gospodarstwo prowadziło już szkółki drzewek owocowych i szukało do nich ogrodnika z trzyletnim stażem. Dawało mieszkanie. [219](https://bibliotekacyfrowa.eu/Content/69660/PDF/74689-0001.pdf#page=6)
+
+W marcu 1969 roku na wojewódzkiej liście biegłych od upraw ogrodniczych znalazła się osoba z tytułem magistra inżyniera mieszkająca „w Sierpowie (RSOP)”. To skrót nazwy spółdzielni ze Szczecinka, która prowadziła sad. [86](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038527_106116520/page/n6/mode/1up) [243](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71977)
 
 W czerwcu 1971 roku gospodarstwo szukało dwóch rodzin do pracy w polu. Dawało mieszkanie z centralnym ogrzewaniem. [224](https://bibliotekacyfrowa.eu/Content/70993/PDF/77232-0001.pdf#page=6)
 
+Więcej wiadomo z artykułu z 25 sierpnia 1972 roku. RSOP w Szczecinku prowadziła wtedy dwa własne gospodarstwa, jedno w Sierpowie, drugie w Złotowie. Gdy w sklepach brakowało ziemniaków, ratowała się dostawami z tych pól. Prezesem był Mieczysław Wojtaszek, ten sam, który sześć lat wcześniej planował sierpowski sad. Teraz marzyło mu się trzecie gospodarstwo, pod Szczecinkiem. [243](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71977)
+
 ### W sadzie brakowało czternastu pracowników
 
-Jesienią 1982 roku, w czasie zbiorów, po sadzie oprowadzali Leonardę Uljanicką inżynierowie Roman Fischer i Andrzej Gogołek. Reportaż ukazał się 7 października. Pokazywali kwatery odmian Wealthy, McIntosh, Spartan i Malinowa. Zatrudniali 36 stałych pracowników, potrzebowali już 50, a docelowo 70. Zakład planował dwa domy dla 36 rodzin i przechowalnię na tysiąc ton. Reportaż pozwala poznać zamiary, dalsze losy inwestycji wymagają sprawdzenia. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
+Jesienią 1982 roku, w czasie zbiorów, po sadzie oprowadzali Leonardę Uljanicką inżynierowie Roman Fischer i Andrzej Gogołek. Reportaż ukazał się 7 października. Pokazywali kwatery odmian Wealthy, McIntosh, Spartan i Malinowa. Zatrudniali 36 stałych pracowników, potrzebowali już 50, a docelowo 70. Zakład planował dwa domy dla 36 rodzin i przechowalnię na tysiąc ton. Czy je zbudowano, nie wiemy. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
-### Odmiana, kwatera i termin sprzedaży
+### Zbiory w 1982 roku
 
 Podczas tego spaceru uwagę reporterki kierowano także na przyszłoroczny zbiór. Na gałęziach dojrzewały owoce, a obok były już pąki, z których miały rozwinąć się kwiaty lub liście. Rąk do pracy było tak mało, że zaniechano karczowania uschniętych drzew, cięć w starym sadzie i formowania młodych koron. Zbierano do skrzyniopalet mieszczących po tysiąc kilogramów, ciągniętych między rzędami na metalowych płozach. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
-Mieszkania i chłodne miejsce na owoce trafiły dlatego do jednego planu. Bez mieszkań trudno było powiększyć stałą załogę. Bez przechowalni o terminie sprzedaży decydowało to, jak długo uda się utrzymać jakość jabłek po zbiorze. Na papierze zakład miał w przyszłości pomieścić tysiąc ton. W sezonie pomagali robotnicy sezonowi, a część owoców sprzedawano bezpośrednio zakładom pracy. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
+W sezonie pomagali robotnicy sezonowi, a część owoców sprzedawano bezpośrednio zakładom pracy. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
 ### Granica przez sad
 
 Trzy tygodnie po tym reportażu gazeta napisała o sadzie znacznie ostrzej. W połowie października pod drzewami leżały tony dobrych jabłek, a między rzędami rósł perz do pół metra. Autor winił nowy podział na województwa z 1975 roku. Sad sadziła spółdzielnia ze Szczecinka i tam zbudowała dla niego magazyny. Potem między Sierpowem a Szczecinkiem przeszła granica województw. Sad dostał gospodarza w Słupsku, a przechowalnie zostały po drugiej stronie. [227](https://bibliotekacyfrowa.eu/Content/3683/Image001.pdf#page=9)
 
-Sad zdążył jeszcze trafić na mapę. Arkusz ze stanem na 1986 rok pokazuje go rząd przy rzędzie, po obu stronach drogi, na ponad kilometr w każdą stronę. Pośrodku podpisano „PGR (sad.)”. [246](https://www.geoportal.gov.pl/pl/dane/mapy/) [Na dzisiejszym zdjęciu są tam pola](https://adamzorib.github.io/czarne/rok-1986.html#sierpowo-sad).
-
 Sadu bronili uczniowie klasy maturalnej technikum ogrodniczego ze Słupska. Pracowali w Sierpowie przy zbiorach. Pisali, że rzadko widzieli sad tak dobrze utrzymany, a ludzi do pracy jest zdecydowanie za mało. Ratunkiem byłaby przechowalnia. Autor pozostał przy swoim zdaniu. [228](https://bibliotekacyfrowa.eu/Content/3737/Image001.pdf#page=6)
 
-### Ile kosztowało dwadzieścia kilo jabłek
+Sad zdążył jeszcze trafić na mapę. Arkusz ze stanem na 1986 rok pokazuje go rząd przy rzędzie, po obu stronach drogi, na ponad kilometr w każdą stronę. Pośrodku podpisano „PGR (sad.)”. [246](https://www.geoportal.gov.pl/pl/dane/mapy/) [Na dzisiejszym zdjęciu są tam pola](https://adamzorib.github.io/czarne/rok-1986.html#sierpowo-sad).
+
+### Ceny i kupcy jabłek, 1981–1983
 
 Jesienią 1981 roku dla pracowników Zakładów Drobiarskich w Słupsku sprowadzono dwie tony jabłek z Sierpowa. Kilogram kosztował trzynaście złotych. Gazeta uznała, że to bardzo tanio. Dziwiła się dużej różnicy cen między jabłkami z Sierpowa i z Piaszczyny. „Kto te ceny ustala i na jakiej zasadzie?”, pytała. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3616) Odpowiedzi nie znaleźliśmy.
 
@@ -873,17 +857,23 @@ Stocznia w Ustce wolała tej jesieni jabłka z Sierpowa niż spod Warszawy, gdzi
 
 Załogi zakładów przyjeżdżały też same zbierać owoce. Wyjazdy ze Słupska, do Sierpowa i do innych sadów, urządzano w wolne soboty i niedziele, a czasem w dzień roboczy, zaraz po zmianie w fabryce. Partyjna gazeta zachwalała je jako przyjemne i pożyteczne. [268](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3819) Do początku października 1983 roku kupiono w Sierpowie ponad 400 ton. [230](https://bibliotekacyfrowa.eu/Content/3832/Image001.pdf#page=7)
 
-Gdyby ktoś zamówił po dwadzieścia kilogramów w każdej z tych cen, za jedną partię zapłaciłby czterysta, za drugą dwieście ówczesnych złotych. Waga dwudziestu kilogramów służy tu tylko do porównania. Oddzielnie gazeta opisywała bezpłatny dowóz przy dużych zakupach na kiermaszach w miastach. Tego udogodnienia nie przypisujemy sprzedaży na miejscu w sadzie. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
+Gazeta opisała też bezpłatny dowóz przy dużych zakupach na kiermaszach w miastach. Czy dotyczył też sprzedaży w sadzie, nie wiemy. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
 
 ### Sklep, świetlica i turniej wsi
 
-W sierpniu 1975 roku, w środku żniw, gazeta wytknęła, że jedyny sklep w Sierpowie zamyka się o piętnastej „dla wygody sprzedawczyń”. W grudniu 1985 roku pisano o przejęciu opieki nad klubami w gminie przez koła gospodyń wiejskich. Latem 1988 roku drużyna z Sierpowa wystąpiła na boisku Skry w [Bińczu](https://adamzorib.github.io/bincze/) w turnieju dziewięciu wsi. W ferie 1999 roku świetlica zapraszała dzieci od trzynastej do piętnastej. [49](https://bibliotekacyfrowa.eu/Content/7143/Image001.pdf#page=8) [50](https://bibliotekacyfrowa.eu/Content/79187/PDF/80729-0001.pdf#page=5) [51](https://bibliotekacyfrowa.eu/Content/7844/8091-0001.pdf#page=14) [52](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
+W sierpniu 1975 roku, w środku żniw, gazeta wytknęła, że jedyny sklep w Sierpowie zamyka się o piętnastej „dla wygody sprzedawczyń”. [50](https://bibliotekacyfrowa.eu/Content/79187/PDF/80729-0001.pdf#page=5)
 
-Jesienią 1981 roku gazeta pokazała na zdjęciu drwala z Sierpowa, który szykował opał na zimę. Robotnicy leśni nie dostawali przydziałów węgla. Przerobił więc piece na drewno i drewnem gotował też ziemniaki dla świń. [226](https://bibliotekacyfrowa.eu/Content/3617/Image001.pdf#page=4)
+Jesienią 1981 roku gazeta pokazała na zdjęciu drwala z Sierpowa, który szykował opał na zimę. Robotnicy leśni nie dostawali przydziałów węgla. Przerobił więc piece na drewno i drewnem gotował też ziemniaki dla świń. [226](https://bibliotekacyfrowa.eu/Content/3617/Image001.pdf#page=4) W grudniu 1985 roku pisano o przejęciu opieki nad klubami w gminie przez koła gospodyń wiejskich. [49](https://bibliotekacyfrowa.eu/Content/7143/Image001.pdf#page=8)
 
 Zimą 1986 roku w Sierpowie można było wypożyczać książki. Biblioteka z Czarnego co miesiąc przywoziła do wiejskich punktów nowy zestaw, po 200 książek. Punkty prowadzono społecznie, a biblioteka szczególnie chwaliła Halinę Górak z Sierpowa. [232](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
 
-We wrześniu 1986 roku gminne dożynki były w [Bińczu](https://adamzorib.github.io/bincze/). Bochen chleba wręczyli wspólnie rolniczka z Sierpowa i brygadzista z Bińcza. [280](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
+We wrześniu 1986 roku gminne dożynki były w [Bińczu](https://adamzorib.github.io/bincze/). Bochen chleba wręczyli wspólnie rolniczka z Sierpowa i brygadzista z Bińcza. [280](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) Latem 1988 roku drużyna z Sierpowa wystąpiła na boisku Skry w Bińczu w turnieju dziewięciu wsi. [52](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8) W ferie 1999 roku świetlica zapraszała dzieci od trzynastej do piętnastej. [51](https://bibliotekacyfrowa.eu/Content/7844/8091-0001.pdf#page=14)
+
+Latem 2001 roku dzieci ze wsi miały miejsce spotkań w świetlicy. W sierpniu zapraszano je w środy, czwartki i piątki między czternastą a szesnastą. Identyczny rozkład podano dla sąsiedniego [Sokola](https://adamzorib.github.io/sokole/). [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
+
+We wrześniu 2009 roku na gminnych dożynkach w [Wyczechach](https://adamzorib.github.io/wyczechy/) Sierpowo wygrało konkurs na potrawy i rękodzieło. [217](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
+
+W 2010 roku Koło Gospodyń Wiejskich w Sierpowie dostało na swój projekt 1800 złotych z ogólnopolskiego programu dla małych miejscowości. [223](https://bibliotekacyfrowa.eu/Content/82634/89805.pdf#page=2)
 
 ### Droga, która miała w nazwie sad
 
@@ -903,8 +893,6 @@ W styczniu 1988 roku zakład wydzierżawiła od Spółdzielni Ogrodniczo-Pszcze
 
 W reportażu z 1992 roku pałac wraca jako dom. Oprócz dyrektora mieszkało w nim siedem rodzin. Części z nich nakazano przeprowadzkę ze względu na stan budynku i potrzebę remontu. Mieszkańcy pisali odwołania. Niektórym to pomogło, jeden lokator musiał się wyprowadzić. Był nim Benedykt Otton, który później ratował akta zakładu. DORA doprowadziła wodę do niektórych pomieszczeń i wymieniła część instalacji elektrycznej i stolarki. [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
 
-Ten szczegół zmienia też sposób czytania planu z 1982 roku. Dekadę wcześniej mieszkania miały zachęcić ludzi do podjęcia pracy w Sierpowie. W późniejszej relacji rodziny już tu mieszkające martwiły się o dalszy los swoich lokali. Nie wiadomo, czy którakolwiek z nich miała wcześniej dostać mieszkanie w jednym z dwóch zapowiadanych domów. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4) [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
-
 ### Drzewa z pałacowego parku
 
 Sprzeciw budziła też wycinka w pałacowym parku. Sołtys Irena Zdyb interweniowała w urzędzie w Czarnem. Odpowiedziano jej, że to cięcia sanitarne, na które wydano zezwolenia. Mieszkańcy mówili co innego. Według nich wycięto okazy zdrowe, a drzewa naznaczone przez leśnika stały nadal. Bez zgody spółdzielni zniknęło też 540 topoli. Sprawa trafiła do prokuratora, który nie dopatrzył się przestępstwa. Tak przedstawia to reportaż z 1992 roku, jedyne znane nam źródło. [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
@@ -915,11 +903,11 @@ W 2000 roku pałac miał już nowego właściciela. Zniszczony budynek długo ni
 
 Pałacu nie zamierzał ratować. Projektant uznał, że przez zagrzybienie i pęknięcia ścian budynek trzeba zburzyć. W jego miejscu miało stanąć biuro z pomieszczeniami dla załogi. Pałacu nie chroniły przepisy o zabytkach, choć trzyhektarowy park tak. [214](https://bibliotekacyfrowa.eu/Content/59940/66543.pdf#page=12) Dziś dworu już nie ma. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
-### Jeszcze raz praca w sadzie?
+### Plany po sadzie: rekultywacja, róże i wiatraki
 
 W maju 2001 roku nazwa Sierpowo wróciła na łamy prasy przy okazji projektu Powiatowego Urzędu Pracy w Człuchowie. Wśród proponowanych zajęć dla osób bez zatrudnienia znalazła się rekultywacja sadu. W tym samym programie wymieniono remont w Człuchowie i prace w Wandzinie. Podane w artykule liczby, 400 osób do przeszkolenia i 40 pożyczek na własną działalność, dotyczą całego powiatu. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5)
 
-W chwili publikacji trwały starania o pieniądze. Projekt pokazuje, że dziewięć lat po wizycie komisji myślano o przywróceniu wartości użytkowej terenu. Pozostają do odnalezienia umowy lub sprawozdanie z wykonanych robót. Dopiero one pozwoliłyby ustalić, czy do sadu wrócili ludzie i które kwatery objęto pracami. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5) [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
+W chwili publikacji trwały starania o pieniądze. Czy prace wykonano, nie wiemy. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5)
 
 Jesienią 2002 roku powiat miał inny pomysł. Na kilkuset hektarach w okolicy Sierpowa chciano posadzić róże i przerabiać je na opał. Pierwsze sadzonki zapowiedziano na wiosnę 2003 roku. Starosta Aleksander Gappa mówił, że przy sadzeniu znajdzie pracę kilkudziesięciu bezrobotnych, a w przyszłym zakładzie nawet kilkaset osób. Róże miały być nawożone osadem z człuchowskiej oczyszczalni. [215](https://bibliotekacyfrowa.eu/Content/67432/PDF/74152.pdf#page=1) Czy coś posadzono, nie wiemy.
 
@@ -929,11 +917,9 @@ W grudniu 2008 roku mówiono o prądzie z wiatru. Koło Sierpowa, [Kijna](htt
 
 W czerwcu 1985 roku szkolna kasa oszczędności z Sierpowa była druga w województwie wśród 39 małych szkół. Wygrał [Domisław](https://adamzorib.github.io/domislaw/). [231](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8)
 
-W zapowiedzi roku szkolnego 1986/87 Sierpowo, Bińcze i Domisław znalazły się w prasowym wykazie szkół czteroklasowych. Starsze dzieci z Sierpowa uczyły się również w Krzemieniewie. Rok później mieszkańcom trzech wsi przedstawiono nowy termin ukończenia rozbudowy szkoły w Krzemieniewie. Na zebraniach zadeklarowano wspólną pomoc przy pracach. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+W zapowiedzi roku szkolnego 1986/87 Sierpowo, Bińcze i Domisław znalazły się w prasowym wykazie szkół czteroklasowych. Starsze dzieci z Sierpowa uczyły się również w Krzemieniewie. W czerwcu 1987 roku mieszkańcom Sierpowa, Domisławia i Krzemieniewa przedstawiono nowy termin ukończenia rozbudowy szkoły w Krzemieniewie. Na zebraniach zadeklarowali wspólną pomoc przy pracach. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
-W czerwcu 1996 roku w zestawieniu dla gminy znalazły się już tylko dwie czteroklasowe filie, w Domisławiu i Bińczu. Sierpowa tam nie wymieniono. Te dwie gazety pozwalają zawęzić poszukiwania ostatniego miejscowego rocznika. Do podania roku zamknięcia szkoły potrzebny byłby jeszcze dokument gminy lub dziennik ostatniej klasy. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [74](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
-
-Latem 2001 roku dzieci ze wsi miały miejsce spotkań w świetlicy. W sierpniu zapraszano je w środy, czwartki i piątki między czternastą a szesnastą. Identyczny rozkład podano dla sąsiedniego [Sokola](https://adamzorib.github.io/sokole/). [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
+W czerwcu 1996 roku w zestawieniu dla gminy znalazły się już tylko dwie czteroklasowe filie, w Domisławiu i Bińczu. Sierpowa tam nie wymieniono. Dokładnego roku zamknięcia szkoły nie znamy. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [74](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
 
 W sierpniu 2002 roku gazeta podsumowała cztery lata pracy rady w Czarnem. Wśród zmian w sieci szkół wymieniła likwidację szkoły w Sierpowie. Nie podała roku, a w spisie z 1996 roku tej szkoły już nie było. Może chodziło o budynek albo o formalne zamknięcie. [216](https://bibliotekacyfrowa.eu/Content/67415/PDF/74143.pdf#page=6)
 
@@ -945,33 +931,21 @@ Jesienią złożono wniosek o pieniądze tylko na odcinek z Czarnego do [Kijna](
 
 Na początku lutego 2010 roku droga z Krzemieniewa do Sierpowa była nieprzejezdna. Kierowca szkolnego autobusu nie chciał jechać przez zaspy i kilkanaścioro dzieci nie dotarło na lekcje w Krzemieniewie. Burmistrz uznał, że kierowca miał rację. [221](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1)
 
-W kwietniu 2010 roku kanalizację budowano w innych wsiach gminy. Bez niej miały na razie zostać Sierpowo, Kijno i Sokole. Burmistrz Jan Zieniuk mówił, że bez pieniędzy z zewnątrz gminy na nią nie stać. Gdyby się znalazły, budowa mogłaby ruszyć w 2012 albo 2013 roku. [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) Trwało to znacznie dłużej.
+W kwietniu 2010 roku kanalizację budowano w innych wsiach gminy. Bez niej miały na razie zostać Sierpowo, Kijno i Sokole. Burmistrz Jan Zieniuk mówił, że bez pieniędzy z zewnątrz gminy na nią nie stać. Gdyby się znalazły, budowa mogłaby ruszyć w 2012 albo 2013 roku. [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622)
 
 Do 28 lutego 2022 roku wyznaczono odbiór kanalizacji dla Kijna, Sokola i Sierpowa. Trzy wsie dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Rok później przebudowano 860 metrów drogi z Sierpowa do Domyśla. Kosztowała 1 784 404,94 zł, z czego 1,2 miliona wyłożyło Nadleśnictwo Czarne Człuchowskie. [88](https://bip.czarne.pl/pobierz/9964) [89](https://bip.czarne.pl/pobierz/11687)
 
-We wrześniu 2009 roku na gminnych dożynkach w [Wyczechach](https://adamzorib.github.io/wyczechy/) Sierpowo wygrało konkurs na potrawy i rękodzieło. [217](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
-
-W 2010 roku Koło Gospodyń Wiejskich w Sierpowie dostało na swój projekt 1800 złotych z ogólnopolskiego programu dla małych miejscowości. [223](https://bibliotekacyfrowa.eu/Content/82634/89805.pdf#page=2)
-
-W grudniu 2010 roku, zaraz po wyborach, burmistrz zapowiadał, że w nowej kadencji będzie chciał doprowadzić do remontu świetlicy. [233](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7)
-
-W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia części dachu. Później centrum kultury zbudowało i wyposażyło nową. Kosztowała 831 916,22 zł, z czego 484 475 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia ją wśród zrealizowanych projektów. [155](https://bip.czarne.pl/dokumenty/2096) [156](https://bip.czarne.pl/dokumenty/2813)
+W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia części dachu. [155](https://bip.czarne.pl/dokumenty/2096) W grudniu 2010 roku, zaraz po wyborach, burmistrz zapowiadał, że w nowej kadencji będzie chciał doprowadzić do jej remontu. [233](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7) Później centrum kultury zbudowało i wyposażyło nową. Kosztowała 831 916,22 zł, z czego 484 475 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia ją wśród zrealizowanych projektów. [156](https://bip.czarne.pl/dokumenty/2813)
 
 W grudniu 2021 roku gmina wystawiła na sprzedaż budynek świetlicy, najpewniej tej starszej, na działkach 14 i 15. Miał 158,55 metra kwadratowego powierzchni użytkowej. W styczniu 2025 roku ogłoszono już dziewiąty przetarg. Jego wyniku nie znamy. Nie wiadomo też, czy to ta sama świetlica, do której zapraszano dzieci w 1999 i 2001 roku. [90](https://bip.czarne.pl/dokumenty/6284) [91](https://bip.czarne.pl/dokumenty/8026)
 
 ### Dokąd jadą dzieci?
 
-W czerwcu 1987 roku mieszkańcy Sierpowa, Domisławia i Krzemieniewa zadeklarowali pomoc w rozbudowie szkoły w Krzemieniewie. Według stanu na 30 września 2024 roku dowożono do niej z Sierpowa siedmioro dzieci, a rok później sześcioro. Czworo innych jeździło wtedy z Sierpowa do szkoły w Czarnem. W ciągu 2025 roku liczba osób zameldowanych we wsi zmieniła się ze 166 do 156. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8) [63](https://bip.czarne.pl/pobierz/13669#page=14)
-
-Spis powszechny z marca 2011 roku wykazał w Sierpowie 202 osoby: 104 mężczyzn i 98 kobiet. Spis liczy mieszkańców, a nie meldunki. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) W 1988 roku spisano 199 osób, w 2002 roku 167, a w 2021 roku 187. [172](https://bdl.stat.gov.pl/bdl/start)
-
-![Zameldowani według miejscowości](assets/gmina14.jpg)
-
-Raport o stanie gminy za 2025 rok. Wiersz Sierpowa warto porównać z sąsiednimi wsiami. [63](https://bip.czarne.pl/pobierz/13669#page=14)
+Według stanu na 30 września 2024 roku do szkoły w Krzemieniewie dowożono z Sierpowa siedmioro dzieci, a rok później sześcioro. Czworo innych jeździło wtedy z Sierpowa do szkoły w Czarnem. [63](https://bip.czarne.pl/pobierz/13669#page=14)
 
 ![Dwie drogi do jednej szkoły](assets/gmina149.jpg)
 
-Łącznie z obu miejscowości dowożono najpierw 14, później dziewięcioro uczniów. [63](https://bip.czarne.pl/pobierz/13669#page=14)
+Łącznie z Sierpowa i Domisławia dowożono najpierw 14, później dziewięcioro uczniów. [63](https://bip.czarne.pl/pobierz/13669#page=14)
 
 27 kwietnia 2026 roku Rada Miejska w Czarnem uchwaliła likwidację szkoły w Krzemieniewie z dniem 31 sierpnia. W dokumencie zapisano możliwość dalszej nauki w Czarnem lub Wyczechach oraz bezpłatny dowóz i opiekę w drodze. Uchwała nie mówi, którą szkołę wybrały poszczególne rodziny. [64](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
 
@@ -979,9 +953,17 @@ Raport o stanie gminy za 2025 rok. Wiersz Sierpowa warto porównać z sąsiedn
 
 Uchwała nr 0007.20.2026. Termin likwidacji i organizacja dalszej nauki. [64](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
 
+### Mieszkańcy w spisach, 1988–2025
+
+W 1988 roku spisano w Sierpowie 199 osób, w 2002 roku 167, a w 2021 roku 187. [172](https://bdl.stat.gov.pl/bdl/start) Spis powszechny z marca 2011 roku wykazał 202 osoby: 104 mężczyzn i 98 kobiet. Spis liczy mieszkańców, a nie meldunki. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx) W ciągu 2025 roku liczba osób zameldowanych we wsi zmieniła się ze 166 do 156. [63](https://bip.czarne.pl/pobierz/13669#page=14)
+
+![Zameldowani według miejscowości](assets/gmina14.jpg)
+
+Raport o stanie gminy za 2025 rok. Wiersz Sierpowa warto porównać z sąsiednimi wsiami. [63](https://bip.czarne.pl/pobierz/13669#page=14)
+
 ### Widok, który ma pozostać
 
-1 sierpnia 2025 roku rada uchwaliła miejscowy plan dla obszaru farmy wiatrowej w gminie Czarne. Dla Sierpowa określono w nim dwa kierunki, z których ma pozostać niezakłócony widok na kościół. Jeden prowadzi z drogi powiatowej, drugi z gminnej. Na zdjęciu z 2016 roku widać niebieską tabliczkę z adresem. [55](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=9) [30](https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(13).JPG)
+1 sierpnia 2025 roku rada uchwaliła miejscowy plan dla obszaru farmy wiatrowej w gminie Czarne. Dla Sierpowa określono w nim dwa kierunki, z których ma pozostać niezakłócony widok na kościół. Jeden prowadzi z drogi powiatowej, drugi z gminnej. [55](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=9)
 
 ![Dwa widoki na wieżę](assets/in09.jpg)
 
@@ -1129,19 +1111,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 VI 1888** — Zapowiedziana wizytacja kościoła i szkoły. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
-**VI 1889** — Von Benda sprzedaje dobra Bösemu. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
-
-**VI 1889** — Kupcem majątku jest Böse z Landsberga, dzisiejszego Gorzowa. [239](https://bibliotekacyfrowa.eu/Content/85067/91984.pdf#page=3)
+**VI 1889** — Von Benda sprzedaje dobra Bösemu z Landsberga, dzisiejszego Gorzowa. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [239](https://bibliotekacyfrowa.eu/Content/85067/91984.pdf#page=3)
 
 **1890** — Książka o robotnikach sezonowych: z Sierpowa trzy osoby wyjeżdżają „na saksy”. [201](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
 **VI 1891** — Na licytacji idzie gospodarstwo w Breitenfelder Remmen, 440 mórg. [276](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up)
 
-**VIII 1891** — Dwór szuka gospodyni za 180 marek. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_178_245747/page/n6/mode/1up)
-
 **1892–1893** — Budowa szkoły za 12 321 marek. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378)
-
-**1893** — Nowy budynek szkolny. [3](https://czarne.pl/solectwo-sierpowo.html)
 
 **7 V 1894** — Agencja pocztowa w Domisławiu obsługuje też Sierpowo. [277](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
@@ -1155,8 +1131,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 V 1902** — Powstaje spółdzielnia elektryczna Wangerow-Breitenfelde. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up)
 
-**X 1902** — Gazeta pisze o budowie elektrowni na 300 koni mechanicznych. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_237_164178/page/n2)
-
 **V 1903** — Przed wyborami zebranie w Sierpowie ma antysemita Wilhelm Bruhn. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKKL52YC2OPYHYCDUHU4W25ULAZLQY37?issuepage=3)
 
 **VII 1903** — Böse wystawia majątek na sprzedaż. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUPGW2WRN4OS63DY2WI6GCAHTWSJY2CR?issuepage=6)
@@ -1167,19 +1141,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1906** — Na sprzedaż jest majątek resztowy do 2000 mórg. [260](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AATILBYYDSMB6545DSVXTYDQBG24Y4DK?issuepage=19)
 
+**VI 1907** — Pauly ze Schildbergu kupuje majątek za 550 tysięcy marek. [92](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77599350/page/n1/mode/1up)
+
 **IX 1910** — Na tyfus umiera nauczyciel Merker. [262](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TDOFEMLU5DPONNBA7TTZM5J4VSHBJZYV?issuepage=5) [263](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DKGKTAITKDEJVG6LN6UG2S6H45SIWDGT?issuepage=5)
 
 **1 XII 1910** — Spis wymienia dwie jednostki o łącznej ludności 395 osób. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **17 X 1915** — Postrzelenie rosyjskiego jeńca w parku majątku. Ranny umiera następnego dnia. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
-**11 XII 1915** — Ukazuje się korespondencja z procesu w Chojnicach. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
+**11 XII 1915** — Gazeta podaje wyrok: rok więzienia dla strażnika, który postrzelił jeńca. [67](https://kpbc.umk.pl/Content/285897/Publikacja-121317.pdf#page=7)
 
 **27 IV 1918** — Ginie Arthur Völz z Breitenfelde. [122](https://archive.org/details/rir265_rir267/page/n1081/mode/1up)
 
 **15 V 1918** — Podporucznik Gustav Wollermann na liście zaginionych. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
-**16 VI 1925** — Spis ludności, którego wyniki przedstawiono później według granic z 1930 r. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
+**16 VI 1925** — Spis: 369 mieszkańców w granicach z 1930 roku. [37](https://www.wbc.poznan.pl/dlibra/publication/edition/126785)
 
 **1927** — 72 dzieci w trzech klasach. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n77/mode/1up)
 
@@ -1189,27 +1165,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1942** — Cztery telefony w dwóch centralach. [83](https://archive.org/details/rtb-1-aach-berlichingen/RTB_2_Berlin-Dotterwies/page/n1332/mode/1up) [107](https://archive.org/details/rtb-1-aach-berlichingen/RTB_3_Drachhausen-Kaprun/page/n1069/mode/1up)
 
-**1945** — Ostatni rok niemieckiej administracji. [41](https://www.territorial.de/pommern/schlocha/gem1945.htm) [3](https://czarne.pl/solectwo-sierpowo.html)
-
 **27 I 1945** — Niemieckie rodziny i francuscy jeńcy opuszczają wieś i majątek. [251](https://de.wikipedia.org/wiki/Sierpowo_(Czarne))
 
-**1947** — Urzędowa nazwa Sierpowo i poświęcenie kościoła. [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2) [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
+**22 VIII 1947** — Monitor Polski ogłasza urzędową nazwę Sierpowo. [45](https://monitorpolski.gov.pl/M1947111000001.pdf#page=2)
 
 **14 IX 1947** — W Sierpowie mieszka 41 rodzin polskich i 3 ukraińskie. [168](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf#page=11)
+
+**21 IX 1947** — Poświęcenie kościoła jako katolickiego. [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 **5 VIII 1948** — Ósma gromada w wykazie gminy Cierznie. [46](https://jbc.bj.uj.edu.pl/Content/673456/0014_NDIGCZAS038538_106406120.pdf#page=17)
 
 **1948–1949** — Cegły ze spalonej wsi Lędyczek III jadą na budowę osiedla wojskowego w Czarnem. [213](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
 
-**VIII 1952** — Lokal wyborczy dla Sierpowa w Cierzniach. [134](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106109582/page/n13/mode/1up)
-
 **22 VIII 1953** — Rozporządzenie dotyczące części gruntów obrębu 17. [68](https://dziennikustaw.gov.pl/D1953041019401.pdf#page=2)
 
-**14 VII 1954** — Trzy obwody łowieckie zbiegają się w Sierpowie. [169](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106109757/page/n11/mode/1up)
-
-**1954** — Siedziba gromadzkiej rady narodowej. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
-
-**5 X 1954** — Uchwała o włączeniu miejscowości z Lędyczka do gromady Sierpowo. [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
+**5 X 1954** — Sierpowo zostaje siedzibą gromadzkiej rady narodowej. Do gromady trafiają też osady z okolic Lędyczka. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) [75](https://jbc.bj.uj.edu.pl/Content/674244/0018_NDIGCZAS038477_106109773.pdf#page=11)
 
 **IV 1957** — Ogłoszenie o rozwiązaniu spółdzielni „Nowy Rolnik”. [135](https://archive.org/details/jbc.bj.uj.edu.pl.0004_NDIGCZAS038477_106109916/page/n2/mode/1up)
 
@@ -1221,15 +1191,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **11 XI 1964** — Gromada sama decyduje o ulgach w obowiązkowych dostawach. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up)
 
-**1965** — Piętnaście miejsc w gromadzkiej radzie. [84](https://archive.org/details/jbc.bj.uj.edu.pl.0005_NDIGCZAS038477_106116287/page/n1/mode/1up)
-
 **1966** — Pomysł utworzenia dużego sadu. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
 **X 1966** — Wzorcowy regulamin zespołu rolnego dla gromady. [47](https://bibliotekacyfrowa.eu/Content/66321/mPDF/72460-0001.pdf#page=3)
 
 **19 IV 1967** — Sierpowa nie ma wśród wsi wybranych do rozbudowy usług. [143](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106116400/page/n3/mode/1up)
-
-**V 1968** — Gromada Sierpowo pod urzędem stanu cywilnego w Czarnem. [144](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038477_106116500/page/n1/mode/1up)
 
 **25 IX 1969** — Gazeta podaje wynik kombajnu z bazy w Sierpowie: 167 hektarów w jedne żniwa. [211](https://bibliotekacyfrowa.eu/Content/70036/PDF/74895-0001.pdf#page=5)
 
@@ -1259,43 +1225,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1983** — Zakłady pracy kupują w sadzie ponad 400 ton owoców. [230](https://bibliotekacyfrowa.eu/Content/3832/Image001.pdf#page=7)
 
-**XII 1985** — Prasa opisuje rolę kół gospodyń w opiece nad klubami. [49](https://bibliotekacyfrowa.eu/Content/7143/Image001.pdf#page=8)
-
 **1986** — Sierpowo w wykazie szkół czteroklasowych. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
 
 **II 1986** — We wsi działa punkt biblioteczny. Prowadzi go społecznie Halina Górak. [232](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
 
 **IX 1986** — Rolniczka z Sierpowa wręcza chleb na dożynkach w Bińczu. [280](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
-**1987** — Trzy wsie wspierają rozbudowę szkoły. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
+**VI 1987** — Trzy wsie wspierają rozbudowę szkoły. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
 **I 1988** — DORA obejmuje zakład w dzierżawę. [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
-
-**11 VII 1988** — Droga do zakładu w urzędowym wykazie. [69](https://bibliotekacyfrowa.eu/Content/434/465.pdf#page=11)
-
-**1 VIII 1988** — Sprawozdanie z turnieju dziewięciu wsi w Bińczu. [52](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
 **IV 1989** — Pierwsi urzędnicy powojennego Słupska wspominają, kto zaprojektował sad w Sierpowie. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979)
 
 **4 VIII 1989** — Erygowanie parafii w Krzemieniewie. [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
-**17 VIII 1990** — W prezentacji gminy pojawia się DORA z Sierpowa. [53](https://bibliotekacyfrowa.eu/Content/4357/Image00007.pdf#page=5)
-
 **1992** — Gazeta opisuje los dokumentacji zakładu. [54](https://bibliotekacyfrowa.eu/Content/4989/Image0001.pdf#page=5)
 
 **10 VI 1996** — Sierpowa nie ma w prasowym zestawieniu dwóch filii w gminie. [74](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
-
-**29 I 1999** — Zapowiedź zajęć w świetlicy podczas ferii. [51](https://bibliotekacyfrowa.eu/Content/7844/8091-0001.pdf#page=14)
 
 **24 XI 2000** — Pałac ma nowego właściciela i jest przeznaczony do rozbiórki. Stolarnia zatrudnia 43 osoby. [214](https://bibliotekacyfrowa.eu/Content/59940/66543.pdf#page=12)
 
 **18 V 2001** — Powiatowy projekt przewiduje rekultywację sadu. [77](https://bibliotekacyfrowa.eu/Content/35774/34642-0001.pdf#page=5)
 
-**10 VIII 2001** — Program wakacyjny dla dzieci w świetlicy. [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
-
 **31 X 2002** — Powiat zapowiada uprawę róż na opał na kilkuset hektarach koło Sierpowa. [215](https://bibliotekacyfrowa.eu/Content/67432/PDF/74152.pdf#page=1)
-
-**2003** — Urodzinowa prośba rodziny Gerdy. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
 
 **XII 2008** — Plan budowy wiatraków koło Sierpowa i czterech innych wsi. [270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591)
 
@@ -1311,9 +1263,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2023** — Przebudowa drogi do Domyśla. [89](https://bip.czarne.pl/pobierz/11687)
 
-**2025** — Zapisy o ochronie widoku na kościół. [55](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=9)
+**1 VIII 2025** — Zapisy o ochronie widoku na kościół. [55](https://rada.czarne.pl/pliki/czarne/zalaczniki/392/0007-57-2025.pdf#page=9)
 
-**2026** — Uchwała o likwidacji szkoły w Krzemieniewie. [64](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
+**27 IV 2026** — Uchwała o likwidacji szkoły w Krzemieniewie. [64](https://czarne-rada2.alfatv2.pl/pliki/czarne/zalaczniki/575/0007-20-2026.pdf)
 
 ## Liczby, nazwy, osoby
 
@@ -1387,6 +1339,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Von Benda** — Właściciel dóbr do 1889 r.
 
 **Hermann Hinz** — Nauczyciel
+
+**Maria Albrecht** — Pisarka, urodzona w Eggebrechtsmühle w 1850 r.
+
+**Merker** — Nauczyciel, zmarł na tyfus w 1910 r.
+
+**Jean Massé** — Francuski jeniec w majątku od 1940 r.
 
 **Gerda Flehmer** — Rodzinna księga gości
 
