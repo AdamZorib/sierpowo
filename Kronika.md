@@ -336,6 +336,8 @@ Rozporządzeniem królewskim z 26 lutego 1880 roku młyn i Breitenfelder Remme
 
 16 sierpnia 1887 roku rośliny w Gwdzie poniżej tego młyna oglądał Robert Caspary, profesor botaniki z Królewca. Zanotował w rzece włosienicznika rzecznego, wodną roślinę o białych kwiatach. [180](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
+W Sierpowie urodził się Heinrich Adolph Gustav Steffen, dzierżawca młyna. Ostatnio mieszkał w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/#steffen71). W 1871 roku wyjechał do Ameryki, a potem ślad po nim zaginął w Teksasie. W 1899 roku na prośbę syna szukał go przez gazetę sąd w Debrznie. [281](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV7KLWUJX36MJ67SW5GMLD6UBCYD6GQB?issuepage=9) Czy był z rodziny tutejszych młynarzy Steffenów, nie wiemy.
+
 W listopadzie 1898 roku działka „Breitenfelder Mühle” należała do Hermanna Allersa, kupca ze Szczecinka. Według gazety odkrył tam duże złoże ziemi okrzemkowej, po niemiecku Kieselguhr. Gazeta pisała o niej jako o rodzaju piasku potrzebnym w hutach szkła. Na co dzień sprowadzano ją z daleka, głównie ze Szwecji. Czy Allers zaczął wydobycie, nie wiemy. [133](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_272_259337/page/n4/mode/1up)
 
 ### Młyn Jakuba Egberta
@@ -388,7 +390,9 @@ Wydany dwa lata po spisie wykaz szkół wymienia jednego nauczyciela, stu uczni�
 
 Trzy osoby z Sierpowa wyjeżdżały na lato „na saksy”, czyli do pracy przy burakach w Saksonii. Dwie były z gminy, jedna z majątku. Liczby pochodzą z książki Karla Kaergera, wydanej w 1890 roku. Imion nie podaje. [201](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
-3 lipca 1887 roku po południu w Sierpowie wybuchł wielki pożar. Zaczął się w stajni Orthmanna. Był upał i silny wiatr. W krótkim czasie spłonęły zagrody Orthmanna, Gehrkego i Raddatza. Gehrke stracił trzy cenne konie i inne zwierzęta, Orthmann świnie, cielęta i owce. Sam poparzył się przy ratowaniu i leczył go lekarz. Budynki były ubezpieczone nisko, a dobytek wcale. [235](https://bibliotekacyfrowa.eu/Content/84148/90116.pdf#page=3)
+Tutejsi gospodarze mieli prawo paść zwierzęta w lasach królewskich. W kwietniu 1887 roku urząd ogłosił, że to prawo zostanie wykupione. Kto miał w tej sprawie coś do powiedzenia, musiał się zgłosić do 1 lipca. [282](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) Ile gospodarze dostali, ogłoszenie nie podaje.
+
+3 lipca 1887 roku po południu w Sierpowie wybuchł wielki pożar. Zaczął się w stajni Orthmanna. Był upał i silny wiatr. W krótkim czasie spłonęły zagrody Orthmanna, Gehrkego i Raddatza. Gehrke stracił trzy cenne konie i inne zwierzęta, Orthmann świnie, cielęta i owce. Sam poparzył się przy ratowaniu i leczył go lekarz. Budynki były ubezpieczone nisko, a dobytek wcale. [235](https://bibliotekacyfrowa.eu/Content/84148/90116.pdf#page=3)
 
 Orthmann stanął na nogi. W listopadzie 1889 roku wylosowano go na ławnika sądu w Czarnem. W następnym roku miał sądzić cztery razy, razem z Klamrothem z Domisławia. [236](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Jeśli to ten sam gospodarz, niedługo potem i tak stracił ziemię. Na maj 1891 roku wyznaczono licytację gospodarstwa Orthmanna. [197](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_097_155429/page/n2/mode/2up)
 
@@ -1097,6 +1101,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **21 III 1871** — Pięćdziesięciolecie pracy Orthmanna. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
+**1871** — Dzierżawca młyna Steffen, urodzony w Sierpowie, wyjeżdża do Ameryki. [281](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV7KLWUJX36MJ67SW5GMLD6UBCYD6GQB?issuepage=9)
+
 **1872** — Chemicy rolni ogłaszają wynik badania ziemi z Breitenfelde. [145](https://archive.org/details/dielandwirtscha13unkngoog/page/n49/mode/1up)
 
 **1871–1873** — Drenaż Breitenfelde i Crummensee w planach budżetu państwa. [163](https://www.digitale-sammlungen.de/de/view/bsb10928915?page=228) [165](https://www.digitale-sammlungen.de/de/view/bsb11033744?page=692)
@@ -1114,6 +1120,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1885** — Spis wykazuje 244 mieszkańców w gminie i 276 w dobrach. [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
 **1887** — Szkoła Hermanna Hinza. [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
+
+**23 IV 1887** — Urząd zapowiada wykup prawa wypasu w lasach królewskich. [282](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
 
 **3 VII 1887** — Pożar niszczy gospodarstwa Orthmanna, Gehrkego i Raddatza. [235](https://bibliotekacyfrowa.eu/Content/84148/90116.pdf#page=3)
 
@@ -2351,6 +2359,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 280. [„Głos Pomorza”, 5 IX 1986](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) · PL  
    S. 8. Gminne dożynki w Bińczu. — Odczyt tekstu cyfrowego · XII 2026
+
+281. [Deutscher Reichsanzeiger, 23 IX 1899](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FV7KLWUJX36MJ67SW5GMLD6UBCYD6GQB?issuepage=9) · DE  
+   S. 9, wezwanie sądu w Debrznie z 18 IX 1899 do zaginionego Heinricha Adolpha Gustava Steffena. — Odczyt ze skanu · XII 2026
+
+282. [Deutscher Reichsanzeiger, 23 IV 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) · DE  
+   S. 14, ogłoszenie rejencji: wykup prawa wypasu w lasach królewskich, między innymi gospodarzy z Breitenfelde. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
