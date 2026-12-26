@@ -418,7 +418,7 @@ Początkowo szkoła mieściła się w starej chacie. Przed jesienią 1833 roku 
 
 Nowy budynek opisano w gazecie w czerwcu 1894 roku. Był przestronny, miał dwie klasy i działał od roku. Dlatego wybudowanie Landeck I, odległe o niecałe dwa kilometry, postanowiono przenieść z okręgu szkolnego Remmen do sierpowskiego. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_140_246913/page/n4/mode/1up)
 
-Szkołę budowano w latach 1892–1893 pod nadzorem państwowego inspektora Collmanna von Schatteburga z Człuchowa. Fundamenty były z kamieni polnych, ściany z nieotynkowanej cegły, a dach kryty podwójną dachówką. Piwnica miała sklepienie. Po jednej stronie sieni leżały dwie klasy, po drugiej mieszkanie nauczyciela. Przewidziano miejsce dla 120 dzieci i mieszkania dla dwóch nauczycieli, żonatego i kawalera. Klasy ogrzewały piece kaflowe. Budowa miała kosztować 13 200 marek, a wyniosła 12 321. W tej kwocie 2137 marek to praca i przewozy, które wykonano w naturze, najpewniej siłami mieszkańców. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378)
+Szkołę budowano w latach 1892–1893 pod nadzorem państwowego inspektora Collmanna von Schatteburga z Człuchowa. Fundamenty były z kamieni polnych, ściany z nieotynkowanej cegły, a dach kryty podwójną dachówką. Piwnica miała sklepienie. Po jednej stronie sieni leżały dwie klasy, po drugiej mieszkanie nauczyciela. Przewidziano miejsce dla 120 dzieci i mieszkania dla dwóch nauczycieli, żonatego i kawalera. Klasy ogrzewały piece kaflowe. Budowa miała kosztować 13 200 marek, a wyniosła 12 321. W tej kwocie 2137 marek to praca i przewozy, które wykonano w naturze, najpewniej siłami mieszkańców. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378) W wykazie z listopada 1900 roku szkoła ma już dwie posady nauczycieli. [255](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ![Rzut szkoły z 1893 roku](assets/szkola93.webp)
 
@@ -2199,6 +2199,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 254. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    Wyd. J. Paczkowski, Toruń 1938, s. 174 (obraz 192), młyny starostwa człuchowskiego. — Odczyt ze skanu · XII 2026
+
+255. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 11: Breitenfelde, wyznanie ewangelickie, dwie posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
