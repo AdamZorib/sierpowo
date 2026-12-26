@@ -823,6 +823,8 @@ Jakich śladów szukać w aktach? Dla Domisławia i Sokola ważne byłyby wzmi
 
 W 1966 roku Jan Micyk i Mieczysław Wojtaszek zamierzali urządzić tu duży sad. Na początek szczecinecka spółdzielnia nabyła z Państwowego Funduszu Ziemi sto hektarów i kilkanaście zrujnowanych budynków. Przez pierwsze lata obok drzewek były zboża, okopowe, warzywa i bydło, a gospodarstwo urosło do trzystu hektarów. W 1982 roku na prawie 150 hektarach stało ponad 60 tysięcy drzew. Dziewięć na dziesięć to były jabłonie, w dziesięciu odmianach. Resztę stanowiły wiśnie, śliwy i grusze. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
+Jan Micyk to najpewniej inżynier ogrodnik ze Słupska. W 1967 roku wybrano go ponownie na prezesa wojewódzkiego oddziału stowarzyszenia inżynierów i techników ogrodnictwa. [266](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66376) W kwietniu 1989 roku gazeta opisała spotkanie ludzi, którzy w 1945 roku zaczynali pracę w słupskim ratuszu. Był wśród nich Micyk, wtedy kierownik wydziału rolno-leśnego. Dawny kolega z urzędu przypomniał, że to „kolega Micyk zaprojektował sad w Sierpowie”. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979)
+
 O pierwszych latach zakładu wiadomo niewiele. W marcu 1969 roku na wojewódzkiej liście biegłych od upraw ogrodniczych znalazła się osoba z tytułem magistra inżyniera mieszkająca „w Sierpowie (RSOP)”. Skrótu nie rozwinięto. Prawdopodobnie chodzi o spółdzielnię, która prowadziła sad. [86](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038527_106116520/page/n6/mode/1up)
 
 Wątpliwość rozstrzyga artykuł z 25 sierpnia 1972 roku. RSOP w Szczecinku prowadziła wtedy dwa własne gospodarstwa, jedno w Sierpowie, drugie w Złotowie. Gdy w sklepach brakowało ziemniaków, ratowała się dostawami z tych pól. Prezesem był Mieczysław Wojtaszek, ten sam, który sześć lat wcześniej planował sierpowski sad. Teraz marzyło mu się trzecie gospodarstwo, pod Szczecinkiem. [243](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71977)
@@ -851,11 +853,13 @@ Sadu bronili uczniowie klasy maturalnej technikum ogrodniczego ze Słupska. Prac
 
 ### Ile kosztowało dwadzieścia kilo jabłek
 
+Jesienią 1981 roku dla pracowników Zakładów Drobiarskich w Słupsku sprowadzono dwie tony jabłek z Sierpowa. Kilogram kosztował trzynaście złotych. Gazeta uznała, że to bardzo tanio. Dziwiła się dużej różnicy cen między jabłkami z Sierpowa i z Piaszczyny. „Kto te ceny ustala i na jakiej zasadzie?”, pytała. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3616) Odpowiedzi nie znaleźliśmy.
+
 We wrześniu 1983 roku w gazecie ukazała się instrukcja, jak kupować owoce i warzywa na zimę. Wśród możliwości znalazło się zamówienie jabłek bezpośrednio w Sierpowie. Za kilogram pierwszej klasy podawano dwadzieścia złotych. Tańsze jabłka można było kupić nawet po dziesięć. Gazeta wspominała również o możliwości samodzielnego zbioru. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
 
 Stocznia w Ustce wolała tej jesieni jabłka z Sierpowa niż spod Warszawy, gdzie kupowała je wcześniej. Dla załogi zamawiano 25 ton zimowych odmian. [229](https://bibliotekacyfrowa.eu/Content/3827/outimg-0001.pdf#page=7)
 
-Załogi zakładów przyjeżdżały też same zbierać owoce. Do początku października 1983 roku kupiono w Sierpowie ponad 400 ton. [230](https://bibliotekacyfrowa.eu/Content/3832/Image001.pdf#page=7)
+Załogi zakładów przyjeżdżały też same zbierać owoce. Wyjazdy ze Słupska, do Sierpowa i do innych sadów, urządzano w wolne soboty i niedziele, a czasem w dzień roboczy, zaraz po zmianie w fabryce. Partyjna gazeta zachwalała je jako przyjemne i pożyteczne. [268](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3819) Do początku października 1983 roku kupiono w Sierpowie ponad 400 ton. [230](https://bibliotekacyfrowa.eu/Content/3832/Image001.pdf#page=7)
 
 Gdyby ktoś zamówił po dwadzieścia kilogramów w każdej z tych cen, za jedną partię zapłaciłby czterysta, za drugą dwieście ówczesnych złotych. Waga dwudziestu kilogramów służy tu tylko do porównania. Oddzielnie gazeta opisywała bezpłatny dowóz przy dużych zakupach na kiermaszach w miastach. Tego udogodnienia nie przypisujemy sprzedaży na miejscu w sadzie. [76](https://bibliotekacyfrowa.eu/Content/3821/Image001.pdf#page=7)
 
@@ -905,6 +909,8 @@ W chwili publikacji trwały starania o pieniądze. Projekt pokazuje, że dziew
 
 Jesienią 2002 roku powiat miał inny pomysł. Na kilkuset hektarach w okolicy Sierpowa chciano posadzić róże i przerabiać je na opał. Pierwsze sadzonki zapowiedziano na wiosnę 2003 roku. Starosta Aleksander Gappa mówił, że przy sadzeniu znajdzie pracę kilkudziesięciu bezrobotnych, a w przyszłym zakładzie nawet kilkaset osób. Róże miały być nawożone osadem z człuchowskiej oczyszczalni. [215](https://bibliotekacyfrowa.eu/Content/67432/PDF/74152.pdf#page=1) Czy coś posadzono, nie wiemy.
 
+W grudniu 2008 roku mówiono o prądzie z wiatru. Koło Sierpowa, [Kijna](https://adamzorib.github.io/kijno/), Domisławia, Biernatki i Raciniewa miało stanąć nawet pięćdziesiąt wiatraków. [270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) Rok później gazeta napisała, że w ostatnich miesiącach temat ucichł. [271](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471)
+
 ### Ostatnie roczniki miejscowej szkoły
 
 W czerwcu 1985 roku szkolna kasa oszczędności z Sierpowa była druga w województwie wśród 39 małych szkół. Wygrał [Domisław](https://adamzorib.github.io/domislaw/). [231](https://bibliotekacyfrowa.eu/Content/3427/Image001.pdf#page=8)
@@ -924,6 +930,8 @@ Wiosną 2009 roku powiat chciał przebudować całą drogę z Czarnego przez Sie
 Jesienią złożono wniosek o pieniądze tylko na odcinek z Czarnego do [Kijna](https://adamzorib.github.io/kijno/), cztery i pół kilometra. Dalsza część, przez Sierpowo, do niego nie weszła. [234](https://bibliotekacyfrowa.eu/Content/82459/89589.pdf#page=4)
 
 Na początku lutego 2010 roku droga z Krzemieniewa do Sierpowa była nieprzejezdna. Kierowca szkolnego autobusu nie chciał jechać przez zaspy i kilkanaścioro dzieci nie dotarło na lekcje w Krzemieniewie. Burmistrz uznał, że kierowca miał rację. [221](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1)
+
+W kwietniu 2010 roku kanalizację budowano w innych wsiach gminy. Bez niej miały na razie zostać Sierpowo, Kijno i Sokole. Burmistrz Jan Zieniuk mówił, że bez pieniędzy z zewnątrz gminy na nią nie stać. Gdyby się znalazły, budowa mogłaby ruszyć w 2012 albo 2013 roku. [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) Trwało to znacznie dłużej.
 
 Do 28 lutego 2022 roku wyznaczono odbiór kanalizacji dla Kijna, Sokola i Sierpowa. Trzy wsie dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Rok później przebudowano 860 metrów drogi z Sierpowa do Domyśla. Kosztowała 1 784 404,94 zł, z czego 1,2 miliona wyłożyło Nadleśnictwo Czarne Człuchowskie. [88](https://bip.czarne.pl/pobierz/9964) [89](https://bip.czarne.pl/pobierz/11687)
 
@@ -1211,6 +1219,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1981** — Robotnicy leśni nie dostają węgla. Drwal z Sierpowa pali w piecach drewnem. [226](https://bibliotekacyfrowa.eu/Content/3617/Image001.pdf#page=4)
 
+**X 1981** — Dwie tony jabłek z Sierpowa dla załogi Zakładów Drobiarskich w Słupsku. [267](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3616)
+
 **7 X 1982** — Reportaż ze zbiorów. W sadzie rośnie ponad 60 tysięcy drzew. [48](https://bibliotekacyfrowa.eu/Content/1796/Image001.pdf#page=4)
 
 **27 X 1982** — Gazeta krytykuje stan sadu. Magazyny na jabłka zostały w innym województwie. [227](https://bibliotekacyfrowa.eu/Content/3683/Image001.pdf#page=9)
@@ -1235,6 +1245,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 VIII 1988** — Sprawozdanie z turnieju dziewięciu wsi w Bińczu. [52](https://www.bibliotekacyfrowa.eu/Content/4688/Image001.pdf#page=8)
 
+**IV 1989** — Pierwsi urzędnicy powojennego Słupska wspominają, kto zaprojektował sad w Sierpowie. [269](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979)
+
 **4 VIII 1989** — Erygowanie parafii w Krzemieniewie. [22](https://www.diecezjakoszalin.pl/parafia/szczegoly/47/krzemieniewo-chrystusa-krola-wszechswiata)
 
 **17 VIII 1990** — W prezentacji gminy pojawia się DORA z Sierpowa. [53](https://bibliotekacyfrowa.eu/Content/4357/Image00007.pdf#page=5)
@@ -1254,6 +1266,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **31 X 2002** — Powiat zapowiada uprawę róż na opał na kilkuset hektarach koło Sierpowa. [215](https://bibliotekacyfrowa.eu/Content/67432/PDF/74152.pdf#page=1)
 
 **2003** — Urodzinowa prośba rodziny Gerdy. [44](https://www.schlochau.de/non-cms-data/gaestebuch/gaestebuch-alt.html)
+
+**XII 2008** — Plan budowy wiatraków koło Sierpowa i czterech innych wsi. [270](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591)
 
 **8 I 2010** — Kościół ma nowe okna i ogrodzenie. Proboszcz mówi, że trzeba by go odbudować od podstaw. [218](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
 
@@ -2270,6 +2284,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 265. [Jeversches Wochenblatt, 6 VII 1939](https://www.deutsche-digitale-bibliothek.de/newspaper/item/IDHGAYXHRFKD76RRGW2KBTXHPBXXIHRI?issuepage=7) · DE  
    S. 7. Wiadomość o burzach na Pomorzu, w tym o oberwaniu chmury i trąbie powietrznej w Breitenfelde. — Tekst rozpoznany maszynowo · XII 2026
+
+266. [„Głos Koszaliński”, zjazd inżynierów i techników ogrodnictwa](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66376) · PL  
+   22 III 1967, nr 70, s. 2. Jan Micyk ponownie prezesem oddziału wojewódzkiego. — Tekst rozpoznany maszynowo · XII 2026
+
+267. [„Głos Pomorza”, zaopatrzenie załóg na zimę](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3616) · PL  
+   26 X 1981, nr 213, s. 7. Jabłka z Sierpowa dla Zakładów Drobiarskich w Słupsku. — Tekst rozpoznany maszynowo · XII 2026
+
+268. [„Głos Pomorza”, jesienne zaopatrzenie słupskich zakładów](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3819) · PL  
+   19 IX 1983, nr 221, s. 5. Wyjazdy załóg na zbiór owoców. — Tekst rozpoznany maszynowo · XII 2026
+
+269. [„Głos Pomorza”, Gdy na Zachód szli osadnicy](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3979) · PL  
+   28 IV 1989, nr 100, s. 7. Wspomnienia pierwszych urzędników ratusza w Słupsku. — Tekst rozpoznany maszynowo · XII 2026
+
+270. [„Dziennik Człuchowski”, Przyjdzie z wiatrem](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82591) · PL  
+   24 XII 2008, nr 52, s. 4. Wiatraki w okolicach Sierpowa i czterech innych wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+271. [„Dziennik Człuchowski”, Wiatraki zakręcą się u nas](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82471) · PL  
+   31 XII 2009, nr 53, s. 6. Gdzie firmy chcą stawiać elektrownie wiatrowe. — Tekst rozpoznany maszynowo · XII 2026
+
+272. [„Dziennik Człuchowski”, Przyłączą do sieci kanalizacyjnej 700 rodzin](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) · PL  
+   16 IV 2010, nr 15, s. 14. Wsie gminy Czarne, które nie mają jeszcze kanalizacji. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
