@@ -8,6 +8,8 @@ Po rozpakowaniu otwórz `index.html`. Liczba pozycji bibliograficznych wynosi 25
 
 Osobną opowieść „Plan sadu” otwiera plik `opowiesc.html`. Prolog, 33 rozdziały i epilog liczą łącznie około 5200 słów. Przy tempie 200 słów na minutę lektura zajmuje około 26 min. To wydanie tekstowe bez nagrania audio.
 
+Opowieść można też odsłuchać na stronie. Nagrania z katalogu `audio` czyta głos syntetyczny Google Chirp 3 HD (Algieba).
+
 Obie strony, ilustracje i kroje pisma działają lokalnie. Odsyłacze do bibliotek, archiwów i sąsiednich kronik wymagają internetu.
 
 ## Publikacja na GitHub Pages
