@@ -575,7 +575,7 @@ Zostaje 60 wpisów: 38 o rannych, 12 o zaginionych i 10 o śmierci. To nie j
 | Paul Schmidt | 27 X 1916 | Zmarł z choroby w lazarecie polowym. |
 | Paul Kuhlmeyer | 13 IX 1917 | Poległ. W druku „Breitenfeld”. |
 | Friedrich Mielke | 4 I 1918 | Zmarł z choroby. |
-| Karl Gehrtee | 17 I 1918 | Zmarł z choroby. |
+| Karl Gehrtee, poprawnie Gehrke | 17 I 1918 | Zmarł z choroby. |
 | Arthur Bölz | 26 VI 1918 | Poległ. |
 | Paul Berndt | 18 VIII 1919 | Kompania budowy kolei, urodzony 15 IX 1888. Zmarł z choroby 17 XI 1918. |
 
@@ -585,7 +585,7 @@ Gustav Orthmann nosił nazwisko dawnego nauczyciela i kantora Samuela Orthmanna
 
 Nazwisko pojawia się też w 1891 roku. Na 29 maja wyznaczono wtedy licytację gospodarstwa Orthmanna w Breitenfelde. Miało 436 mórg, czyli około 110 hektarów. Imienia gazeta nie podała. [197](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_097_155429/page/n2/mode/2up)
 
-Najdłużej można śledzić Gustava Wollermanna. We wrześniu 1914 roku był podoficerem 5. pułku grenadierów i zaginął. W listopadzie dopisano, że leży w lazarecie. W sierpniu 1916 roku miał już stopień wicefeldfebla i był lekko ranny. W grudniu 1917 roku znów był lekko ranny, ale został przy oddziale. Na liście z 15 maja 1918 roku jest podporucznikiem rezerwy. Zaginął po raz drugi. Dalszego losu nie znamy. Dwa ostatnie wpisy łączy data urodzenia, 25 stycznia, wcześniejsze tylko nazwisko, imię i wieś. To najpewniej jeden człowiek. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
+Najdłużej można śledzić Gustava Wollermanna. We wrześniu 1914 roku był podoficerem 5. pułku grenadierów i zaginął. W listopadzie dopisano, że leży w lazarecie. W sierpniu 1916 roku miał już stopień wicefeldfebla i był lekko ranny. W grudniu 1917 roku znów był lekko ranny, ale został przy oddziale. Na liście z 15 maja 1918 roku jest podporucznikiem rezerwy. Zaginął po raz drugi. Lista z 25 lipca 1918 roku podaje, że nie żyje. Powiatu przy tym wpisie nie ma. Wpisy z grudnia 1917 i z maja 1918 roku łączy data urodzenia, 25 stycznia, pozostałe tylko nazwisko, imię i wieś. To najpewniej jeden człowiek. [116](https://des.genealogy.net/eingabe-verlustlisten/search)
 
 ![Od podoficera do podporucznika](assets/leutnant18.webp)
 
@@ -1784,7 +1784,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Berlin 1913, s. 363–369 i 377. Opis elektrowni Lottin, jej budowy, sieci i rachunków. Plan sieci na s. 364 pokazuje stan z 1 lipca 1906 r. — Odczyt ze skanu · XII 2026
 
 116. [Deutsche Verlustlisten 1914–1919, indeks i skany Verein für Computergenealogie](https://des.genealogy.net/eingabe-verlustlisten/search) · DE  
-   Wpisy z miejscowością Breitenfelde w powiecie człuchowskim. Na skanach sprawdzono 16 z 61, w tym wszystkie o śmierci. Baza na licencji CC0, doi 10.5281/zenodo.18330751. Ostatni wpis Gustava Wollermanna: https://des.genealogy.net/search/show/7702878 — Odczyt ze skanu · XII 2026
+   Wpisy z miejscowością Breitenfelde w powiecie człuchowskim. Na skanach sprawdzono 16 z 61, w tym wszystkie o śmierci. Baza na licencji CC0, doi 10.5281/zenodo.18330751. Wpisy Gustava Wollermanna z maja 1918 roku: https://des.genealogy.net/search/show/7702878 i z lipca 1918 roku (tylko z indeksu): https://des.genealogy.net/search/show/6114311 — Odczyt ze skanu · XII 2026
 
 117. [I. T. Baranowski (wyd.), Prusy Królewskie, cz. I](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262) · PL  
    Źródła dziejowe, t. XXIII, Warszawa 1911, s. 242, strona 262 pliku. Rejestr poborowy województwa pomorskiego z 1570 r., tekst łaciński. Hasło Brethfelda. Przypis wydawcy jest na skanie nieczytelny, ale słownik nazw miejscowych (źródło 6) odnosi ten zapis do Sierpowa w gminie Czarne. Jagiellońska Biblioteka Cyfrowa. — Odczyt ze skanu · XII 2026
