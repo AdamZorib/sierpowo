@@ -516,7 +516,7 @@ Przy Breitenfelder Mühle stała elektrownia, która zasilała majątki i wsie 
 
 Fragment planu z 1907 r. Czarny kwadrat to elektrownia, gruba linia to przewody wysokiego napięcia, czarne koło to transformator. [97](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up)
 
-Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. Miasto Hammerstein, dzisiejsze Czarne, zobowiązało się brać od niej prąd przez dwadzieścia lat. Elektrownia przejęła siłę wody starego młyna. Młyn był spalony. Autor pracy o spółdzielniach pisze o nim „in einer abgebrannten Mühle an der Küddow”. Kiedy wybuchł pożar, nie podaje. Najpewniej chodzi o ogień z 10 sierpnia 1895 roku. Tego dnia, według gazety z Grudziądza, spaliła się „Breitenfelder Wassermühle” pod Czarnem. Przyczyny gazeta nie podała. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up)
+Spółdzielnię założono 23 maja 1902 roku. Miała 22 członków. W październiku gazeta pisała, że buduje już elektrownię na 300 koni mechanicznych. Miała kosztować 300 000 marek. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_237_164178/page/n2) Miasto Hammerstein, dzisiejsze Czarne, zobowiązało się brać od niej prąd przez dwadzieścia lat. Elektrownia przejęła siłę wody starego młyna. Młyn był spalony. Autor pracy o spółdzielniach pisze o nim „in einer abgebrannten Mühle an der Küddow”. Kiedy wybuchł pożar, nie podaje. Najpewniej chodzi o ogień z 10 sierpnia 1895 roku. Tego dnia, według gazety z Grudziądza, spaliła się „Breitenfelder Wassermühle” pod Czarnem. Przyczyny gazeta nie podała. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up)
 
 Elektrownię opisał w 1913 roku inżynier Adolf Ludin. Dawny jaz piętrzył wodę o 0,9 metra. Nowy stopień zbudowano kilometr niżej i miał 2,6 metra spadu. Z właścicielami łąk toczyły się długie i kosztowne spory. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) [115](https://archive.org/details/diewasserkrftei00ludigoog/page/n395/mode/1up)
 
@@ -1130,6 +1130,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1900** — Nauczyciel Hinz zostaje urzędnikiem stanu cywilnego. [193](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=301)
 
 **23 V 1902** — Powstaje spółdzielnia elektryczna Wangerow-Breitenfelde. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up)
+
+**X 1902** — Gazeta pisze o budowie elektrowni na 300 koni mechanicznych. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_237_164178/page/n2)
 
 **VII 1903** — Böse wystawia majątek na sprzedaż. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUPGW2WRN4OS63DY2WI6GCAHTWSJY2CR?issuepage=6)
 
@@ -2305,6 +2307,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 272. [„Dziennik Człuchowski”, Przyłączą do sieci kanalizacyjnej 700 rodzin](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622) · PL  
    16 IV 2010, nr 15, s. 14. Wsie gminy Czarne, które nie mają jeszcze kanalizacji. — Tekst rozpoznany maszynowo · XII 2026
+
+273. [„Die Presse”, Toruń, nr 237, X 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_237_164178/page/n2) · DE  
+   Wiadomość ze Szczecinka z 5 października: spółdzielnia Wangerow-Breitenfelde buduje elektrownię na 300 koni mechanicznych za 300 000 marek. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
