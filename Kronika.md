@@ -176,7 +176,7 @@ Konstrukcja ściany na zdjęciu MOs810. Wikimedia Commons, CC BY-SA 4.0. [29](ht
 
 Jacob Hoffmann jest wymieniony w 1682 roku, Michael Zabel w 1714. Pośród następnych duchownych znajdziemy Jacoba Grützmachera oraz dwóch Hollatzów, Johanna Friedricha i Johanna Samuela. Po Johannie Jacobie Masuchu w 1805 roku posługę rozpoczął Christian Gottlieb Frank. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
-Między Zabelem a Grützmacherem był jeszcze Joachim Hoffmann. Zabel zmarł w 1717 roku. Hoffmann objął urząd 14 kwietnia 1718 roku. Wcześniej był pastorem w [Bińczu](https://adamzorib.github.io/bincze/#dzwony) i Jaromierzu. W Sierpowie służył do śmierci w 1726 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) Czy był krewnym Jacoba Hoffmanna, nie wiemy.
+Między Zabelem a Grützmacherem był jeszcze Joachim Hoffmann. Zabel zmarł w 1717 roku. Hoffmann objął urząd 14 kwietnia 1718 roku. Wcześniej był pastorem w [Bińczu](https://adamzorib.github.io/bincze/#dzwony) i Jaromierzu. W Sierpowie służył do śmierci w 1726 roku. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html) Czy był krewnym Jacoba Hoffmanna, nie wiemy. Daty też się nie zgadzają. Według wykazu pastorów Bińcza tamtejszy Hoffmann przeszedł na emeryturę dopiero w 1730 roku. [274](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) Mogło być dwóch duchownych o tym nazwisku.
 
 24 czerwca 1735 roku do gimnazjum w Neustettin, dzisiejszym Szczecinku, zapisano Michaela Christopha Grützmachera „aus Breitenfelde”. Wydawca szkolnej metryki uznał go za syna tutejszego pastora Jacoba, który objął parafię w 1727 roku. Ojciec zmarł 15 maja 1736 roku na udar, podczas pogrzebu innego duchownego. Czy chłopiec urodził się w Sierpowie i co się z nim później stało, nie wiemy. [121](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up)
 
@@ -248,7 +248,9 @@ W tym samym czasie pojawia się jeszcze jedna rodzina. Herbarz Leopolda von Led
 
 Następne pewne nazwisko pochodzi dopiero z 1833 roku. We wrześniu rejencja w Kwidzynie publicznie podziękowała panu Güterbockowi, właścicielowi dóbr Breitenfelde w powiecie człuchowskim. Podarował kościołowi 20 mórg ziemi i obrus na ołtarz. Dzieciom szkolnym kupił książki, a na przelanie dzwonu dał znaczną sumę. Kazał też zbudować dobry budynek szkoły. Imienia dziennik nie podaje. Kiedy Güterbock kupił dobra, nie wiemy. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
 
-W styczniu 1842 roku dobra miał już Paetow. Król pozwolił mu wtedy przyjąć medal wojenny od wielkiego księcia Meklemburgii-Schwerinu. Gazeta umieściła Breitenfelde koło Peterswalde, dzisiejszych [Cierzni](https://adamzorib.github.io/cierznie/). [159](https://www.digitale-sammlungen.de/de/view/bsb10486448?page=83) Spis członków lóż masońskich z 1844 roku wymienia właściciela dóbr z Breitenfelde o tym nazwisku: Friedrich Georg Johann Paetow. Powiatu w spisie nie ma, ale to najpewniej ten sam człowiek. [160](https://www.digitale-sammlungen.de/de/view/bsb10446294?page=19)
+Właściciel dóbr miał też własny sąd nad mieszkańcami, zwany patrymonialnym. Statystyka z 1839 roku wymienia go wśród 46 takich sądów w powiecie człuchowskim. [275](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up)
+
+W styczniu 1842 roku dobra miał już Paetow. Król pozwolił mu wtedy przyjąć medal wojenny od wielkiego księcia Meklemburgii-Schwerinu. Gazeta umieściła Breitenfelde koło Peterswalde, dzisiejszych [Cierzni](https://adamzorib.github.io/cierznie/). [159](https://www.digitale-sammlungen.de/de/view/bsb10486448?page=83) Spis członków lóż masońskich z 1844 roku wymienia właściciela dóbr z Breitenfelde o tym nazwisku: Friedrich Georg Johann Paetow. Powiatu w spisie nie ma, ale to najpewniej ten sam człowiek. [160](https://www.digitale-sammlungen.de/de/view/bsb10446294?page=19)
 
 W listopadzie 1843 roku rejencja pochwaliła go jako właściciela dóbr i patrona kościoła w Breitenfelde. Zapisała nazwisko jako Pätow. Podarował srebrny kielich z pateną, czerwone aksamitne nakrycia ołtarza i ambony, żeliwne świeczniki i duże porcelanowe wazony. Zadbał też o urządzenie wnętrza kościoła. Imienia dziennik nie podał. [158](https://www.digitale-sammlungen.de/de/view/bsb10014915?page=677)
 
@@ -298,7 +300,7 @@ Opis parku w punkcie 8. Żywopłot otaczający ogród składał się z klonów
 
 ### Co właściwie policzył Jacobson?
 
-W podręczniku wydanym w 1868 roku wieś i dobra mają różne powierzchnie gruntów, lecz wspólne liczby w kolumnach ludności. W wierszu 25 widzimy 105 budynków, w tym 38 przeznaczonych do zamieszkania, i 421 mieszkańców. Z nich 413 przypisano do wyznania ewangelickiego, trzy do katolickiego. Różnicy pięciu osób nie rozstrzygamy na podstawie odejmowania. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
+W podręczniku wydanym w 1868 roku wieś i dobra mają różne powierzchnie gruntów, lecz wspólne liczby w kolumnach ludności. Pochodzą one ze spisu z 3 grudnia 1864 roku. W wierszu 25 widzimy 105 budynków, w tym 38 przeznaczonych do zamieszkania, i 421 mieszkańców. Z nich 413 przypisano do wyznania ewangelickiego, trzy do katolickiego. Różnicy pięciu osób nie rozstrzygamy na podstawie odejmowania. [31](https://upload.wikimedia.org/wikipedia/commons/f/f8/Topographisch-statistisches_Handbuch_f%C3%BCr_den_Regierungsbezirk_Marienwerder._Nach_amtlichen_Quellen_im_Auftrage_der_K%C3%B6niglichen_Regierung_%28IA_bub_gb_cQMrAQAAMAAJ%29.pdf#page=208)
 
 ![Lewa strona zestawienia](assets/jacob208.jpg)
 
@@ -388,7 +390,9 @@ Trzy osoby z Sierpowa wyjeżdżały na lato „na saksy”, czyli do pracy przy 
 
 3 lipca 1887 roku po południu w Sierpowie wybuchł wielki pożar. Zaczął się w stajni Orthmanna. Był upał i silny wiatr. W krótkim czasie spłonęły zagrody Orthmanna, Gehrkego i Raddatza. Gehrke stracił trzy cenne konie i inne zwierzęta, Orthmann świnie, cielęta i owce. Sam poparzył się przy ratowaniu i leczył go lekarz. Budynki były ubezpieczone nisko, a dobytek wcale. [235](https://bibliotekacyfrowa.eu/Content/84148/90116.pdf#page=3)
 
-Orthmann stanął na nogi. W listopadzie 1889 roku wylosowano go na ławnika sądu w Czarnem. W następnym roku miał sądzić cztery razy, razem z Klamrothem z Domisławia. [236](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Jeśli to ten sam gospodarz, niedługo potem i tak stracił ziemię. Na maj 1891 roku wyznaczono licytację gospodarstwa Orthmanna.
+Orthmann stanął na nogi. W listopadzie 1889 roku wylosowano go na ławnika sądu w Czarnem. W następnym roku miał sądzić cztery razy, razem z Klamrothem z Domisławia. [236](https://bibliotekacyfrowa.eu/Content/85222/92146.pdf#page=3) Jeśli to ten sam gospodarz, niedługo potem i tak stracił ziemię. Na maj 1891 roku wyznaczono licytację gospodarstwa Orthmanna. [197](https://archive.org/details/kpbc.umk.pl.KM_01427_1891_097_155429/page/n2/mode/2up)
+
+W tym samym roku sprzedano pod przymusem jeszcze jedno duże gospodarstwo. Należało do Murka i leżało w Breitenfelder Remmen. Miało 440 mórg, czyli około 110 hektarów. Na ponownej licytacji kupił je za 18 850 marek handlarz Beer Freundlich z [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/). [276](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up)
 
 ### Czterdzieści siedem lat w jednej szkole
 
@@ -402,7 +406,7 @@ Gustav Daniel Natango Hartwich był pastorem w Lędyczku od niedawna. Powołano
 
 Wiosną 1886 roku pastorem tych samych kościołów został na stałe Heinrich Louis Paul Müller, który wcześniej tylko zastępował proboszcza. To najpewniej ten sam pastor Müller z Lędyczka, którego szkolny wykaz z 1887 roku wymienia przy szkole Hinza. [181](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=170) [35](https://dlibra.bibliotekaelblaska.pl/Content/10211/PDF/34856_300.pdf#page=90)
 
-Na 22 czerwca 1888 roku zapowiedziano w Breitenfelde i Krummensee wielką wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Zasiadał w niej także właściciel tutejszych dóbr i patron kościoła, von Lamprecht-Benda. Sprawozdania z wizyty nie znamy. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
+Na 22 czerwca 1888 roku zapowiedziano w Breitenfelde i Krummensee wielką wizytację kościołów i szkół. Komisją kierował generalny superintendent Taube, najwyższy duchowny ewangelicki w prowincji. Zasiadał w niej także właściciel tutejszych dóbr i patron kościoła, von Lambrecht-Benda. Sprawozdania z wizyty nie znamy. [196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690098/page/n1/mode/2up)
 
 ![Jubileusz Samuela Orthmanna](assets/orthmann71.jpg)
 
@@ -468,7 +472,9 @@ Von Benda miał na imię Kurt Robert. We wrześniu 1887 roku ogłoszono zgodę, 
 
 Jeszcze za jego czasów do dworu trafiła poczta. Od 24 października 1887 roku działał tu punkt pomocniczy. Przesyłki woził wóz pocztowy, który jeździł z Czarnego do Krzemieniewa. [237](https://bibliotekacyfrowa.eu/Content/84409/90215.pdf#page=3)
 
-Cztery dni później w majątku się paliło. 28 października ogień zniszczył część budynku, w którym były piekarnia i kuźnia. Dwór miał własną sikawkę i to nią ugaszono pożar. Szkodę oceniono na około 100 marek. [238](https://bibliotekacyfrowa.eu/Content/84421/90218.pdf#page=2)
+Cztery dni później w majątku się paliło. 28 października ogień zniszczył część budynku, w którym były piekarnia i kuźnia. Dwór miał własną sikawkę i to nią ugaszono pożar. Szkodę oceniono na około 100 marek. [238](https://bibliotekacyfrowa.eu/Content/84421/90218.pdf#page=2)
+
+7 maja 1894 roku agencję pocztową otwarto w [Domisławiu](https://adamzorib.github.io/domislaw/). Obsługiwała także Sierpowo. [277](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
 W czerwcu 1889 roku prasa podała, że von Benda sprzedał dobra rycerskie Breitenfelde za 444 tysiące marek. Nabywcę nazwano krótko: „einen Herrn Böse”, czyli pewien pan Böse. Jeśli transakcja objęła całe 1116 hektarów znane ze spisu z 1885 roku, wypada niecałe czterysta marek za hektar. Notatka powierzchni nie podaje. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up) [34](https://pbc.gda.pl/dlibra/publication/11472/edition/7504)
 
@@ -479,6 +485,8 @@ Gazeta z Chojnic wiedziała o nim więcej. Böse żył dotąd z kapitału w Land
 Krótka notatka w rubryce o zmianach własności. [81](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n2/mode/1up)
 
 Jak wyglądał ten majątek pod zarządem Bösego? W książce adresowej z 1903 roku ma nadal 1116 hektarów, z czego 966 zajmowały pola i ogrody. W stajniach, oborach i owczarni naliczono 43 konie, 182 sztuki bydła, 138 świń i 926 owiec. Eggebrechtsmühle, z młynem wodnym i tartakiem, było osobnym dobrem o powierzchni 384 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up)
+
+Wiosną 1903 roku, przed wyborami do parlamentu, zebranie w Sierpowie miał Wilhelm Bruhn z Berlina. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKKL52YC2OPYHYCDUHU4W25ULAZLQY37?issuepage=3) Wydawał gazetę antysemitów. Po zabójstwie ucznia w Chojnicach w 1900 roku pisała ona, że zrobili to Żydzi. To było kłamstwo. [279](https://de.wikipedia.org/wiki/Wilhelm_Bruhn_(Politiker)) Ilu ludzi przyszło go słuchać, nie wiemy.
 
 W lipcu 1903 roku Böse chciał majątek sprzedać. W ogłoszeniu podał 649 hektarów dobrej ziemi z dużym starym parkiem i 254 hektary folwarku Remmen, gdzie były las, łąki i pastwiska. Książka adresowa z tego samego roku daje mu więcej, 1116 hektarów. [96](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n175/mode/1up) Zachwalał też sąsiedztwo poligonu w Hammersteinie. Dzięki niemu łatwo było zbyć wszystko, co dał majątek. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUPGW2WRN4OS63DY2WI6GCAHTWSJY2CR?issuepage=6)
 
@@ -869,7 +877,9 @@ W sierpniu 1975 roku, w środku żniw, gazeta wytknęła, że jedyny sklep w 
 
 Jesienią 1981 roku gazeta pokazała na zdjęciu drwala z Sierpowa, który szykował opał na zimę. Robotnicy leśni nie dostawali przydziałów węgla. Przerobił więc piece na drewno i drewnem gotował też ziemniaki dla świń. [226](https://bibliotekacyfrowa.eu/Content/3617/Image001.pdf#page=4)
 
-Zimą 1986 roku w Sierpowie można było wypożyczać książki. Biblioteka z Czarnego co miesiąc przywoziła do wiejskich punktów nowy zestaw, po 200 książek. Punkty prowadzono społecznie, a biblioteka szczególnie chwaliła Halinę Górak z Sierpowa. [232](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
+Zimą 1986 roku w Sierpowie można było wypożyczać książki. Biblioteka z Czarnego co miesiąc przywoziła do wiejskich punktów nowy zestaw, po 200 książek. Punkty prowadzono społecznie, a biblioteka szczególnie chwaliła Halinę Górak z Sierpowa. [232](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
+
+We wrześniu 1986 roku gminne dożynki były w [Bińczu](https://adamzorib.github.io/bincze/). Bochen chleba wręczyli wspólnie rolniczka z Sierpowa i brygadzista z Bińcza. [280](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
 ### Droga, która miała w nazwie sad
 
@@ -919,9 +929,9 @@ W zapowiedzi roku szkolnego 1986/87 Sierpowo, Bińcze i Domisław znalazły si
 
 W czerwcu 1996 roku w zestawieniu dla gminy znalazły się już tylko dwie czteroklasowe filie, w Domisławiu i Bińczu. Sierpowa tam nie wymieniono. Te dwie gazety pozwalają zawęzić poszukiwania ostatniego miejscowego rocznika. Do podania roku zamknięcia szkoły potrzebny byłby jeszcze dokument gminy lub dziennik ostatniej klasy. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8) [74](https://bibliotekacyfrowa.eu/Content/30510/29972-0001.pdf#page=16)
 
-W sierpniu 2002 roku gazeta podsumowała cztery lata pracy rady w Czarnem. Wśród zmian w sieci szkół wymieniła likwidację szkoły w Sierpowie. Nie podała roku, a w spisie z 1996 roku tej szkoły już nie było. Może chodziło o budynek albo o formalne zamknięcie. [216](https://bibliotekacyfrowa.eu/Content/67415/PDF/74143.pdf#page=6)
-
 Latem 2001 roku dzieci ze wsi miały miejsce spotkań w świetlicy. W sierpniu zapraszano je w środy, czwartki i piątki między czternastą a szesnastą. Identyczny rozkład podano dla sąsiedniego [Sokola](https://adamzorib.github.io/sokole/). [70](https://bibliotekacyfrowa.eu/Content/67604/74107.pdf#page=8)
+
+W sierpniu 2002 roku gazeta podsumowała cztery lata pracy rady w Czarnem. Wśród zmian w sieci szkół wymieniła likwidację szkoły w Sierpowie. Nie podała roku, a w spisie z 1996 roku tej szkoły już nie było. Może chodziło o budynek albo o formalne zamknięcie. [216](https://bibliotekacyfrowa.eu/Content/67415/PDF/74143.pdf#page=6)
 
 ### Kanalizacja, droga i dawna świetlica
 
@@ -935,13 +945,13 @@ W kwietniu 2010 roku kanalizację budowano w innych wsiach gminy. Bez niej mia
 
 Do 28 lutego 2022 roku wyznaczono odbiór kanalizacji dla Kijna, Sokola i Sierpowa. Trzy wsie dostały razem 18,1 kilometra sieci i 88 podłączeń. Całość kosztowała 8 116 555,19 zł. Rok później przebudowano 860 metrów drogi z Sierpowa do Domyśla. Kosztowała 1 784 404,94 zł, z czego 1,2 miliona wyłożyło Nadleśnictwo Czarne Człuchowskie. [88](https://bip.czarne.pl/pobierz/9964) [89](https://bip.czarne.pl/pobierz/11687)
 
-W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia części dachu. Później centrum kultury zbudowało i wyposażyło nową. Kosztowała 831 916,22 zł, z czego 484 475 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia ją wśród zrealizowanych projektów. [155](https://bip.czarne.pl/dokumenty/2096) [156](https://bip.czarne.pl/dokumenty/2813)
-
 We wrześniu 2009 roku na gminnych dożynkach w [Wyczechach](https://adamzorib.github.io/wyczechy/) Sierpowo wygrało konkurs na potrawy i rękodzieło. [217](https://bibliotekacyfrowa.eu/Content/82456/89586.pdf#page=8)
 
 W 2010 roku Koło Gospodyń Wiejskich w Sierpowie dostało na swój projekt 1800 złotych z ogólnopolskiego programu dla małych miejscowości. [223](https://bibliotekacyfrowa.eu/Content/82634/89805.pdf#page=2)
 
-W grudniu 2010 roku, zaraz po wyborach, burmistrz zapowiadał, że w nowej kadencji będzie chciał doprowadzić do remontu świetlicy. [233](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7)
+W grudniu 2010 roku, zaraz po wyborach, burmistrz zapowiadał, że w nowej kadencji będzie chciał doprowadzić do remontu świetlicy. [233](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7)
+
+W 2005 roku świetlica w Sierpowie potrzebowała odświeżenia i nowego pokrycia części dachu. Później centrum kultury zbudowało i wyposażyło nową. Kosztowała 831 916,22 zł, z czego 484 475 zł stanowiło dofinansowanie. Strategia z lutego 2016 roku wymienia ją wśród zrealizowanych projektów. [155](https://bip.czarne.pl/dokumenty/2096) [156](https://bip.czarne.pl/dokumenty/2813)
 
 W grudniu 2021 roku gmina wystawiła na sprzedaż budynek świetlicy, najpewniej tej starszej, na działkach 14 i 15. Miał 158,55 metra kwadratowego powierzchni użytkowej. W styczniu 2025 roku ogłoszono już dziewiąty przetarg. Jego wyniku nie znamy. Nie wiadomo też, czy to ta sama świetlica, do której zapraszano dzieci w 1999 i 2001 roku. [90](https://bip.czarne.pl/dokumenty/6284) [91](https://bip.czarne.pl/dokumenty/8026)
 
@@ -1021,7 +1031,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1775** — Hrabia Ignacy Grabowski, lat 30, na liście właścicieli. [125](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/33)
 
-**1778** — Dział B przechodzi do Grabowskiego. [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
+**8 VII 1778** — Rotmistrz von Born sprzedaje swoją część Sierpowa Ignacemu Grabowskiemu. [200](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=210) [8](https://poewangelicku.pl/przewodnik/dziedzictwo/sierpowo.html)
 
 **24 II 1779** — Unieważniono sprzedaż części Sierpowa. Niewidomy rotmistrz von Born skarżył się, że podpisał ją przy kieliszku wina. [199](https://www.digitale-sammlungen.de/de/view/bsb11842295?page=255)
 
@@ -1046,6 +1056,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 IV 1829** — Dekret parafialny dla kościoła filialnego w Breitenfelde. [137](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=353)
 
 **25 IX 1833** — Rejencja dziękuje Güterbockowi za ziemię dla kościoła i nową szkołę. [157](https://archive.org/details/bub_gb_X6IDAAAAcAAJ/page/n519/mode/1up)
+
+**1839** — Sierpowo ma własny sąd patrymonialny. [275](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up)
 
 **VI 1841** — Trwa wykup powinności wobec dworu. [111](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n462/mode/1up)
 
@@ -1115,11 +1127,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1890** — Książka o robotnikach sezonowych: z Sierpowa trzy osoby wyjeżdżają „na saksy”. [201](https://www.digitale-sammlungen.de/de/view/bsb11481299?page=275)
 
+**VI 1891** — Na licytacji idzie gospodarstwo w Breitenfelder Remmen, 440 mórg. [276](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up)
+
 **VIII 1891** — Dwór szuka gospodyni za 180 marek. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_178_245747/page/n6/mode/1up)
+
+**1892–1893** — Budowa szkoły za 12 321 marek. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378)
 
 **1893** — Nowy budynek szkolny. [3](https://czarne.pl/solectwo-sierpowo.html)
 
-**1892–1893** — Budowa szkoły za 12 321 marek. [192](https://www.digitale-sammlungen.de/de/view/bsb11785908?page=378)
+**7 V 1894** — Agencja pocztowa w Domisławiu obsługuje też Sierpowo. [277](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up)
 
 **10 VIII 1895** — Płonie młyn wodny Breitenfelder Mühle. [128](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_190_257476/page/n4/mode/1up)
 
@@ -1132,6 +1148,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 V 1902** — Powstaje spółdzielnia elektryczna Wangerow-Breitenfelde. [114](https://archive.org/details/IA41534926_0054/page/n130/mode/1up)
 
 **X 1902** — Gazeta pisze o budowie elektrowni na 300 koni mechanicznych. [273](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_237_164178/page/n2)
+
+**V 1903** — Przed wyborami zebranie w Sierpowie ma antysemita Wilhelm Bruhn. [278](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKKL52YC2OPYHYCDUHU4W25ULAZLQY37?issuepage=3)
 
 **VII 1903** — Böse wystawia majątek na sprzedaż. [259](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GUPGW2WRN4OS63DY2WI6GCAHTWSJY2CR?issuepage=6)
 
@@ -1191,7 +1209,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 I 1960** — Urząd stanu cywilnego dla gromady w Czarnem. [173](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up)
 
-**1960** — Wpis do rejestru zabytków. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
+**26 III 1960** — Wpis do rejestru zabytków. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33) [142](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116129/page/n3/mode/1up)
 
 **11 XI 1964** — Gromada sama decyduje o ulgach w obowiązkowych dostawach. [171](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106116266/page/n0/mode/1up)
 
@@ -1238,6 +1256,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1986** — Sierpowo w wykazie szkół czteroklasowych. [73](https://bibliotekacyfrowa.eu/Content/6063/Image001.pdf#page=8)
 
 **II 1986** — We wsi działa punkt biblioteczny. Prowadzi go społecznie Halina Górak. [232](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8)
+
+**IX 1986** — Rolniczka z Sierpowa wręcza chleb na dożynkach w Bińczu. [280](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8)
 
 **1987** — Trzy wsie wspierają rozbudowę szkoły. [61](https://bibliotekacyfrowa.eu/Content/6290/Image001.pdf#page=8)
 
@@ -2310,6 +2330,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 273. [„Die Presse”, Toruń, nr 237, X 1902](https://archive.org/details/kpbc.umk.pl.KM_01427_1902_237_164178/page/n2) · DE  
    Wiadomość ze Szczecinka z 5 października: spółdzielnia Wangerow-Breitenfelde buduje elektrownię na 300 koni mechanicznych za 300 000 marek. — Odczyt ze skanu · XII 2026
+
+274. [Poewangelicku, Bińcze – poewangelicki kościół i dzieje miejscowości](https://poewangelicku.pl/przewodnik/dziedzictwo/bincze.html) · PL  
+   Pastorzy Bińcza: Hoffmann, powołany w 1698, na emeryturze od 1730 roku. Atlas powołuje się na wykaz z 1834 roku. — Opracowanie wtórne · XII 2026
+
+275. [Beiträge zur Kenntniß der bestehenden Gerichtsverfassung, statystyka sądów pruskich, 1839 r.](https://archive.org/details/bub_gb_rdVDAAAAcAAJ/page/n127/mode/1up) · DE  
+   S. 125: sądy patrymonialne w powiecie człuchowskim, wśród nich Breitenfelde. — Odczyt ze skanu · XII 2026
+
+276. [Thorner Ostdeutsche Zeitung, nr 128 z 5 VI 1891 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72223789/page/n1/mode/1up) · DE  
+   Wiadomość z Hammerstein z 2 czerwca: licytacja gospodarstwa Murka w Breitenfelder Remmen. — Odczyt ze skanu · XII 2026
+
+277. [Amts-Blatt der Königlichen Regierung zu Marienwerder, nr 19, 9 V 1894](https://archive.org/details/pbc.gda.pl.Nr_19_75110/page/n14/mode/1up) · DE  
+   Obwieszczenie nr 10: agencja pocztowa w Domslaff od 7 maja i przydzielone jej miejscowości. — Odczyt ze skanu · XII 2026
+
+278. [Staatsbürger-Zeitung (Berlin), 9 V 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CKKL52YC2OPYHYCDUHU4W25ULAZLQY37?issuepage=3) · DE  
+   S. 3: zebrania Bruhna w powiecie człuchowskim. To jego własna gazeta, antysemicka. — Odczyt ze skanu · XII 2026
+
+279. [Wikipedia niemiecka, Wilhelm Bruhn (Politiker)](https://de.wikipedia.org/wiki/Wilhelm_Bruhn_(Politiker)) · DE  
+   Wydawca „Staatsbürger-Zeitung”, kłamstwo o zabójstwie w Chojnicach. — Sprawdzone · XII 2026
+
+280. [„Głos Pomorza”, 5 IX 1986](https://bibliotekacyfrowa.eu/Content/6067/Image001.pdf#page=8) · PL  
+   S. 8. Gminne dożynki w Bińczu. — Odczyt tekstu cyfrowego · XII 2026
 
 ## O opracowaniu
 
