@@ -104,7 +104,7 @@ To najstarsza wiadomość o młynie w Sierpowie, jaką znamy. Rejestr nie mówi,
 
 Wpis Brethfelda w wydaniu z 1911 r. Trzy działy, trzy osobne wpłaty. [117](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=262)
 
-Piotr i Marek byli braćmi. Mówi o tym inny zapis. W 1569 roku lub niedługo potem starosta Stanisław Latalski powołał do Człuchowa pastora Johannesa Elarda. Wśród świadków stanęli „bracia Petrus i Markus Borne, dziedzice Breitenfelde”. Hermann Freytag, który opisał ten dokument, uważał świadków za zwolenników reformacji. Pasuje to do wiadomości o Piotrze i pastorze Ludolffusie. Tomasza z rejestru w tym zdaniu nie ma. [126](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
+Piotr i Marek byli braćmi. Mówi o tym inny zapis. 1 listopada 1570 roku starosta Stanisław Latalski powołał do Człuchowa pastora Johannesa Elarda. Datę podaje ksiądz Paweł Panske. Więcej jest w [Kronice Człuchowa](https://adamzorib.github.io/czluchow/#elard). Wśród świadków stanęli „bracia Petrus i Markus Borne, dziedzice Breitenfelde”. Hermann Freytag, który opisał ten dokument, uważał świadków za zwolenników reformacji. Pasuje to do wiadomości o Piotrze i pastorze Ludolffusie. Tomasza z rejestru w tym zdaniu nie ma. [126](https://dlibra.bibliotekaelblaska.pl/Content/49813/PDF/Heft48.pdf#page=78)
 
 ![Bracia Borne, dziedzice Breitenfelde](assets/bracia69.webp)
 
@@ -456,7 +456,7 @@ W styczniu 1879 roku inspektor Schmidt, który pilnował gospodarstwa w Breite
 
 Żona Kurta von Bendy trafiła do tekstu Theodora Fontanego, jednego z najbardziej znanych niemieckich pisarzy XIX wieku. W 1890 roku Fontane opisał życie berlińskiego malarza Wilhelma Gentza. Dodał, że jego córka Mirjam wyszła w 1883 albo 1884 roku za właściciela dóbr Breitenfelde. Teść Mirjam był posłem do Reichstagu i miał dobra Rudow pod Berlinem. Rzeźbiarz Klein wykonał popiersie Mirjam, które Fontane uznał za znakomite. [182](https://www.digitale-sammlungen.de/de/view/bsb11521086?page=97) 28 marca 1884 roku Mirjam urodziła córkę, więc ślub był najpewniej w 1883 roku. [183](https://www.digitale-sammlungen.de/de/view/bsb11500046?page=115)
 
-Von Benda zasiadał też w sejmiku powiatowym. W 1883 roku z dwoma innymi członkami, Zieroldem i Honigiem, zaskarżył wybór landrata Scheffera do sejmu prowincji. Twierdzili, że landrat za krótko mieszka w Prusach Zachodnich. 31 maja sąd oddalił skargę i obciążył ich kosztami. [184](https://www.digitale-sammlungen.de/de/view/bsb11480786?page=127)
+Von Benda zasiadał też w sejmiku powiatowym. W 1883 roku z dwoma innymi członkami, Zieroldem i Honigiem z [Sąpolna](https://adamzorib.github.io/sapolno/#honig), zaskarżył wybór landrata Scheffera do sejmu prowincji. Twierdzili, że landrat za krótko mieszka w Prusach Zachodnich. 31 maja sąd oddalił skargę i obciążył ich kosztami. [184](https://www.digitale-sammlungen.de/de/view/bsb11480786?page=127)
 
 Książka adresowa z 1885 roku podaje von Bendę jako właściciela dóbr. [119](https://archive.org/details/17524144128888bsb-11654085) Miał na imię Kurt Robert. We wrześniu 1887 roku ogłoszono zgodę, by nazywał się von Lambrecht-Benda. Niecałe dwa lata później sprzedał Breitenfelde. [178](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72202860/page/n0/mode/1up)
 
@@ -711,7 +711,7 @@ S. 181. Wiersz poniżej Mokrzenicy podaje przedwojenną nazwę Breitenfelde. [46
 
 W lesie niedaleko Sierpowa stała kiedyś długa wieś, Lędyczek III. W 2001 roku reporterzy znaleźli tam fundamenty, zalaną piwnicę, zdziczały sad, resztki obory i cmentarz ogrodzony przez nadleśnictwo. Na jednej z płyt odczytali nazwisko Mathilde Hörnke z domu Schmidt. [213](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
 
-Sołtys Sierpowa, który osiadł tu z rodzicami po wojnie, zapamiętał, że nikt już tam nie mieszkał i nie było całych budynków. Kto spalił wieś, nie wiedział. Pamiętał za to, że w latach 1948–1949 cegły ze spalonych domów wywożono na budowę osiedla wojskowego w Czarnem. [213](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
+Sołtys Sierpowa, który osiadł tu z rodzicami po wojnie, zapamiętał, że nikt już tam nie mieszkał i nie było całych budynków. Kto spalił wieś, nie wiedział. Mieszkaniec Kijna mówił, że [zrobili to Rosjanie](https://adamzorib.github.io/kijno/#ledyczek01). Pamiętał za to, że w latach 1948–1949 cegły ze spalonych domów wywożono na budowę osiedla wojskowego w Czarnem. [213](https://bibliotekacyfrowa.eu/Content/67575/74031.pdf#page=4)
 
 ### Czterdzieści cztery rodziny
 
@@ -929,7 +929,7 @@ Wiosną 2009 roku powiat rozważał przebudowę całej drogi z Czarnego przez Si
 
 Jesienią złożono wniosek o pieniądze tylko na odcinek z Czarnego do [Kijna](https://adamzorib.github.io/kijno/), cztery i pół kilometra. Dalsza część, przez Sierpowo, do niego nie weszła. [234](https://bibliotekacyfrowa.eu/Content/82459/89589.pdf#page=4)
 
-Na początku lutego 2010 roku droga z Krzemieniewa do Sierpowa była nieprzejezdna. Kierowca szkolnego autobusu nie chciał jechać przez zaspy i kilkanaścioro dzieci nie dotarło na lekcje w Krzemieniewie. Burmistrz uznał, że kierowca miał rację. [221](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1)
+W piątek 29 stycznia 2010 roku droga z Krzemieniewa do Sierpowa była nieprzejezdna. Kierowca szkolnego autobusu nie chciał jechać przez zaspy i kilkanaścioro dzieci nie dotarło na lekcje w Krzemieniewie. Burmistrz uznał, że kierowca miał rację. [221](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1)
 
 W kwietniu 2010 roku kanalizację budowano w innych wsiach gminy. Bez niej miały na razie zostać Sierpowo, Kijno i Sokole. Burmistrz Jan Zieniuk mówił, że bez pieniędzy z zewnątrz gminy na nią nie stać. Gdyby się znalazły, budowa mogłaby ruszyć w 2012 albo 2013 roku. [272](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82622)
 
@@ -1253,7 +1253,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 I 2010** — Kościół ma nowe okna i ogrodzenie. Proboszcz mówi, że trzeba by go odbudować od podstaw. [218](https://bibliotekacyfrowa.eu/Content/82602/89603.pdf#page=11)
 
-**II 2010** — Śnieg zasypuje drogę do Krzemieniewa. Dzieci nie dojeżdżają do szkoły. [221](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1)
+**29 I 2010** — Śnieg zasypuje drogę do Krzemieniewa. Dzieci nie dojeżdżają do szkoły. [221](https://bibliotekacyfrowa.eu/Content/82606/89607.pdf#page=1)
 
 **31 III 2011** — Spis powszechny: 202 mieszkańców. [151](https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5670/21/1/1/1_miejscowosci_ludnosc_nsp2011.xlsx)
 
