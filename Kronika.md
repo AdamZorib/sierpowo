@@ -406,6 +406,8 @@ Przez prawie pół wieku uczył tu Samuel Orthmann. Urodził się 27 marca 1798 
 
 Rok przed przyjściem Orthmanna szkoła zamówiła niezwykłą książkę. W 1823 roku w Królewcu po raz pierwszy wydrukowano kronikę Prus z czasów krzyżackich, którą przypisywano Janowi z Pusilii. Na początku książki jest lista tych, którzy ją zamówili. Obok uczonych i urzędników stoi na niej kilkadziesiąt wiejskich szkół, a wśród nich „Die Dorfschule zu Breitenfelde”. Kto zdecydował o zakupie i kto za niego zapłacił, lista nie podaje. [191](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
+W maju 1869 roku w Berlinie miał być zjazd nauczycieli z całych Niemiec. Z parafii w [Lędyczku](https://adamzorib.github.io/ledyczek/#berlin1869), do której należało Sierpowo, mieli jechać wszyscy nauczyciele z pastorem Hartwichem. [283](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1) Orthmann miał wtedy 71 lat. Czy pojechał, nie wiemy.
+
 21 marca 1871 roku obchodzono pięćdziesięciolecie pracy Orthmanna. Pochód ruszył ze szkoły do kościoła ze śpiewem i przy biciu dzwonów. Kazanie wygłosił pastor Hartwich z Lędyczka. Wręczył też jubilatowi przyznanego przez króla Orła Orderu Domowego Hohenzollernów. Nauczyciele podarowali mu fotel. Przy stole wznoszono toasty, jeden za syna, który nie wrócił jeszcze z wojny z Francją. [79](https://archive.org/details/jbc.bj.uj.edu.pl.0086_NDIGCZAS042923_103065726/page/n1/mode/1up)
 
 ![Jubileusz Samuela Orthmanna](assets/orthmann71.jpg)
@@ -2323,6 +2325,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 282. [Deutscher Reichsanzeiger, 23 IV 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) · DE  
    S. 14, ogłoszenie rejencji: wykup prawa wypasu w lasach królewskich, między innymi gospodarzy z Breitenfelde. — Odczyt ze skanu · XII 2026
+
+283. [„Danziger Zeitung”, nr 5446, 12 V 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81603729/page/n1) · DE  
+   Zapowiedź zjazdu nauczycieli w Berlinie: z parafii w Lędyczku mają jechać wszyscy z pastorem Hartwichem. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
