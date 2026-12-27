@@ -18,9 +18,11 @@ Pozycje 37 i 38 w wykazie stanowisk archeologicznych. [4](https://edziennik.gd
 
 Pozycje 95 i 96. Numery po ukośniku identyfikują stanowiska na obszarze 26–28. [4](https://edziennik.gdansk.uw.gov.pl/WDU_G/2016/317/akt.pdf#page=33)
 
-### Niedziela Palmowa w Człuchowie
+### Niedziela Palmowa
 
-Była Niedziela Palmowa, najwcześniej 1 kwietnia 1352 roku. Komtur człuchowski Ludolf Hake nadał Jakubowi, zapisanemu jako Jacob Bernkows, i jego dziedzicom wieś Breitenfelde na prawie chełmińskim. Z 71 włók siedem przypadało sołtysowi, cztery przeznaczono na utrzymanie plebana. Sołtys otrzymał też trzecią część dochodów z sądów i połowę karczmy. Miał pełnić służbę wojskową na takich zasadach jak inni sołtysi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+Była Niedziela Palmowa, najwcześniej 1 kwietnia 1352 roku. Komtur człuchowski Ludolf Hake nadał Jakubowi, zapisanemu jako Jacob Bernkows, i jego dziedzicom wieś Breitenfelde na prawie chełmińskim. Z 71 włók siedem przypadało sołtysowi, cztery przeznaczono na utrzymanie plebana. Sołtys otrzymał też trzecią część dochodów z sądów i połowę dochodu z karczem. Miał pełnić służbę wojskową na takich zasadach jak inni sołtysi. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-29)
 
 Była to jedna z pierwszych wsi, które Zakon założył w tej stronie komturstwa. Rządził Pomorzem od 1309 roku, ale zaczął od okolic [Człuchowa](https://adamzorib.github.io/czluchow/) i Chojnic. Na ziemię dzisiejszej gminy Czarne przeszedł mniej więcej w połowie stulecia. [244](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) Wcześniej podlegała ona najpewniej [kasztelanowi ze Szczytna](https://adamzorib.github.io/czarne/kasztelania.html).
 
@@ -33,6 +35,8 @@ Zostawało 60 włók. Termin płatności przypadał na św. Marcina. Z każdej 
 ### Dlaczego zniknęło dziesięć i pół włóki
 
 Gospodarze wielokrotnie skarżyli się na niedobór gruntów i przewóz ziarna. Komtur Konrad von Wallenrode kazał mierzyć ziemię z pominięciem działów plebana i sołtysa. 25 maja 1381 roku potwierdził przywilej i podał wynik. Do obciążenia czynszem było 49½ włóki. Dawne określenie *vunfczegiste-halbe* oznacza 49 całych i połowę pięćdziesiątej. [1](https://kpbc.umk.pl/dlibra/publication/4307/edition/10318) [2](https://lautwandel.de/lemma/funfzig/elswb)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-132)
 
 ![Odpowiedź na skargę](assets/p161.jpg)
 
@@ -1011,7 +1015,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1670** — Johann Georg von Born jest panem na Breitenfelde. Wymieniono go tak jeszcze w 1685 roku. [202](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=209)
 
-**1717** — Zajazd na siedzibę Borna. [3](https://czarne.pl/solectwo-sierpowo.html)
+**1717** — Spór Jana Borna z Kleistem przeradza się w zajazd na siedzibę Borna, według gminnej historii. [3](https://czarne.pl/solectwo-sierpowo.html)
 
 **24 VI 1735** — Michael Christoph Grützmacher w gimnazjum w Szczecinku. [121](https://archive.org/details/kpbc.umk.pl.1681_Neustettin_programm_1898_001_235390/page/n41/mode/1up)
 
@@ -2331,4 +2335,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie trzecie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Skany przywilejów pochodzą z wydania Paula Panskego z 1921 roku. **Ilustracje** · Zdjęcia kościoła i cmentarza © MOs810, Wikimedia Commons, 8 III 2016, pomniejszone i zapisane w formacie WebP. Okładka jest współczesną ilustracją stworzoną z pomocą AI na podstawie fotografii MOs810. Woźnica, zaprzęg i otoczenie są wyobrażone. Sześć zdjęć i ilustracja na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mapy z arkusza Hammerstein 2367, AMPG, skan z Archiwum Map WIG. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie trzecie, 21 grudnia 2026 r. Niezależna kronika lokalna. Teksty niemieckie omówiono po polsku. Daty gazet oznaczają dni publikacji. Skany przywilejów pochodzą z wydania Paula Panskego z 1921 roku. **Ilustracje** · Zdjęcia kościoła i cmentarza © MOs810, Wikimedia Commons, 8 III 2016, pomniejszone i zapisane w formacie WebP. Okładka jest współczesną ilustracją stworzoną z pomocą AI na podstawie fotografii MOs810. Woźnica, zaprzęg i otoczenie są wyobrażone. Sześć zdjęć i ilustracja na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Mapy z arkusza Hammerstein 2367, AMPG, skan z Archiwum Map WIG. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Sierpowa, w: Ziemia Czarne, https://adamzorib.github.io/sierpowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
